@@ -38,7 +38,7 @@ footer{color:var(--fog);font-size:13px}audio{width:100%;height:40px;margin-top:8
 dialog{background:#0a0c13;color:white;border:1px solid var(--line);max-width:98vw;padding:0}dialog::backdrop{background:#000d}dialog img{width:max(1220px,96vw);display:block}dialog form{position:sticky;top:0;left:0;padding:5px;text-align:right}
 </style></head>
 <body><header><div><b>NO WAY BACK</b>　<small>R68 / Director review</small></div><nav><a id="openBoard" href="index.html">Storyboard</a><a href="#overview">21 sequences</a><a href="#sheets">Contact sheets</a><a href="#rules">Continuity</a><a id="bank" href="revisions/r68/plan.json" download>Shot plan ↓</a></nav></header>
-<main><div class="intro"><div><small style="color:var(--gold)">First cut · changes proposed</small><h1>Continuity review</h1><p>138 shots · 46 lyric cues · 04:33.285 &nbsp; / &nbsp; Original timing preserved. No new video has been rendered.</p></div><div class="nav"><button data-go="S022">Market</button><button data-go="S051C">Approach</button><button data-go="S052">Arcade</button><button data-go="S092">“I’m not”</button><button data-go="S099">Liftoff</button></div></div>
+<main><div class="intro"><div><small style="color:var(--gold)">First cut · changes proposed</small><h1>Continuity review</h1><p>138 shots · 46 lyric cues · 04:33.285 &nbsp; / &nbsp; Original timing preserved. No new video has been rendered.</p></div><div class="nav"><button data-go="S022">Market</button><button data-go="S051C">Approach</button><button data-go="S052">Arcade</button><button data-go="S078A">Dance</button><button data-go="S092">“I’m not”</button><button data-go="S099">Liftoff</button></div></div>
 <div class="nav" id="filters"><select id="chapters" aria-label="Sequence"></select><select id="pick" aria-label="Shot"></select><button id="back" aria-label="Previous shot">←</button><button id="forward" aria-label="Next shot">→</button><span id="num"></span></div>
 <div class="grid"><article>
 <div class="frame"><img id="image" alt=""><span id="marker"></span></div>
@@ -54,6 +54,7 @@ dialog{background:#0a0c13;color:white;border:1px solid var(--line);max-width:98v
 <section><small>Across the cut</small><p id="flow"></p><p class="muted" id="next"></p></section>
 <section><small>Check before approval</small><p id="test"></p></section>
 <details id="prompt"><summary>Read the full animation prompt</summary><pre id="words"></pre><button id="copy">Copy prompt</button> <span id="copied" role="status"></span></details>
+<section id="castPanel" hidden><small>Character sheet for this shot</small><p class="muted" id="castLabel"></p><button id="enlargeCast" style="padding:0;margin-top:8px;width:100%"><img id="castArt" style="display:block;width:100%" alt="Open character sheet"></button></section>
 <details><summary>Reference frames</summary><p id="ref"></p><p class="muted">Use the approved portraits and the desired exit pose as visual references. Verify the actual last frame before using it to guide the next shot. Muse does not currently list exact frame locks on OpenRouter.</p></details>
 </article></div>
 <div class="under" id="sheets"><small>Existing frames above · revised sequence below</small><h2>Contact sheets</h2>
@@ -64,7 +65,7 @@ dialog{background:#0a0c13;color:white;border:1px solid var(--line);max-width:98v
 <div id="rules" class="under"><h2>Continuity rules</h2><ol id="standards"></ol><p>Every frame of the first cut was decoded and checked for changes. Visual review used six frames per shot plus closer samples around difficult transitions. Caption times are estimates. Check the visible mouth against the recording, including consonants, breath and release.</p>
 <p>The four new keyframe studies show the intended staging. Preserve the approved faces and colours. Check hand placement before production.</p></div></main>
 <footer>R68 · Review only &nbsp; / &nbsp; Use ← and → to step between shots. &nbsp; <a href="https://openrouter.ai/meta/muse-video-2">Muse Video 2</a> · <a href="https://openrouter.ai/api/v1/videos/models">Model capabilities</a></footer>
-<script src="data.js?rev=r68b"></script>
+<script src="data.js?rev=r68c"></script>
 <script>
 const $=id=>document.getElementById(id), d=window.STORYBOARD, rows=d.shots, rev=d.review
 const fmt=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+(t%60).toFixed(3).padStart(6,'0')
@@ -84,13 +85,13 @@ async function listen(a,b){
  audio.currentTime=a;stopAt=b
  try{await audio.play()}catch{txt('play','Audio unavailable')}
 }
-const refPath=p=>info?info[p]:p
+const refPath=p=>info?info[p]:p+(p.startsWith('revisions/r68/')?'?rev=r68c':'')
 for(const name of ['Market','Arcade']){
  const b=el('button','',$('comparisons')),im=new Image()
  im.alt=name+' · existing storyboard and proposed sequence'
  im.src=refPath('revisions/r68/'+name+'-contact-sheet.jpg')
  b.append(im)
- b.onclick=()=>{$('detail').src=im.src;$('largeSheet').showModal();$('largeSheet').scrollLeft=0}
+ b.onclick=()=>{$('detail').src=im.src;$('detail').alt=im.alt;$('largeSheet').showModal();$('largeSheet').scrollLeft=0}
 }
 function el(tag,content,host){const n=document.createElement(tag);n.textContent=content;host.append(n);return n}
 function show(path,label,mode){
@@ -123,6 +124,13 @@ function render(id){
   }
  }
  txt('words',s.production['9_generation'].videoPrompt);txt('copied','')
+ $('castPanel').hidden=!r.sheet
+ if(r.sheet){
+  const sheet=rev.characterSheets.find(c=>c.path===r.sheet)
+  txt('castLabel',sheet.title+' · '+s.production['9_generation'].inputImages.length+' planned images · select to enlarge')
+  $('castArt').src=info?refPath(r.sheet):r.sheet+'?v='+sheet.sha256.slice(0,12)
+  $('enlargeCast').onclick=()=>{$('detail').src=$('castArt').src;$('detail').alt=sheet.title;$('largeSheet').showModal();$('largeSheet').scrollLeft=0}
+ }
  txt('ref',s.production['9_generation'].referencePack.map(x=>x.path.split('/').pop()).join('  ·  '))
  $('art').onclick=()=>preview(s);$('study').hidden=!r.study
  $('study').onclick=()=>show(refPath(r.study),s.id+'  /  Proposed staging · unapproved','study')

@@ -37,19 +37,27 @@ const blocks=sequences.map(([id,title,decision,observed,direction,check],i)=>{
  return {title,decision,observed,direction,check,ids:members.map(x=>'S'+x),start:get(id).start,end:get(members.at(-1)).end}
 })
 const studies={'022':'market','023':'corner','051C':'approach','052':'arcade'}
-const clothes='Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes.'
-const layout='Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.'
+const castPath=name=>'../../site-assets/studio/'+name
+const blue=castPath('02-blue-dress-v3.png'),silver=castPath('03-popstar-dress-v2.png'),arcade=castPath('05-elevator-teal-skirt-turnaround-v1.png')
+const identity=['references/locked-characters/01-heroine-face.png','references/locked-characters/02-heroine-profile-hair.png']
+const inserts=new Set(['069','070','071','076A','076B','076C','076D','076E','076F','082','085','096B','097','099'])
+const clothes='Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes.'
+const match=sheet=>'Use the '+(sheet===silver?'silver popstar':'barefoot blue-dress')+' character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.'
+const stageFace=face.replace('gold hoops','stage jewellery')
+const casting=sheet=>studio.cast.find(c=>castPath(c.path.split('/').at(-1))===sheet)
+for(const f of [blue,silver,arcade])assert.equal(createHash('sha256').update(fs.readFileSync(f)).digest('hex'),casting(f).sha256)
+const layout='Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.'
 const stall='The taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.'
-const world='Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.'
-const stage='One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.'
+const world='Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.'
+const stage='One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.'
 const style='Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.'
 const prep=shots.map(s=>({id:s.id,action:beats[s.id.slice(1)]||s.production['1_story'].narrativeAdvance,camera:cameras[s.id.slice(1)]||s.movement.replace(/([A-Za-z])(\d+)(mm|cm)/g,'$1 $2 $3').replace('Intimate85','Intimate 85').replace('framing from 10.', 'framing from S015B.')}))
 const plans=vocals.map(([keys,start,duration,numbers,direction])=>{
  const lines=numbers.map(n=>lyrics[n-1])
- const refs=keys.map(k=>get(k).image).concat(['references/locked-characters/01-heroine-face.png','references/locked-characters/02-heroine-profile-hair.png'])
+ const refs=keys.map(k=>get(k).image).concat([silver,...identity])
  const guard='Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit.'
  const text=lines.map(l=>'+'+(l.start-start).toFixed(3)+'–'+(l.end-start).toFixed(3)+' s   “'+l.text+'”').join('\n')
- const prompt=[stage,'Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.',text,direction,...keys.map(k=>prep[ids.indexOf(k)].action+' '+prep[ids.indexOf(k)].camera),face,style].join('\n')
+ const prompt=[stage,match(silver),'Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.',text,direction,...keys.map(k=>prep[ids.indexOf(k)].action+' '+prep[ids.indexOf(k)].camera),stageFace,style].join('\n')
  return {take:keys.map(k=>'S'+k).join('+'),ids:keys.map(k=>'S'+k),start,duration,lines,guard,direction,refs,prompt}
 })
 const packs=[]
@@ -61,22 +69,34 @@ for(const [i,s] of shots.entries()){
  const out=next?'Into '+next.id+' · '+next.action:'End aloft at 04:33.285. No title or added fade.'
  const audio=v?v.guard+' Guide '+fmt(v.start)+' for '+v.duration+' s. '+v.direction:'Soundtrack only. No lip sync. '+song
  const isWorld=s.start>=168.95, isBreak=['095','095B'].includes(key)
- const persistence=key==='044'?'He is alone with his own bag. The Cortex remains with her behind the closed doors.':s.start>=75.5&&s.start<113.35?'Case in her right hand, entirely unpowered. Fan stationary.':s.start>=114.3&&s.start<123.75?clothes+' Alone.':s.start>=123.75&&s.start<141.2?clothes+' Friend in black palm top, denim shorts and white sneakers.':isBreak?stage:isWorld?world:'Match the approved clothing, props and room layout.'
+ const sheet=v||isBreak?silver:isWorld?blue:s.start>=114.3&&s.start<141.2?arcade:null
+ const performer=isWorld&&!inserts.has(key)
+ const referenceNote=performer?match(sheet):''
+ const persistence=v?stage:key==='044'?'He is alone with his own bag. The Cortex remains with her behind the closed doors.':s.start>=75.5&&s.start<113.35?'Case in her right hand, entirely unpowered. Fan stationary.':s.start>=114.3&&s.start<123.75?clothes+' Alone.':s.start>=123.75&&s.start<141.2?clothes+' Friend in black palm top, denim shorts and white sneakers.':isBreak?stage:isWorld?world:'Match the approved clothing, props and room layout.'
  const acting=['037','039'].includes(key)?'Only an indistinct conversational mouth movement. No audible dialogue, no miming the lyric.':'No on-camera singing. Keep mouth movements natural.'
  const fixed=s.start>=130.77&&s.start<141.2?layout:s.start>=55.1&&s.start<64.92?stall:key==='044A'?'Correct the old still. Handle on the right.':s.start>=80.64&&s.start<111.3?'Former partners with separate personal space. She is self-assured and has moved on.':s.start>=198.287&&s.start<224?'Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.':s.start>=255.88?'Continuous body motion independent of the camera and ribbons. No rigid layer.':''
- const prompt=v?v.prompt:[style,persistence,action,camera,fixed,acting,'Off-camera song cue only · '+song,...(s.start>=13.3?[face]:[])].join('\n')
+ const prompt=v?v.prompt:[style,persistence,...(referenceNote?[referenceNote]:[]),action,camera,fixed,acting,'Off-camera song cue only · '+song,...(s.start>=13.3&&!inserts.has(key)?[isBreak?stageFace:face]:[])].join('\n')
  const study=studies[key]?'revisions/r68/'+studies[key]+'.png':null
  const pack=[...new Map(p['9_generation'].referencePack.map(r=>[r.path,r])).values()]
  if(key==='044A')pack[0].role='Room and clothes only. Reboard with the case in her right hand before generation.'
- if(study)pack.push({path:study,role:({'022':'End of wave behind his bench.','023':'Entry at the open corner before contact.','051C':'Use for path and skirt length.','052':'Entry only. Cut to the approved controls.'})[key]+' Proposed study.'})
+ if(study)pack.push({path:study,role:({'022':'End of wave behind his bench.','023':'Entry at the open corner before contact.','051C':'Use for actual cabinet scale, path and skirt length.','052':'Keep the same cabinet scale at shoulder height. Cut to the approved controls.'})[key]+' Proposed study.'})
  const addRef=(path,role)=>{if(!pack.some(r=>r.path===path))pack.push({path,role})}
- if(s.start>=114.3&&s.start<141.2)addRef('revisions/r17/arcade-outfit-reference.png','Costume reference. Keep covered mid-thigh hem and pouch.')
+ if(sheet){
+  if(sheet===arcade){
+   const old=pack.findIndex(r=>r.path==='revisions/r17/arcade-outfit-reference.png')
+   if(old>=0)pack.splice(old,1)
+  }
+  addRef(sheet,sheet===arcade?'Approved hem, pleats, belt and pouch.':sheet===blue?'Blue dress turnaround, original portraits, bare feet and left anklet.':'Popstar turnaround, original portraits and stage jewellery.')
+  if(performer)for(const path of identity)addRef(path,'Approved portrait. Keep the same jaw, eyes and hairline throughout.')
+ }
  if(key==='022'||key==='023')addRef(get('023A').image,'Same open end of the bench. Preserve height and eyeline.')
  if(key==='023')addRef('revisions/r68/market.png','Preceding position behind the bench.')
  if(['051C','052'].includes(key))pack.push({path:'revisions/r68/'+(key==='051C'?'arcade':'approach')+'.png',role:'Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.'})
+ if(['051','051B','053','054'].includes(key))addRef('revisions/r68/approach.png','Keep one standard cabinet width. Follow this reference for the two adjacent machines.')
  if(v)for(const path of v.refs)if(!pack.some(r=>r.path===path))pack.push({path,role:'Same vocal take and identity.'})
  for(const ref of pack)assert(fs.existsSync(ref.path),ref.path)
- const display={sequence:group.title,decision:group.decision,observed:group.observed,check:group.check,study,guide:v?.take||null,frameIn:Math.round(s.start*24),frameOut:Math.round(s.end*24)-1}
+ const inputs=v?v.refs:sheet?[...new Set([...(study?[study]:[]),s.image,sheet,...(performer?identity:[])])]:[]
+ const display={sheet,sequence:group.title,decision:group.decision,observed:group.observed,check:group.check,study,guide:v?.take||null,frameIn:Math.round(s.start*24),frameOut:Math.round(s.end*24)-1}
  const exit=action.split(/(?<=\.)\s+/).at(-1)
  if(s.motion!=='none')s.motion=action
  s.description=action;s.purpose=group.direction;s.transition=out;s.movement=camera
@@ -91,28 +111,28 @@ for(const [i,s] of shots.entries()){
  if(key==='053')s.angle='Original tight two-shot from the game'
  if(key==='054')s.angle='Same oblique CRT detail as the end of S052'
  for(const ref of pack){
-  if(ref.path===get('051C').image)ref.role='Original aisle perspective. Follow the outfit sheet for the hem.'
-  if(ref.path===get('052').image)ref.role='Original layout of the control deck, match and screen.'
+  if(ref.path===get('051C').image)ref.role='Aisle perspective only. Use the revised S051C for the width of the cabinet and skirt hem.'
+  if(ref.path===get('052').image)ref.role='Control positions and game state only. Use the revised S051C for physical scale.'
  }
  p['1_story']={scene:group.title,shotPurpose:group.direction,narrativeAdvance:action}
  p['2_changes']={decision:group.decision,firstCut:group.observed,preserve:'Original shot ID, edit window and source image. R68 directions take precedence over the original pose.'}
  p['3_timing']={start:s.start,end:s.end,editDuration:s.duration,music:song,note:'Caption estimates. Check onsets against the master before animation.',sourceGuide:v?.take||'Story action'}
- p['4_continuity']={previous:prev?.id||'Start',next:next?.id||'End',geography:group.direction,costumeProps:persistence,identity:face,performanceArc:action}
+ p['4_continuity']={previous:prev?.id||'Start',next:next?.id||'End',geography:group.direction,costumeProps:persistence,identity:sheet===silver?stageFace:face,performanceArc:action}
  p['5_still']={representativeImage:s.image,composition:s.angle,perspective:s.lens,keyframeRule:rules[5],proposedStudy:study,artworkDimensions:p['5_still'].artworkDimensions}
  p['6_performance']={emotionalProgression:group.direction,bodyGazeBreathHands:action,entry:first,exit}
  p['7_motion']={camera,oneActionArc:action,endingState:exit}
  p['8_editing']={incomingState:first,outgoingCut:out,acceptance:group.check}
- p['9_generation']={status,referencePack:pack,firstFramePrompt:'Open '+s.id+' in the approved design. '+persistence+' '+action.split(/(?<=\.)\s+/)[0]+' '+camera,endFrameRecommended:group.decision!=='Retain',endFramePrompt:action+' Preserve the same face, costume and scale through the last frame. '+camera,videoPrompt:prompt,audio,specialHandling:rules[5]}
+ p['9_generation']={status,inputImages:inputs,referencePack:pack,firstFramePrompt:'Open '+s.id+' in the approved design. '+(referenceNote?referenceNote+' ':'')+persistence+' '+action.split(/(?<=\.)\s+/)[0]+' '+camera,endFrameRecommended:group.decision!=='Retain',endFramePrompt:action+(referenceNote?' '+referenceNote:'')+' Preserve the same face, costume and scale through the last frame. '+camera,videoPrompt:prompt,audio,specialHandling:rules[5]}
  p['10_review']={status,checks:[group.check],sourceShot:s.id,revision:'r68',savedPersonalNotes:s.notes,artworkApproval:'R67 art retained. R68 staging studies under review.'}
  s.editorBrief=[s.id+'    '+fmt(s.start)+' – '+fmt(s.end)+'    '+group.title,group.observed,action,camera,out,'CHECK    '+group.check,'AUDIO    '+audio,'PROMPT\n'+prompt,'REFERENCES\n'+pack.map(r=>r.path+'    '+r.role).join('\n')].join('\n\n')
- packs.push({id:s.id,start:s.start,end:s.end,action,camera,review:display,lyrics:lines,guide:v?.take||null,prompt,firstFrame:p['9_generation'].firstFramePrompt,exitPose:p['9_generation'].endFramePrompt,references:pack.map(r=>r.path)})
+ packs.push({id:s.id,start:s.start,end:s.end,action,camera,review:display,lyrics:lines,guide:v?.take||null,prompt,inputImages:inputs,firstFrame:p['9_generation'].firstFramePrompt,exitPose:p['9_generation'].endFramePrompt,references:pack.map(r=>r.path)})
  for(const line of lines)assert(prompt.includes(line.text),s.id+' missing '+line.text)
 }
 for(const [i,scene] of d.scenePlans.entries()){
  const members=shots.filter(s=>Number(s.section.slice(0,2))===i+1),f=members[0],l=members.at(-1),gs=blocks.filter(g=>g.end>f.start&&g.start<l.end)
  Object.assign(scene,{first:f.id,last:l.id,story:gs.map(g=>g.title).join(' → '),music:cues(f.start,l.end).map(cueText).join('\n')||'Instrumental',changes:gs.map(g=>g.observed).join(' '),rhythm:fmt(f.start)+' – '+fmt(l.end),continuity:gs.map(g=>g.direction).join(' '),look:face,acting:members.map(s=>s.id+' '+s.description).join('\n'),camera:'See the current shot instructions.',editing:rules[0],production:status,review:gs.map(g=>g.check).join(' ')})
 }
-const review={version:'continuity-r68',status,source:base,notes:rules,sequences:blocks,guides:plans}
+const review={characterSheets:[arcade,blue,silver].map(f=>({path:f,sha256:casting(f).sha256,title:casting(f).title})),version:'continuity-r68',status,source:base,notes:rules,sequences:blocks,guides:plans}
 Object.assign(d,{version:review.version,review,lyrics,storyNotes:d.scenePlans.map(s=>s.continuity),editorialStatus:status,worldRules:world,endingEditorHandoff:'production-handoff.txt'})
 save('shots.json',d);save('data.js','window.STORYBOARD='+JSON.stringify(d,null,2)+';\n')
 save('revisions/r68/plan.json',{...review,shots:packs})
@@ -127,7 +147,7 @@ studio.version=d.version
 for(const [i,t] of studio.shots.entries()){
  const s=shots[i],p=s.production['9_generation']
  assert.equal(t.id,s.id)
- Object.assign(t,{description:s.description,body:s.description,angle:s.angle,lens:s.lens,movement:s.movement,emotion:s.purpose,costume:s.continuity,geography:s.purpose,cut:s.transition,generationStatus:status,firstFramePrompt:p.firstFramePrompt,videoPrompt:p.videoPrompt,references:p.referencePack.map(r=>({...r,path:'outputs/storyboard-ai-edit/'+r.path}))})
+ Object.assign(t,{description:s.description,body:s.description,angle:s.angle,lens:s.lens,movement:s.movement,emotion:s.purpose,costume:s.continuity,geography:s.purpose,cut:s.transition,generationStatus:status,firstFramePrompt:p.firstFramePrompt,videoPrompt:p.videoPrompt,references:p.referencePack.map(r=>({...r,path:r.path.startsWith('../../')?r.path.slice(6):'outputs/storyboard-ai-edit/'+r.path}))})
  save('../../site-assets/studio/recipes/'+t.id+'.txt',s.editorBrief+'\n\nOPENING\n'+p.firstFramePrompt+'\n\nEXIT\n'+p.endFramePrompt+'\n\nORIGINAL ART RECORD\n'+(t.artPrompt||'').trimEnd()+'\n')
 }
 save('../../site-assets/studio/data.js','window.NWB_STUDIO='+JSON.stringify(studio)+';\n')

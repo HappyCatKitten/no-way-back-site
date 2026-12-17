@@ -14,6 +14,8 @@ Only the silver-dress stage performer sings. Every overlapping caption appears i
 
 Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.
 
+Attach the blue-dress sheet to the exploration, dance and flight. Use the silver sheet for stage performances. Check faces against the original front and profile at the start, every quarter turn and end, including the distant figure and portrait in S102. The arcade sheet sets the hem.
+
 R68 is a review proposal. New studies show staging only. No replacement takes have been approved or submitted.
 
 00:00.000 – 00:13.300     The city descent     Retain
@@ -74,7 +76,7 @@ Check   Follow her boots, right-hand case and the door gap. No forward step, reo
 S044A   S044B   S044C   S045   S046   S046B   S047   S047B   S048
 The short trip home, costume change and run work if the case and the transition to the racer remain clear.
 Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.
-Check   The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+Check   The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 02:03.750 – 02:12.420     Find her friend     Rebuild
 S048B   S049   S050   S051   S051B
@@ -85,8 +87,8 @@ Check   The seated woman looks up and right. Her standing friend looks down and 
 02:12.420 – 02:21.200     From the racer to Street Fighter II     Rebuild
 S051C   S052   S053   S054
 At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.
-Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.
-Check   Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.
+Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. The orange upright takes one space in the bank and matches the width of the adjoining purple space game. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.
+Check   Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 02:21.200 – 02:34.700     Power at home     Retain
 S054B   S055   S057   S058   S059   S060
@@ -1779,7 +1781,7 @@ High wide from inside. Reboard the hand positions to match S038 and S044B. Left 
 
 Into S044B · Place it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”
 
@@ -1812,7 +1814,7 @@ Medium three-quarter, 50mm; nearly locked, follow only the final head turn. Keep
 
 Into S044C · Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”
 
@@ -1844,13 +1846,13 @@ High rear oblique, 35mm; short descending follow along the stair diagonal, raili
 
 Into S045 · Continue the run towards the arcade sign, looking towards the racing cabinet.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone.
 Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.
 High rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.
 
@@ -1862,8 +1864,8 @@ REFERENCES
 assets/s044c-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
 revisions/arcade-stairs-r34/source-stairs.png    Approved stairwell camera, architecture and dark lighting only; superseded clothing/action.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -1877,13 +1879,13 @@ Tighter high oblique, 28mm; short descending follow with her eager diagonal appr
 
 Into S046 · She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone.
 Continue the run towards the arcade sign, looking towards the racing cabinet.
 Tighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.
 
@@ -1895,7 +1897,7 @@ REFERENCES
 assets/s045-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -1909,13 +1911,13 @@ Steep high oblique, 35mm; hold the readable marquee and right-side entry in one 
 
 Into S046B · Her fingers push one quarter into the slot and withdraw. She stays in the seat.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone.
 She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.
 Steep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.
 
@@ -1927,7 +1929,7 @@ REFERENCES
 assets/s046-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -1941,13 +1943,13 @@ Macro at coin-panel height, 100mm; locked shot, one action completed within the 
 
 Into S047 · Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone.
 Her fingers push one quarter into the slot and withdraw. She stays in the seat.
 Macro at coin-panel height, 100mm; locked shot, one action completed within the short duration.
 
@@ -1959,7 +1961,7 @@ REFERENCES
 assets/s046b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -1973,14 +1975,14 @@ Low side view across dashboard, 50mm; short lateral move reveals her concentrati
 
 Into S047B · Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”
 02:00.230–02:04.110 “You should have said it then”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone.
 Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.
 Low side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.
 
@@ -1993,7 +1995,7 @@ REFERENCES
 assets/s047-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -2007,13 +2009,13 @@ High over-shoulder detail, 65mm; keep wheel and display relation fixed.
 
 Into S048 · She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone.
 Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.
 High over-shoulder detail, 65mm; keep wheel and display relation fixed.
 
@@ -2025,7 +2027,7 @@ REFERENCES
 assets/s047b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -2039,13 +2041,13 @@ Monitor-side tight close-up, 85mm; locked camera with restrained moving screen l
 
 Into S048B · The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone.
 She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.
 Monitor-side tight close-up, 85mm; locked camera with restrained moving screen light.
 
@@ -2057,7 +2059,7 @@ REFERENCES
 assets/s048-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -2077,7 +2079,7 @@ AUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have 
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.
 Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.
 
@@ -2089,8 +2091,8 @@ REFERENCES
 assets/s048b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -2110,7 +2112,7 @@ AUDIO    Soundtrack only. No lip sync. 02:05.360–02:07.140 “Into view”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.
 Follow her upward turn, widening enough to include the friend’s eyes.
 
@@ -2122,8 +2124,8 @@ REFERENCES
 assets/s049-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -2143,7 +2145,7 @@ AUDIO    Soundtrack only. No lip sync. 02:07.800–02:10.320 “The distance fal
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.
 Stay in the same two-shot through the shared grin and start of the rise.
 
@@ -2155,7 +2157,7 @@ REFERENCES
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 ────────────────────────
 
@@ -2175,10 +2177,10 @@ AUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.
 Intimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:10.770–02:14.870 “You reach across the room”
 Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
@@ -2187,10 +2189,11 @@ REFERENCES
 assets/s051-source-match-r57.png    Selected individual representative; retain native art and composition, prepare first action instant separately.
 assets/s050-source-match-r57.png    Previous reassurance, current heroine/friend faces and arcade wardrobe/light.
 assets/s053-source-match-r57.png    Current face/hair/outfit/arcade drawing reference and future game reaction.
-assets/s052-source-match-r57.png    Original layout of the control deck, match and screen.
-assets/s051c-source-match-r57.png    Original aisle perspective. Follow the outfit sheet for the hem.
+assets/s052-source-match-r57.png    Control positions and game state only. Use the revised S051C for physical scale.
+assets/s051c-source-match-r57.png    Aisle perspective only. Use the revised S051C for the width of the cabinet and skirt hem.
 assets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.
-revisions/r17/arcade-outfit-reference.png    Costume reference. Keep covered mid-thigh hem and pouch.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
+revisions/r68/approach.png    Keep one standard cabinet width. Follow this reference for the two adjacent machines.
 
 ────────────────────────
 
@@ -2202,7 +2205,7 @@ Keep their shared grin and eye contact. Both briefly raise playful guards, then 
 
 Waist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.
 
-Into S051C · Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
+Into S051C · Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
 
 CHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.
 
@@ -2210,10 +2213,10 @@ AUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.
 Waist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:10.770–02:14.870 “You reach across the room”
 Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
@@ -2222,10 +2225,11 @@ REFERENCES
 assets/s051b-source-match-r57.png    Selected individual representative; retain native art and composition, prepare first action instant separately.
 assets/s050-source-match-r57.png    Previous reassurance, current heroine/friend faces and arcade wardrobe/light.
 assets/s053-source-match-r57.png    Current face/hair/outfit/arcade drawing reference and future game reaction.
-assets/s052-source-match-r57.png    Original layout of the control deck, match and screen.
-assets/s051c-source-match-r57.png    Original aisle perspective. Follow the outfit sheet for the hem.
+assets/s052-source-match-r57.png    Control positions and game state only. Use the revised S051C for physical scale.
+assets/s051c-source-match-r57.png    Aisle perspective only. Use the revised S051C for the width of the cabinet and skirt hem.
 assets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.
-revisions/r17/arcade-outfit-reference.png    Costume reference. Keep covered mid-thigh hem and pouch.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
+revisions/r68/approach.png    Keep one standard cabinet width. Follow this reference for the two adjacent machines.
 
 ────────────────────────
 
@@ -2233,34 +2237,34 @@ S051C    02:12.420 – 02:13.950    From the racer to Street Fighter II
 
 At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.
 
-Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
+Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
 
-Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective and right-hand destination. Keep the path on the left open.
+Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective. Keep the width of the orange cabinet equal to its immediate neighbour as both grow in the frame. Keep the path on the left open.
 
-Into S052 · Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
+Into S052 · Begin close behind their touching shoulders looking diagonally right. They fill the width of one standard Street Fighter II upright. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
 
-CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.
+CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 AUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
-Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
-Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective and right-hand destination. Keep the path on the left open.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
+Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective. Keep the width of the orange cabinet equal to its immediate neighbour as both grow in the frame. Keep the path on the left open.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:10.770–02:14.870 “You reach across the room”
 Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-assets/s051c-source-match-r57.png    Original aisle perspective. Follow the outfit sheet for the hem.
+assets/s051c-source-match-r57.png    Aisle perspective only. Use the revised S051C for the width of the cabinet and skirt hem.
 assets/s050-source-match-r57.png    Previous reassurance, current heroine/friend faces and arcade wardrobe/light.
 assets/s053-source-match-r57.png    Current face/hair/outfit/arcade drawing reference and future game reaction.
-assets/s052-source-match-r57.png    Original layout of the control deck, match and screen.
+assets/s052-source-match-r57.png    Control positions and game state only. Use the revised S051C for physical scale.
 assets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.
-revisions/r68/approach.png    Use for path and skirt length. Proposed study.
-revisions/r17/arcade-outfit-reference.png    Costume reference. Keep covered mid-thigh hem and pouch.
+revisions/r68/approach.png    Use for actual cabinet scale, path and skirt length. Proposed study.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 revisions/r68/arcade.png    Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.
 
 ────────────────────────
@@ -2269,33 +2273,33 @@ S052    02:13.950 – 02:15.750    From the racer to Street Fighter II
 
 At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.
 
-Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
+Begin close behind their touching shoulders looking diagonally right. They fill the width of one standard Street Fighter II upright. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
 
 Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.
 
 Into S053 · Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.
 
-CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.
+CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 AUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
-Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Begin close behind their touching shoulders looking diagonally right. They fill the width of one standard Street Fighter II upright. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
 Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:10.770–02:14.870 “You reach across the room”
 Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-assets/s052-source-match-r57.png    Original layout of the control deck, match and screen.
+assets/s052-source-match-r57.png    Control positions and game state only. Use the revised S051C for physical scale.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
-revisions/r68/arcade.png    Entry only. Cut to the approved controls. Proposed study.
+revisions/r68/arcade.png    Keep the same cabinet scale at shoulder height. Cut to the approved controls. Proposed study.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 revisions/r68/approach.png    Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.
 
 ────────────────────────
@@ -2310,16 +2314,16 @@ Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain
 
 Into S054 · Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.
 
-CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.
+CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 AUDIO    Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.
 Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:15.820–02:21.200 “And I move with you”
 Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
@@ -2328,9 +2332,10 @@ REFERENCES
 assets/s053-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
 assets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
+revisions/r68/approach.png    Keep one standard cabinet width. Follow this reference for the two adjacent machines.
 
 ────────────────────────
 
@@ -2344,16 +2349,16 @@ Return to the original CRT detail. Match S052 framing, cabinet art and hand posi
 
 Into S054B · Outside the same flat, reveal the heroine already at her bench in her sage outfit. One moving hand leads into the insert.
 
-CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.
+CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 AUDIO    Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.
 Return to the original CRT detail. Match S052 framing, cabinet art and hand positions.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:15.820–02:21.200 “And I move with you”
 Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
@@ -2362,8 +2367,9 @@ REFERENCES
 assets/s054-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
+revisions/r68/approach.png    Keep one standard cabinet width. Follow this reference for the two adjacent machines.
 
 ────────────────────────
 
@@ -2955,7 +2961,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Continue dissolving through the same eyes and hair. Blue foliage appears in the shadows.
 Portrait layer stays locked. A very slow matching advance in the separate world plate spreads architectural detail across the frame, with soft feathered opacity masks; no face/room morph.
 
@@ -2968,6 +2975,7 @@ assets/s066c-source-match-r57.png    Reviewed representative phase endpoint; mat
 references/locked-characters/01-heroine-face.png    Original adult face identity; eyelids closed in chair only.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back chestnut hair with full intact hairline.
 assets/s066f-source-match-r57.png    Approved clean entrance wide: same arch, grounded virtual heroine and moon/island geography.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -2987,7 +2995,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Move out gently as the world gains weight and the chair recedes. Maintain face alignment.
 Keep the real portrait locked; widen the separate world layer with a slow continuous reveal. Feather room opacity down while arch space becomes dominant; never physically reshape chair or face.
 
@@ -3000,6 +3009,7 @@ assets/s066d-source-match-r57.png    Reviewed representative phase endpoint; mat
 references/locked-characters/01-heroine-face.png    Original adult face identity; eyelids closed in chair only.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back chestnut hair with full intact hairline.
 assets/s066f-source-match-r57.png    Approved clean entrance wide: same arch, grounded virtual heroine and moon/island geography.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3019,7 +3029,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 One navy-clad figure becomes legible in the arch. The large closed face fades without becoming a second person.
 Slow shared world reveal settles into the approved centred low rear wide. Real portrait is a feathered translucent mask, locked and fading; one separate grounded virtual avatar remains steady.
 
@@ -3032,6 +3043,7 @@ assets/s066e-source-match-r57.png    Reviewed representative phase endpoint; mat
 references/locked-characters/01-heroine-face.png    Original adult face identity; eyelids closed in chair only.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back chestnut hair with full intact hairline.
 assets/s066f-source-match-r57.png    Approved clean entrance wide: same arch, grounded virtual heroine and moon/island geography.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3051,7 +3063,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Clear the face and chair in the first 0.8 seconds. One barefoot woman shifts weight on the dry near bank.
 Low rear wide at the same entrance,24mm perspective suggestion. First .80s clears the last portrait trace; a very small same-side lateral slide reveals column/foliage parallax, then settles. Keep both columns and dry grounded feet visible.
 
@@ -3063,6 +3076,7 @@ REFERENCES
 assets/s066f-source-match-r57.png    Approved clean entrance wide: same arch, grounded virtual heroine and moon/island geography.
 references/locked-characters/01-heroine-face.png    Original adult face identity; eyelids closed in chair only.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back chestnut hair with full intact hairline.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3082,7 +3096,8 @@ AUDIO    Soundtrack only. No lip sync. 02:53.560–02:55.760 “I still turn whe
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Her eyes turn first at the sound of her name, head follows. Nobody appears. She looks down to the leaf.
 Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
 
@@ -3096,6 +3111,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original adult fac
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back chestnut hair; no length extension.
 assets/s067-world-barefoot.jpg    Original entrance location, navy dress and barefoot/left-anklet continuity.
 assets/s066f-source-match-r57.png    Same entrance arch columns/moon/islands and grounded arrival reference.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3115,7 +3131,8 @@ AUDIO    Soundtrack only. No lip sync. 02:57.320–02:57.840 “Even here.”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 She crouches at the same spot. Left hand reaches and checks just above the luminous leaf.
 Side medium, 50mm; follow gaze down and settle before contact.
 
@@ -3129,6 +3146,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3148,13 +3166,12 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 Two fingertips touch lightly. A pinpoint of cyan appears beneath them.
 Locked hand macro, 100mm; shallow focus on the point of touch.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · Instrumental or breath
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s069-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
@@ -3162,6 +3179,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3181,18 +3199,18 @@ AUDIO    Soundtrack only. No lip sync. 03:00.280–03:01.620 “Funny what stays
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 Veins light progressively as the leaf unfurls. Her fingertips release and leave the plant in place.
 Plant macro, 100mm; short tracing move with the light, then rest.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 03:00.280–03:01.620 “Funny what stays with you”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s070-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3212,18 +3230,18 @@ AUDIO    Soundtrack only. No lip sync. 03:02.670–03:04.470 “When you’ve be
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 Slide just past that leaf and reveal the pool, arch and clear stone route. She follows the route with her eyes.
 Eye-height subjective wide, 35mm; short lateral reveal only.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 03:02.670–03:04.470 “When you’ve been someone else for years.”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s071-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3243,7 +3261,8 @@ AUDIO    Soundtrack only. No lip sync. 03:02.670–03:04.470 “When you’ve be
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 The reflection travels through brown irises. Her lips part on a breath. Hold the gaze into the cut.
 Held emotional close-up, 85mm, no ornamental push.
 
@@ -3257,6 +3276,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3275,12 +3295,13 @@ CHECK    Make the singer visible for the first syllable. No singing by the navy-
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:06.440 for 4 s. Begin singing at +0.600 s. Hold the release before returning to the pool.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.600–2.640 s   “No way back”
 Begin singing at +0.600 s. Hold the release before returning to the pool.
 In silver, lean into the stand mic on the first word. Round the opening vowel, close for B and release the last consonant. Finish the breath in the same wide. Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -3289,6 +3310,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 ────────────────────────
 
@@ -3308,7 +3330,8 @@ AUDIO    Soundtrack only. No lip sync. 03:09.610–03:12.750 “The sunset fades
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Back in navy, walk along the near rim. She looks down and bends towards the water, feet on stone. No lip performance.
 Eye-height side environmental wide, 35mm; track with the last step, then stop as she lowers. Deep indigo night, no bright sun.
 
@@ -3322,6 +3345,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3340,12 +3364,13 @@ CHECK    Make the singer visible for the first syllable. No singing by the navy-
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:12.700 for 5 s. Begin at +0.500 s. Perform the complete phrase, including the part covered by the inserts.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.500–3.860 s   “I can feel it on my skin”
 Begin at +0.500 s. Perform the complete phrase, including the part covered by the inserts.
 Show the opening of the full line in profile. Keep the mic below the lips and continue the complete take under the water inserts. Intimate profile, 85mm; hold, with at most a very shallow partial arc.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -3355,6 +3380,7 @@ references/locked-characters/02-heroine-profile-hair.png    Original hair length
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
 assets/s073-source-match-r57.png    Same empty fantasy theatre, silver outfit and stand microphone.
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 ────────────────────────
 
@@ -3374,19 +3400,19 @@ AUDIO    Soundtrack only. No lip sync. 03:13.200–03:16.560 “I can feel it on
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 Left index touches the surface once. The water dimples and a cyan point answers.
 Locked waterline macro; microscopic focus settles on the contact seam, no camera travel.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 03:13.200–03:16.560 “I can feel it on my skin”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s076a-source-match-r57.png    New individual960×540 storyboard composition; orbit image is the requested first camera position, others are representative action instants.
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3406,19 +3432,19 @@ AUDIO    Soundtrack only. No lip sync. 03:13.200–03:16.560 “I can feel it on
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 From below, the same disturbance expands as one ring. No second tap.
 Almost locked below-water optical macro; a centimetre-scale follow of the expanding caustic only.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 03:13.200–03:16.560 “I can feel it on my skin”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s076b-source-match-r57.png    New individual960×540 storyboard composition; orbit image is the requested first camera position, others are representative action instants.
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3438,19 +3464,19 @@ AUDIO    Soundtrack only. No lip sync. 03:13.200–03:16.560 “I can feel it on
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 Follow the reflected line along her left wrist. One glint on the bracelet.
 Locked tactile macro; a shallow focus transfer from bracelet to moving skin caustic.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 03:13.200–03:16.560 “I can feel it on my skin”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s076c-source-match-r57.png    New individual960×540 storyboard composition; orbit image is the requested first camera position, others are representative action instants.
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3470,19 +3496,19 @@ AUDIO    Soundtrack only. No lip sync. 03:13.200–03:16.560 “I can feel it on
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 The light crosses her collarbone and pendant. Show a small breath only.
 Nearly locked intimate detail; tiny upward tilt follows the breath, not a full face reveal.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 03:13.200–03:16.560 “I can feel it on my skin”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s076d-source-match-r57.png    New individual960×540 storyboard composition; orbit image is the requested first camera position, others are representative action instants.
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3502,19 +3528,19 @@ AUDIO    Soundtrack only. No lip sync. 03:13.200–03:16.560 “I can feel it on
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 A ripple crosses the brown iris. She raises her focus without changing eye size.
 Locked extreme eye detail; no zoom or artificial eye transformation.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 03:13.200–03:16.560 “I can feel it on my skin”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s076e-source-match-r57.png    New individual960×540 storyboard composition; orbit image is the requested first camera position, others are representative action instants.
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3534,19 +3560,19 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 That same fingertip lifts. The fine thread stretches, parts and falls into the pool.
 Locked side macro, tiny focus follow with the fingertip; no large camera move.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · Instrumental or breath
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s076f-source-match-r57.png    New individual960×540 storyboard composition; orbit image is the requested first camera position, others are representative action instants.
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3566,7 +3592,8 @@ AUDIO    Soundtrack only. No lip sync. 03:17.620–03:20.200 “As the room begi
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Follow her gaze up as her shoulders begin rising from the crouch. No new touch.
 Very short motivated upward tilt with her rising chin; do not orbit or finish the rise here.
 
@@ -3579,6 +3606,7 @@ assets/s076g-source-match-r57.png    New individual960×540 storyboard compositi
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3598,7 +3626,8 @@ AUDIO    Soundtrack only. No lip sync. 03:17.620–03:20.200 “As the room begi
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 High view. She finishes standing with knees loose, weight ready for the first step of the orbit.
 High architectural wide with a tiny lateral parallax only; not a fresh aerial flyover.
 
@@ -3611,6 +3640,7 @@ assets/s076h-source-match-r57.png    New individual960×540 storyboard compositi
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3630,7 +3660,8 @@ AUDIO    Soundtrack only. No lip sync. 03:17.620–03:20.200 “As the room begi
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Dance from frame one. Dip through the knees, sweep both arms low, take two lateral steps, pivot and rise into a high reach. Land into a flowing side step. Hair and hem lag the turn. Maintain the same facial proportions as she comes round.
 One continuous clockwise 360° low full-body orbit in 3.731 seconds. Level horizon and constant subject scale. She dances independently of camera rotation.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -3643,6 +3674,7 @@ assets/s078a-source-match-r57.png    User-selected04 individual960×540 FIRST or
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3661,12 +3693,13 @@ CHECK    Compare entry, quarter-turns, front return and exit to the locked face.
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:21.520 for 4 s. Breathe, then sing at +1.210 s. Complete both words.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +1.210–2.110 s   “Into view”
 Breathe, then sing at +1.210 s. Complete both words.
 Take a visible breath from the cut to 03:22.730. Sing the short phrase, round the last vowel and release it before the cut. Intimate 85 mm close-up, almost locked with one very shallow 3 cm approach through the sung phrase; no orbit in this shot.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -3674,6 +3707,7 @@ assets/s079-source-match-r57.png    New individual960×540 storyboard compositio
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s079-character-r14.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 ────────────────────────
 
@@ -3693,7 +3727,8 @@ AUDIO    Soundtrack only. No lip sync. 03:24.120–03:27.700 “The light is bre
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Catch the side step from the orbit, bend and unwind clockwise on the dry apron. Arms open as the pool responds.
 High diagonal view tracking the moving steps along the same near bank.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -3707,6 +3742,7 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3727,7 +3763,8 @@ AUDIO    Soundtrack only. No lip sync. 03:24.120–03:27.700 “The light is bre
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Carry the twist through ribs and shoulders. She reaches through a loose strand of light, face warm and naturally shaded.
 Low medium following the turn. Keep highlights off the central skin tones.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -3742,6 +3779,7 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3761,13 +3799,12 @@ AUDIO    Soundtrack only. No lip sync. 03:28.310–03:31.670 “No walls between
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 Her left wrist turns and fingers unfurl as the ribbon passes. Continue the torso rotation off frame.
 85mm close focus, side-on tangential hand view. Track about 10 cm with the wrist to keep it sharp; shallow focus on fingertip plane and bracelet, clear depth separation from free light.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 03:28.310–03:31.670 “No walls between us now”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s082-source-match-r57.png    New representative framing and performance; conform exact start bearing before video.
@@ -3775,6 +3812,7 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3795,7 +3833,8 @@ AUDIO    Soundtrack only. No lip sync. 03:28.310–03:31.670 “No walls between
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Her eyes lead her head following the ribbon. Subtle breath, warm brown eyes, no hue switch or enlarged grin.
 85mm at eye height, a tiny lateral follow about 15 cm. Avoid zoom, roll and dramatic focus pumping; track the turning head so her original face remains legible.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -3810,6 +3849,7 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3829,7 +3869,8 @@ AUDIO    Soundtrack only. No lip sync. 03:32.140–03:38.540 “Just the shape o
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 From overhead, cross-step on stone and turn clockwise. Arms sweep as one spiral expands through the pool.
 Fixed vertical view of the spiral. The woman moves against the stone.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -3843,6 +3884,7 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3862,13 +3904,12 @@ AUDIO    Soundtrack only. No lip sync. 03:32.140–03:38.540 “Just the shape o
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 At ground level show a rolling weight transfer on the balls of both feet. Left anklet remains on the left. Stay on stone.
 Low side angle on the grounded dance steps and left anklet.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 03:32.140–03:38.540 “Just the shape of something new”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s085-source-match-r57.png    New representative framing and performance; conform exact start bearing before video.
@@ -3876,6 +3917,7 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3895,7 +3937,8 @@ AUDIO    Soundtrack only. No lip sync. 03:32.140–03:38.540 “Just the shape o
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Continue into one joyful dance turn and a light spring. Land with both knees flexing and carry momentum sideways under the expanding helix.
 Low wide with space above and below for the spring and its landing.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -3909,6 +3952,7 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3928,7 +3972,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Pick up the landing in a high oblique wide. She opens from the bent knees into a travelling turn, one arm trailing. Hold the full body through the turn. No second jump or recycled feet.
 High oblique tracking the turn without cutting back to the feet.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -3942,6 +3987,7 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3961,7 +4007,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Finish upright on the same spot in a new medium view. Hair comes round after her shoulders. She lifts her chin into the light, then breathes in. Match that chin to the stage.
 Chest-height medium. Ease towards the return of her original face and rising chin.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -3975,6 +4022,7 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -3993,13 +4041,14 @@ CHECK    Check every word at native speed and frame by frame. Reject a missing o
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:43.500 for 9 s. One continuous rounded vowel from +0.500 s to +7.940 s. The angle may change without a new onset.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.500–7.940 s   “Ooh”
 One continuous rounded vowel from +0.500 s to +7.940 s. The angle may change without a new onset.
 In silver, shape one sustained rounded O, swaying at the mic. Keep supporting the note straight across the next angle. Subtle portrait push for four seconds. Keep the mic below the mouth.
 Continue the same vowel with eyes closed and both hands on the mic. No extra attack. Open her eyes in preparation for the declaration. Advance approximately 15 cm over3.440s with a stable horizon; face remains framed and both eyes closed.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -4008,6 +4057,7 @@ assets/s079-source-match-r57.png    Established stage/costume/lighting
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 assets/s090-source-match-r57.png    Same vocal take and identity.
 
 ────────────────────────
@@ -4027,13 +4077,14 @@ CHECK    Check every word at native speed and frame by frame. Reject a missing o
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:43.500 for 9 s. One continuous rounded vowel from +0.500 s to +7.940 s. The angle may change without a new onset.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.500–7.940 s   “Ooh”
 One continuous rounded vowel from +0.500 s to +7.940 s. The angle may change without a new onset.
 In silver, shape one sustained rounded O, swaying at the mic. Keep supporting the note straight across the next angle. Subtle portrait push for four seconds. Keep the mic below the mouth.
 Continue the same vowel with eyes closed and both hands on the mic. No extra attack. Open her eyes in preparation for the declaration. Advance approximately 15 cm over3.440s with a stable horizon; face remains framed and both eyes closed.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -4042,6 +4093,7 @@ assets/s073-source-match-r57.png    Established empty theatre, silver outfit and
 references/locked-characters/01-heroine-face.png    Mandatory original face
 references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
 assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 assets/s088a-source-match-r57.png    Same vocal take and identity.
 
 ────────────────────────
@@ -4061,14 +4113,15 @@ CHECK    Check every word at native speed and frame by frame. Reject a missing o
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:50.840 for 8 s. One uninterrupted performance. +0.600–2.280 s first line. Keep breathing in the gap. +3.520–6.740 s second line. Distinct I vowel and M closure, NOT onset and release, COM-ing and B closure on BACK. Never skip the first two words.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.600–2.280 s   “No way back”
 +3.520–6.740 s   “I'm not coming back”
 One uninterrupted performance. +0.600–2.280 s first line. Keep breathing in the gap. +3.520–6.740 s second line. Distinct I vowel and M closure, NOT onset and release, COM-ing and B closure on BACK. Never skip the first two words.
 Eyes open. Lean into the first declaration and articulate all three words. Keep her lips above the mic through the pause and the start of the next phrase. One low, readable three-quarter close-up through S092. No edit on the second onset.
 Continue without resetting pose. Open for I, seal the lips for M, show the N onset and release of NOT, both syllables of COMING, then a firm B closure and open BACK. No interruption, cutaway or frozen belt. Continue S091. Ease to a medium only after the first two words are clearly formed.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -4077,6 +4130,7 @@ assets/s073-source-match-r57.png    Established empty theatre, silver outfit and
 references/locked-characters/01-heroine-face.png    Mandatory original face
 references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
 assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 assets/s092-source-match-r57.png    Same vocal take and identity.
 
 ────────────────────────
@@ -4096,14 +4150,15 @@ CHECK    Check every word at native speed and frame by frame. Reject a missing o
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:50.840 for 8 s. One uninterrupted performance. +0.600–2.280 s first line. Keep breathing in the gap. +3.520–6.740 s second line. Distinct I vowel and M closure, NOT onset and release, COM-ing and B closure on BACK. Never skip the first two words.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.600–2.280 s   “No way back”
 +3.520–6.740 s   “I'm not coming back”
 One uninterrupted performance. +0.600–2.280 s first line. Keep breathing in the gap. +3.520–6.740 s second line. Distinct I vowel and M closure, NOT onset and release, COM-ing and B closure on BACK. Never skip the first two words.
 Eyes open. Lean into the first declaration and articulate all three words. Keep her lips above the mic through the pause and the start of the next phrase. One low, readable three-quarter close-up through S092. No edit on the second onset.
 Continue without resetting pose. Open for I, seal the lips for M, show the N onset and release of NOT, both syllables of COMING, then a firm B closure and open BACK. No interruption, cutaway or frozen belt. Continue S091. Ease to a medium only after the first two words are clearly formed.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -4112,6 +4167,7 @@ assets/s073-source-match-r57.png    Established empty theatre, silver outfit and
 references/locked-characters/01-heroine-face.png    Mandatory original face
 references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
 assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 assets/s091-source-match-r57.png    Same vocal take and identity.
 
 ────────────────────────
@@ -4131,12 +4187,13 @@ CHECK    Check every word at native speed and frame by frame. Reject a missing o
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:57.120 for 6 s. Begin at +0.500 s and finish the full phrase before breathing.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.500–4.380 s   “The stars are on my side”
 Begin at +0.500 s and finish the full phrase before breathing.
 Lift her chin and open the left arm on the stars line. Right hand stays on the mic. Maintain readable articulation and finish the final consonant before the next breath. Rise approximately 35 cm while easing back 40 cm to reveal overhead beams and arm opening; no Dutch roll or changing venue.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -4145,6 +4202,7 @@ assets/s073-source-match-r57.png    Established empty theatre, silver outfit and
 references/locked-characters/01-heroine-face.png    Mandatory original face
 references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
 assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 ────────────────────────
 
@@ -4163,12 +4221,13 @@ CHECK    Check every word at native speed and frame by frame. Reject a missing o
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 04:01.800 for 4 s. Begin at +0.500 s. Quiet first delivery to camera.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.500–3.000 s   “And every colour comes alive”
 Begin at +0.500 s. Quiet first delivery to camera.
 Bring both hands in. Look into the lens, sing the entire quiet line with small precise mouth movements. Let the last vowel and V release resolve. Almost locked eye-height camera; ease forward 5 cm through the complete quiet line. No orbit, cutaway or lighting flash.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -4177,6 +4236,7 @@ assets/s073-source-match-r57.png    Established empty theatre, silver outfit and
 references/locked-characters/01-heroine-face.png    Mandatory original face
 references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
 assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 ────────────────────────
 
@@ -4196,13 +4256,14 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 In the wide, stop singing. Transfer weight to the other foot, soften the shoulders and breathe as the beams move. No frozen performer.
 Descend approximately 40 cm along the existing blue-white beam while looking toward centre stage; one gentle move in2.040s, no vocal lip motion.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · Instrumental or breath
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s095-source-match-r57.png    New representative camera, costume and emotional state.
@@ -4210,6 +4271,7 @@ assets/s073-source-match-r57.png    Established empty theatre, silver outfit and
 references/locked-characters/01-heroine-face.png    Mandatory original face
 references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
 assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 ────────────────────────
 
@@ -4229,13 +4291,14 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Side profile. She leans back towards the mic while inhaling. Let her curls follow and hold the lips at rest until the repeat.
 Move15 degrees from anatomical-right profile toward a frontal three-quarter; her tiny head turn restores direct lens attention. No rushed whip or reverse.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · Instrumental or breath
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s095b-source-match-r57.png    New representative camera, costume and emotional state.
@@ -4243,6 +4306,7 @@ assets/s073-source-match-r57.png    Established empty theatre, silver outfit and
 references/locked-characters/01-heroine-face.png    Mandatory original face
 references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
 assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 ────────────────────────
 
@@ -4261,12 +4325,13 @@ CHECK    The profile is silent. Compare the last consonant and release with the 
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 04:08.380 for 4 s. Begin at +0.500 s. Quiet repeat with a fresh onset. Finish the V sound before the iris cut.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.500–2.660 s   “And every colour comes alive”
 Begin at +0.500 s. Quiet repeat with a fresh onset. Finish the V sound before the iris cut.
 Look into the lens and sing the complete quiet repeat, distinct from the first take. Keep her mouth visible through the last V and cut to the iris only on release. Hold almost still; ease forward no more 5 cm through the complete quiet repeat, settling on steady brown eyes before the iris cut.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -4275,6 +4340,7 @@ assets/s073-source-match-r57.png    Established empty theatre, silver outfit and
 references/locked-characters/01-heroine-face.png    Mandatory original face
 references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
 assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 ────────────────────────
 
@@ -4294,13 +4360,12 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 Return to the world through her iris. A real upward eye movement leads the changing reflection.
 Single-eye macro, 100mm; effectively locked for the short insert.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · Instrumental or breath
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s096b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
@@ -4308,6 +4373,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4327,13 +4393,12 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 Fingers uncurl in succession and the wrist follows. The bracelet slides a little towards the hand.
 Oblique hand detail, 100mm; tiny track along fingers only.
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · Instrumental or breath
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s097-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
@@ -4341,6 +4406,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4360,7 +4426,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 She closes her eyes on an exhale, lifts her chin and lets her shoulders fall. The ends of the curls keep moving.
 Close side profile, 85mm; shallow partial arc that retains the same side.
 
@@ -4374,6 +4441,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4393,7 +4461,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 She opens her eyes, tracks the current and inhales. Ribs rise before she lengthens through the spine.
 High intimate portrait, 65mm; small descent with tilt to retain eye position.
 
@@ -4407,6 +4476,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4426,7 +4496,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Weight leaves the heels, knees soften and arms float away from her sides. The hem starts to lift after her hips.
 Low three-quarter medium, 50mm; small upward crane and shallow arc only.
 
@@ -4440,6 +4511,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4459,13 +4531,12 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
 Both heels peel off stone, toes flex then release, left anklet glints. Show daylight under BOTH feet before leaving the close-up.
 Floor-level fixed view. Keep the contact shadows in frame.
 Continuous body motion independent of the camera and ribbons. No rigid layer.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · Instrumental or breath
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s099-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
@@ -4473,6 +4544,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4492,7 +4564,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 From that exact clearance, ascend with one knee trailing and the other extending. Hips drift off axis, arms counterbalance, toes relax. Curls and hem lag, then lift. Never crop her head.
 Crane up with the airborne figure, framing her full body while the court drops away.
 Continuous body motion independent of the camera and ribbons. No rigid layer.
@@ -4506,6 +4579,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4525,7 +4599,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Ease the rise into a free aerial half-turn. One leg extends as the other knee bends. Chest opens and arms sweep at different heights. Keep the court far below.
 A short arc keeping her face and both feet readable against the distant arch.
 Continuous body motion independent of the camera and ribbons. No rigid layer.
@@ -4539,6 +4614,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4558,7 +4634,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Match the turn. Eyes lead a small head tilt, a strand crosses her cheek and her lips part on a real inhale. Preserve the original jaw.
 Eye-height three-quarter close-up, 85mm; tiny approach, no orbit during the emotional pause.
 Continuous body motion independent of the camera and ribbons. No rigid layer.
@@ -4572,6 +4649,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4591,7 +4669,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Rear wide. She reaches out, rolls one shoulder and opens both arms, legs gently scissoring as the hips turn. She continues travelling over the islands with independent hair and cloth motion.
 Pull back from behind. Keep enough contrast to see her arms and changing knee angle.
 Continuous body motion independent of the camera and ribbons. No rigid layer.
@@ -4605,6 +4684,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4624,7 +4704,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Her gaze turns with the current. Chin follows, hair flows across the far shoulder and she exhales. Keep her suspended while the light passes.
 Medium portrait, 65mm; short continued arc, end behind partial light veil.
 Continuous body motion independent of the camera and ribbons. No rigid layer.
@@ -4638,6 +4719,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 ────────────────────────
 
@@ -4657,7 +4739,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Composite two moving takes. In the portrait let her inhale, blink and settle her gaze. In the distant figure finish the turn with a slow knee extension, arm drift and moving curls. Stay aloft and alive through the audio tail.
 Slow pullback in the distant layer, steady framing in the portrait. Both subjects move.
 Continuous body motion independent of the camera and ribbons. No rigid layer.
@@ -4671,3 +4754,4 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.

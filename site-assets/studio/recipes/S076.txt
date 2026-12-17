@@ -13,12 +13,13 @@ CHECK    Make the singer visible for the first syllable. No singing by the navy-
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:12.700 for 5 s. Begin at +0.500 s. Perform the complete phrase, including the part covered by the inserts.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.500–3.860 s   “I can feel it on my skin”
 Begin at +0.500 s. Perform the complete phrase, including the part covered by the inserts.
 Show the opening of the full line in profile. Keep the mic below the lips and continue the complete take under the water inserts. Intimate profile, 85mm; hold, with at most a very shallow partial arc.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -28,12 +29,13 @@ references/locked-characters/02-heroine-profile-hair.png    Original hair length
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
 assets/s073-source-match-r57.png    Same empty fantasy theatre, silver outfit and stand microphone.
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 OPENING
-Open S076 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Show the opening of the full line in profile. Intimate profile, 85mm; hold, with at most a very shallow partial arc.
+Open S076 in the approved design. Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips. Show the opening of the full line in profile. Intimate profile, 85mm; hold, with at most a very shallow partial arc.
 
 EXIT
-Show the opening of the full line in profile. Keep the mic below the lips and continue the complete take under the water inserts. Preserve the same face, costume and scale through the last frame. Intimate profile, 85mm; hold, with at most a very shallow partial arc.
+Show the opening of the full line in profile. Keep the mic below the lips and continue the complete take under the water inserts. Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Preserve the same face, costume and scale through the last frame. Intimate profile, 85mm; hold, with at most a very shallow partial arc.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / lighting-weather.

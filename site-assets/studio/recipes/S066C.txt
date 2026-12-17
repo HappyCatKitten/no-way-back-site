@@ -14,7 +14,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Continue dissolving through the same eyes and hair. Blue foliage appears in the shadows.
 Portrait layer stays locked. A very slow matching advance in the separate world plate spreads architectural detail across the frame, with soft feathered opacity masks; no face/room morph.
 
@@ -27,12 +28,13 @@ assets/s066c-source-match-r57.png    Reviewed representative phase endpoint; mat
 references/locked-characters/01-heroine-face.png    Original adult face identity; eyelids closed in chair only.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back chestnut hair with full intact hairline.
 assets/s066f-source-match-r57.png    Approved clean entrance wide: same arch, grounded virtual heroine and moon/island geography.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 OPENING
-Open S066C in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Continue dissolving through the same eyes and hair. Portrait layer stays locked. A very slow matching advance in the separate world plate spreads architectural detail across the frame, with soft feathered opacity masks; no face/room morph.
+Open S066C in the approved design. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout. Continue dissolving through the same eyes and hair. Portrait layer stays locked. A very slow matching advance in the separate world plate spreads architectural detail across the frame, with soft feathered opacity masks; no face/room morph.
 
 EXIT
-Continue dissolving through the same eyes and hair. Blue foliage appears in the shadows. Preserve the same face, costume and scale through the last frame. Portrait layer stays locked. A very slow matching advance in the separate world plate spreads architectural detail across the frame, with soft feathered opacity masks; no face/room morph.
+Continue dissolving through the same eyes and hair. Blue foliage appears in the shadows. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Preserve the same face, costume and scale through the last frame. Portrait layer stays locked. A very slow matching advance in the separate world plate spreads architectural detail across the frame, with soft feathered opacity masks; no face/room morph.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

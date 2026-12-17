@@ -14,7 +14,8 @@ AUDIO    Soundtrack only. No lip sync. 03:17.620–03:20.200 “As the room begi
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Dance from frame one. Dip through the knees, sweep both arms low, take two lateral steps, pivot and rise into a high reach. Land into a flowing side step. Hair and hem lag the turn. Maintain the same facial proportions as she comes round.
 One continuous clockwise 360° low full-body orbit in 3.731 seconds. Level horizon and constant subject scale. She dances independently of camera rotation.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -27,12 +28,13 @@ assets/s078a-source-match-r57.png    User-selected04 individual960×540 FIRST or
 references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
 assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 OPENING
-Open S078A in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Dance from frame one. One continuous clockwise 360° low full-body orbit in 3.731 seconds. Level horizon and constant subject scale. She dances independently of camera rotation.
+Open S078A in the approved design. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout. Dance from frame one. One continuous clockwise 360° low full-body orbit in 3.731 seconds. Level horizon and constant subject scale. She dances independently of camera rotation.
 
 EXIT
-Dance from frame one. Dip through the knees, sweep both arms low, take two lateral steps, pivot and rise into a high reach. Land into a flowing side step. Hair and hem lag the turn. Maintain the same facial proportions as she comes round. Preserve the same face, costume and scale through the last frame. One continuous clockwise 360° low full-body orbit in 3.731 seconds. Level horizon and constant subject scale. She dances independently of camera rotation.
+Dance from frame one. Dip through the knees, sweep both arms low, take two lateral steps, pivot and rise into a high reach. Land into a flowing side step. Hair and hem lag the turn. Maintain the same facial proportions as she comes round. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Preserve the same face, costume and scale through the last frame. One continuous clockwise 360° low full-body orbit in 3.731 seconds. Level horizon and constant subject scale. She dances independently of camera rotation.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

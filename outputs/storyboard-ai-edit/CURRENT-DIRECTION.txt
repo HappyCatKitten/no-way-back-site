@@ -14,6 +14,8 @@ Only the silver-dress stage performer sings. Every overlapping caption appears i
 
 Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.
 
+Attach the blue-dress sheet to the exploration, dance and flight. Use the silver sheet for stage performances. Check faces against the original front and profile at the start, every quarter turn and end, including the distant figure and portrait in S102. The arcade sheet sets the hem.
+
 R68 is a review proposal. New studies show staging only. No replacement takes have been approved or submitted.
 
 00:00.000 – 00:13.300     The city descent     Retain
@@ -74,7 +76,7 @@ Check   Follow her boots, right-hand case and the door gap. No forward step, reo
 S044A   S044B   S044C   S045   S046   S046B   S047   S047B   S048
 The short trip home, costume change and run work if the case and the transition to the racer remain clear.
 Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.
-Check   The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+Check   The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 02:03.750 – 02:12.420     Find her friend     Rebuild
 S048B   S049   S050   S051   S051B
@@ -85,8 +87,8 @@ Check   The seated woman looks up and right. Her standing friend looks down and 
 02:12.420 – 02:21.200     From the racer to Street Fighter II     Rebuild
 S051C   S052   S053   S054
 At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.
-Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.
-Check   Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.
+Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. The orange upright takes one space in the bank and matches the width of the adjoining purple space game. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.
+Check   Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 02:21.200 – 02:34.700     Power at home     Retain
 S054B   S055   S057   S058   S059   S060

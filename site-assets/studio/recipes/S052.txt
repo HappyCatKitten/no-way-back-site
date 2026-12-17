@@ -2,40 +2,40 @@ S052    02:13.950 – 02:15.750    From the racer to Street Fighter II
 
 At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.
 
-Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
+Begin close behind their touching shoulders looking diagonally right. They fill the width of one standard Street Fighter II upright. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
 
 Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.
 
 Into S053 · Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.
 
-CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.
+CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 AUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
-Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Begin close behind their touching shoulders looking diagonally right. They fill the width of one standard Street Fighter II upright. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
 Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:10.770–02:14.870 “You reach across the room”
 Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-assets/s052-source-match-r57.png    Original layout of the control deck, match and screen.
+assets/s052-source-match-r57.png    Control positions and game state only. Use the revised S051C for physical scale.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
-revisions/r68/arcade.png    Entry only. Cut to the approved controls. Proposed study.
+revisions/r68/arcade.png    Keep the same cabinet scale at shoulder height. Cut to the approved controls. Proposed study.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 revisions/r68/approach.png    Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.
 
 OPENING
-Open S052 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Begin close behind their touching shoulders looking diagonally right. Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.
+Open S052 in the approved design. Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Begin close behind their touching shoulders looking diagonally right. Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.
 
 EXIT
-Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round. Preserve the same face, costume and scale through the last frame. Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.
+Begin close behind their touching shoulders looking diagonally right. They fill the width of one standard Street Fighter II upright. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round. Preserve the same face, costume and scale through the last frame. Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

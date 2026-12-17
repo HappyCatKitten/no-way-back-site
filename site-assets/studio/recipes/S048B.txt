@@ -14,7 +14,7 @@ AUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have 
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.
 Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.
 
@@ -26,11 +26,11 @@ REFERENCES
 assets/s048b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 OPENING
-Open S048B in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. The friend reaches from screen-right and taps the shoulder nearest her once. Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.
+Open S048B in the approved design. Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. The friend reaches from screen-right and taps the shoulder nearest her once. Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.
 
 EXIT
 The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap. Preserve the same face, costume and scale through the last frame. Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.

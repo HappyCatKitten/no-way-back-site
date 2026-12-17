@@ -14,7 +14,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Pick up the landing in a high oblique wide. She opens from the bent knees into a travelling turn, one arm trailing. Hold the full body through the turn. No second jump or recycled feet.
 High oblique tracking the turn without cutting back to the feet.
 Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.
@@ -28,12 +29,13 @@ assets/s078a-source-match-r57.png    Established circular court, night palette a
 references/locked-characters/01-heroine-face.png    Original face identity
 references/locked-characters/02-heroine-profile-hair.png    Original hair length/silhouette
 references/world-palette/user-s097b-palette.png    User-approved S097/S097B dark palette and selective multicolour light only
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 OPENING
-Open S087 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Pick up the landing in a high oblique wide. High oblique tracking the turn without cutting back to the feet.
+Open S087 in the approved design. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout. Pick up the landing in a high oblique wide. High oblique tracking the turn without cutting back to the feet.
 
 EXIT
-Pick up the landing in a high oblique wide. She opens from the bent knees into a travelling turn, one arm trailing. Hold the full body through the turn. No second jump or recycled feet. Preserve the same face, costume and scale through the last frame. High oblique tracking the turn without cutting back to the feet.
+Pick up the landing in a high oblique wide. She opens from the bent knees into a travelling turn, one arm trailing. Hold the full body through the turn. No second jump or recycled feet. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Preserve the same face, costume and scale through the last frame. High oblique tracking the turn without cutting back to the feet.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

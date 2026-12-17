@@ -8,13 +8,13 @@ Macro at coin-panel height, 100mm; locked shot, one action completed within the 
 
 Into S047 · Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone.
 Her fingers push one quarter into the slot and withdraw. She stays in the seat.
 Macro at coin-panel height, 100mm; locked shot, one action completed within the short duration.
 
@@ -26,10 +26,10 @@ REFERENCES
 assets/s046b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 OPENING
-Open S046B in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone. Her fingers push one quarter into the slot and withdraw. Macro at coin-panel height, 100mm; locked shot, one action completed within the short duration.
+Open S046B in the approved design. Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone. Her fingers push one quarter into the slot and withdraw. Macro at coin-panel height, 100mm; locked shot, one action completed within the short duration.
 
 EXIT
 Her fingers push one quarter into the slot and withdraw. She stays in the seat. Preserve the same face, costume and scale through the last frame. Macro at coin-panel height, 100mm; locked shot, one action completed within the short duration.

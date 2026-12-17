@@ -14,7 +14,8 @@ AUDIO    Soundtrack only. No lip sync. 02:53.560–02:55.760 “I still turn whe
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Her eyes turn first at the sound of her name, head follows. Nobody appears. She looks down to the leaf.
 Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
 
@@ -28,12 +29,13 @@ references/locked-characters/01-heroine-face.png    Mandatory original adult fac
 references/locked-characters/02-heroine-profile-hair.png    Original mid-back chestnut hair; no length extension.
 assets/s067-world-barefoot.jpg    Original entrance location, navy dress and barefoot/left-anklet continuity.
 assets/s066f-source-match-r57.png    Same entrance arch columns/moon/islands and grounded arrival reference.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 OPENING
-Open S067 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Her eyes turn first at the sound of her name, head follows. Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
+Open S067 in the approved design. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout. Her eyes turn first at the sound of her name, head follows. Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
 
 EXIT
-Her eyes turn first at the sound of her name, head follows. Nobody appears. She looks down to the leaf. Preserve the same face, costume and scale through the last frame. Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
+Her eyes turn first at the sound of her name, head follows. Nobody appears. She looks down to the leaf. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Preserve the same face, costume and scale through the last frame. Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

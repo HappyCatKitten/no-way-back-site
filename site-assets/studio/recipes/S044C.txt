@@ -8,13 +8,13 @@ High rear oblique, 35mm; short descending follow along the stair diagonal, raili
 
 Into S045 · Continue the run towards the arcade sign, looking towards the racing cabinet.
 
-CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.
+CHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Match the short pleats to the relaxed fingertips in the arcade wardrobe sheet. Keep the pouch, socks and platform Mary Janes through the run.
 
 AUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone.
 Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.
 High rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.
 
@@ -26,11 +26,11 @@ REFERENCES
 assets/s044c-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
-revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
 revisions/arcade-stairs-r34/source-stairs.png    Approved stairwell camera, architecture and dark lighting only; superseded clothing/action.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 
 OPENING
-Open S044C in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone. Now in arcade clothes with hands free, she runs lightly down the stairs. High rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.
+Open S044C in the approved design. Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Alone. Now in arcade clothes with hands free, she runs lightly down the stairs. High rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.
 
 EXIT
 Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread. Preserve the same face, costume and scale through the last frame. High rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.

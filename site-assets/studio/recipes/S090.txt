@@ -13,13 +13,14 @@ CHECK    Check every word at native speed and frame by frame. Reject a missing o
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:43.500 for 9 s. One continuous rounded vowel from +0.500 s to +7.940 s. The angle may change without a new onset.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.500–7.940 s   “Ooh”
 One continuous rounded vowel from +0.500 s to +7.940 s. The angle may change without a new onset.
 In silver, shape one sustained rounded O, swaying at the mic. Keep supporting the note straight across the next angle. Subtle portrait push for four seconds. Keep the mic below the mouth.
 Continue the same vowel with eyes closed and both hands on the mic. No extra attack. Open her eyes in preparation for the declaration. Advance approximately 15 cm over3.440s with a stable horizon; face remains framed and both eyes closed.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -28,13 +29,14 @@ assets/s073-source-match-r57.png    Established empty theatre, silver outfit and
 references/locked-characters/01-heroine-face.png    Mandatory original face
 references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
 assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 assets/s088a-source-match-r57.png    Same vocal take and identity.
 
 OPENING
-Open S090 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Continue the same vowel with eyes closed and both hands on the mic. Advance approximately 15 cm over3.440s with a stable horizon; face remains framed and both eyes closed.
+Open S090 in the approved design. Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips. Continue the same vowel with eyes closed and both hands on the mic. Advance approximately 15 cm over3.440s with a stable horizon; face remains framed and both eyes closed.
 
 EXIT
-Continue the same vowel with eyes closed and both hands on the mic. No extra attack. Open her eyes in preparation for the declaration. Preserve the same face, costume and scale through the last frame. Advance approximately 15 cm over3.440s with a stable horizon; face remains framed and both eyes closed.
+Continue the same vowel with eyes closed and both hands on the mic. No extra attack. Open her eyes in preparation for the declaration. Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Preserve the same face, costume and scale through the last frame. Advance approximately 15 cm over3.440s with a stable horizon; face remains framed and both eyes closed.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

@@ -14,7 +14,8 @@ AUDIO    Soundtrack only. No lip sync. Instrumental or breath
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 She closes her eyes on an exhale, lifts her chin and lets her shoulders fall. The ends of the curls keep moving.
 Close side profile, 85mm; shallow partial arc that retains the same side.
 
@@ -28,12 +29,13 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 OPENING
-Open S097B in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. She closes her eyes on an exhale, lifts her chin and lets her shoulders fall. Close side profile, 85mm; shallow partial arc that retains the same side.
+Open S097B in the approved design. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout. She closes her eyes on an exhale, lifts her chin and lets her shoulders fall. Close side profile, 85mm; shallow partial arc that retains the same side.
 
 EXIT
-She closes her eyes on an exhale, lifts her chin and lets her shoulders fall. The ends of the curls keep moving. Preserve the same face, costume and scale through the last frame. Close side profile, 85mm; shallow partial arc that retains the same side.
+She closes her eyes on an exhale, lifts her chin and lets her shoulders fall. The ends of the curls keep moving. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Preserve the same face, costume and scale through the last frame. Close side profile, 85mm; shallow partial arc that retains the same side.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

@@ -14,10 +14,10 @@ AUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
+Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.
 Intimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:10.770–02:14.870 “You reach across the room”
 Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
@@ -26,13 +26,14 @@ REFERENCES
 assets/s051-source-match-r57.png    Selected individual representative; retain native art and composition, prepare first action instant separately.
 assets/s050-source-match-r57.png    Previous reassurance, current heroine/friend faces and arcade wardrobe/light.
 assets/s053-source-match-r57.png    Current face/hair/outfit/arcade drawing reference and future game reaction.
-assets/s052-source-match-r57.png    Original layout of the control deck, match and screen.
-assets/s051c-source-match-r57.png    Original aisle perspective. Follow the outfit sheet for the hem.
+assets/s052-source-match-r57.png    Control positions and game state only. Use the revised S051C for physical scale.
+assets/s051c-source-match-r57.png    Aisle perspective only. Use the revised S051C for the width of the cabinet and skirt hem.
 assets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.
-revisions/r17/arcade-outfit-reference.png    Costume reference. Keep covered mid-thigh hem and pouch.
+../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
+revisions/r68/approach.png    Keep one standard cabinet width. Follow this reference for the two adjacent machines.
 
 OPENING
-Open S051 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. She finishes standing beside her friend. Intimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.
+Open S051 in the approved design. Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. She finishes standing beside her friend. Intimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.
 
 EXIT
 She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge. Preserve the same face, costume and scale through the last frame. Intimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.

@@ -13,12 +13,13 @@ CHECK    Make the singer visible for the first syllable. No singing by the navy-
 AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:06.440 for 4 s. Begin singing at +0.600 s. Hold the release before returning to the pool.
 
 PROMPT
-One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
 +0.600–2.640 s   “No way back”
 Begin singing at +0.600 s. Hold the release before returning to the pool.
 In silver, lean into the stand mic on the first word. Round the opening vowel, close for B and release the last consonant. Finish the breath in the same wide. Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Use the original brown almond eyes, brow, jaw, skin value, stage jewellery and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
@@ -27,12 +28,13 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/03-popstar-dress-v2.png    Popstar turnaround, original portraits and stage jewellery.
 
 OPENING
-Open S073 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. In silver, lean into the stand mic on the first word. Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
+Open S073 in the approved design. Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips. In silver, lean into the stand mic on the first word. Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
 
 EXIT
-In silver, lean into the stand mic on the first word. Round the opening vowel, close for B and release the last consonant. Finish the breath in the same wide. Preserve the same face, costume and scale through the last frame. Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
+In silver, lean into the stand mic on the first word. Round the opening vowel, close for B and release the last consonant. Finish the breath in the same wide. Use the silver popstar character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Preserve the same face, costume and scale through the last frame. Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

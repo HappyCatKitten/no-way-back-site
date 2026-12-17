@@ -14,7 +14,8 @@ AUDIO    Soundtrack only. No lip sync. 03:09.610–03:12.750 “The sunset fades
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.
+Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background.
 Back in navy, walk along the near rim. She looks down and bends towards the water, feet on stone. No lip performance.
 Eye-height side environmental wide, 35mm; track with the last step, then stop as she lowers. Deep indigo night, no bright sun.
 
@@ -28,12 +29,13 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
 assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+../../site-assets/studio/02-blue-dress-v3.png    Blue dress turnaround, original portraits, bare feet and left anklet.
 
 OPENING
-Open S074 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Back in navy, walk along the near rim. Eye-height side environmental wide, 35mm; track with the last step, then stop as she lowers. Deep indigo night, no bright sun.
+Open S074 in the approved design. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout. Back in navy, walk along the near rim. Eye-height side environmental wide, 35mm; track with the last step, then stop as she lowers. Deep indigo night, no bright sun.
 
 EXIT
-Back in navy, walk along the near rim. She looks down and bends towards the water, feet on stone. No lip performance. Preserve the same face, costume and scale through the last frame. Eye-height side environmental wide, 35mm; track with the last step, then stop as she lowers. Deep indigo night, no bright sun.
+Back in navy, walk along the near rim. She looks down and bends towards the water, feet on stone. No lip performance. Use the barefoot blue-dress character sheet as a design reference only. Keep the same facial proportions as the front and profile portraits at every scale. Check her eyes, jaw and hairline as she turns and when she faces us again. Preserve the lighting and framing of the shot. Never reproduce labels, multiple views or the sheet background. Preserve the same face, costume and scale through the last frame. Eye-height side environmental wide, 35mm; track with the last step, then stop as she lowers. Deep indigo night, no bright sun.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

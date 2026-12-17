@@ -41,7 +41,23 @@ assert.equal(p.shots.at(-1).review.frameOut,6558)
 const prompt=id=>p.shots.find(s=>s.id===id).prompt
 assert.equal(prompt('S091'),prompt('S092'))
 assert(prompt('S092').includes("I'm not coming back"))
-for(const id of ['S051C','S052','S053','S054'])assert(prompt(id).includes('diagonal aisle') && prompt(id).includes('mid-thigh'))
+for(const id of ['S051C','S052','S053','S054'])assert(prompt(id).includes('diagonal aisle') && prompt(id).includes('fingertip height'))
+for(const id of ['S051','S051B','S051C','S052','S053','S054']){
+ const shot=p.shots.find(s=>s.id===id)
+ assert(shot.prompt.includes('one standard cabinet width'))
+ assert(shot.references.includes('revisions/r68/approach.png'))
+}
+for(const q of p.shots.filter(s=>s.start>=168.95)){
+ const stage=!!q.guide||['S095','S095B'].includes(q.id)
+ assert(q.review.sheet.endsWith(stage?'03-popstar-dress-v2.png':'02-blue-dress-v3.png'),q.id)
+ assert(q.inputImages.includes(q.review.sheet))
+ for(const path of q.inputImages)assert(fs.existsSync(board+path)&&q.references.includes(path),path)
+ if(q.start>=198&&q.end-q.start>2.2){
+  assert(q.inputImages.some(p=>p.endsWith('01-heroine-face.png')),q.id)
+  assert(q.inputImages.some(p=>p.endsWith('02-heroine-profile-hair.png')),q.id)
+  assert(q.prompt.includes('character sheet'),q.id)
+ }
+}
 assert(prompt('S022').includes('work side of the bench'))
 assert(prompt('S023').includes('open corner'))
 assert.equal(p.shots.filter(s=>s.review.study).length,4)
