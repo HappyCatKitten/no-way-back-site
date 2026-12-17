@@ -14,8 +14,8 @@
     },
     {
       "path": "index.html",
-      "sha256": "18a3aa42c929f4549b45fea6e85b33f5d1c2cce93bcfd42287614828fa512e4d",
-      "bytes": 31432
+      "sha256": "d05812af19138e32ad79d03c687b0d1aa7fb7f4eb3439f8b447bc259c14041e6",
+      "bytes": 31434
     },
     {
       "path": "media/captions-verification.json",
@@ -59,8 +59,8 @@
     },
     {
       "path": "outputs/storyboard-ai-edit/CURRENT-DIRECTION.txt",
-      "sha256": "82c5cec8157b18f28f2830b3ea475a19ed0764cd6a4839286bbb9d88ff13ef91",
-      "bytes": 12658
+      "sha256": "4013bd4549bbb4014cc2c2e548ae7762bd76e88ab8a81a671fa9cf69a6c16a1f",
+      "bytes": 12787
     },
     {
       "path": "outputs/storyboard-ai-edit/assets/s001-character-r14.jpg",
@@ -1594,8 +1594,8 @@
     },
     {
       "path": "outputs/storyboard-ai-edit/data.js",
-      "sha256": "0fb87a4594b5c7a33649507cb4f70581139a1dd51416eaa9f82fec8522e6fa2f",
-      "bytes": 1916156
+      "sha256": "a84730d701ece3a5b69e407dbc3ac07cc2efb060a3e744fb243ddbb661010b38",
+      "bytes": 1940844
     },
     {
       "path": "outputs/storyboard-ai-edit/edit-highlights.js",
@@ -1604,8 +1604,8 @@
     },
     {
       "path": "outputs/storyboard-ai-edit/index.html",
-      "sha256": "d8f6ce22b254ecaadc85b0ace7e3edc82e526fb554ad928e16b065a3bdde84aa",
-      "bytes": 13506
+      "sha256": "27b2f2263afe506960ef4844dd553e43fc107070420645902e7db6b6fd06ab0a",
+      "bytes": 13509
     },
     {
       "path": "outputs/storyboard-ai-edit/player.js",
@@ -1614,8 +1614,8 @@
     },
     {
       "path": "outputs/storyboard-ai-edit/production-handoff.txt",
-      "sha256": "df75ea5902538bfa5093918450de8f0fd74c81f4d1e2c7dbeae6ddb1a41786e2",
-      "bytes": 325073
+      "sha256": "f27d801a0354b6344457a7c31850b5670905f2eb528150db50070a519b5d05d8",
+      "bytes": 330698
     },
     {
       "path": "outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png",
@@ -1639,8 +1639,8 @@
     },
     {
       "path": "outputs/storyboard-ai-edit/review.html",
-      "sha256": "24666396bf651be56e2811bce25908ec31e12ea4c4e88c143ba195dc0e1f3cc2",
-      "bytes": 14157
+      "sha256": "5b0cfc51b93ff96fb4c9e5be9098edfe4b24c5fa66962a9be026a6531de36240",
+      "bytes": 15368
     },
     {
       "path": "outputs/storyboard-ai-edit/revisions/arcade-stairs-r34/source-stairs.png",
@@ -1673,44 +1673,59 @@
       "bytes": 1909670
     },
     {
+      "path": "outputs/storyboard-ai-edit/revisions/r68/Arcade-contact-sheet.jpg",
+      "sha256": "6b61635ff999b0bee9618339136dbf098b7509a4b21218cc8cf2069b477b272c",
+      "bytes": 1142303
+    },
+    {
+      "path": "outputs/storyboard-ai-edit/revisions/r68/Market-contact-sheet.jpg",
+      "sha256": "48def6bcd7fb7583589b3208a6b4c523b1b1042631ca9571d22c321016a68a34",
+      "bytes": 947260
+    },
+    {
       "path": "outputs/storyboard-ai-edit/revisions/r68/approach.png",
-      "sha256": "793c4ef33bb3a77184c4add19b3279a4474574ad9fd923f8a706ebffbb4c5039",
-      "bytes": 2755386
+      "sha256": "a8c87521fc5f05d6bdf75dc4261908b69175686d515f92aa304d65cc35b41638",
+      "bytes": 2269017
     },
     {
       "path": "outputs/storyboard-ai-edit/revisions/r68/arcade.png",
-      "sha256": "94658a8a90c7acd9532b58866808d6d09863c330b92ab7eddaac10506ea5a862",
-      "bytes": 2451608
+      "sha256": "e779f05698a99a73c0c30b2818fcb031205ce51b162ce50a89115e8736c977f7",
+      "bytes": 2402404
+    },
+    {
+      "path": "outputs/storyboard-ai-edit/revisions/r68/corner.png",
+      "sha256": "0c01b3e42349beb0cc5b4fa4a77a42f92b49fbeffef1e8554f8c2e5d8e83b73d",
+      "bytes": 1923138
     },
     {
       "path": "outputs/storyboard-ai-edit/revisions/r68/market.png",
-      "sha256": "fc6ddf8a3de974af2b42932a2b0dba29071e669214c70fd73965fbb20502472c",
-      "bytes": 2192684
+      "sha256": "20767c23b2af5c4bb22d064d9021033a9b500a3b37f9b65aaa147d0bbb64d274",
+      "bytes": 1873206
     },
     {
       "path": "outputs/storyboard-ai-edit/revisions/r68/plan.json",
-      "sha256": "8c84199a2fa15138fab918a6850688b4299120b04302a2692adef2bf99b5a533",
-      "bytes": 517572
+      "sha256": "4b12961ad199a9ef6b43b0cea1ddd8093713a10aae6237a284aea03ef781280f",
+      "bytes": 526654
     },
     {
       "path": "outputs/storyboard-ai-edit/revisions/r68/studies.txt",
-      "sha256": "c0a36522e88cd37019925387566afffc5b14032e2d922fc00ea6b82f65f1ed45",
-      "bytes": 6809
+      "sha256": "4ecb032dc87a30a935e2005fe7511d19870c21b1687f3f4bd42065ce434fdace",
+      "bytes": 9809
     },
     {
       "path": "outputs/storyboard-ai-edit/scene-review.txt",
-      "sha256": "84bc18b24194567b2cf0256c2d0fa04e3652778d501e7115c242c5c85f465907",
-      "bytes": 31209
+      "sha256": "06fd7423e6614d2cb842f18677fab408412c554076e69b8d0eef36e6ee99d34e",
+      "bytes": 31390
     },
     {
       "path": "outputs/storyboard-ai-edit/shot-list.csv",
-      "sha256": "a221f0980c867474f9e13edf57aaa26059a6e1bdee3f3fc69b58347aa90b8d58",
-      "bytes": 209669
+      "sha256": "88f3a18c384ec19ccd1b22a1af6a5e4a10162ba8f9737b6efc6f8520fe4cd709",
+      "bytes": 214841
     },
     {
       "path": "outputs/storyboard-ai-edit/shots.json",
-      "sha256": "6c2259adcdcc2b468943ed0612ef64eac245e5602392f2110a6c4276fcfc24a2",
-      "bytes": 1916137
+      "sha256": "c09bbcdd7a2921e70bcc502fd13c056f33061efdbffc0c3e2420629eb28c0ccb",
+      "bytes": 1940825
     },
     {
       "path": "outputs/storyboard-ai-edit/song.mp3",
@@ -1889,8 +1904,8 @@
     },
     {
       "path": "site-assets/studio/data.js",
-      "sha256": "6e9ab0ca211df6ea02714a166af7616983bca8e7b0f7e11533ec60e91169a4a6",
-      "bytes": 939336
+      "sha256": "b1b6e8f762d3802adfcbd07df1708ff112da63520b47172b7409928b88763cf4",
+      "bytes": 951052
     },
     {
       "path": "site-assets/studio/ex-bf-01-opening-v1.png",
@@ -2044,38 +2059,38 @@
     },
     {
       "path": "site-assets/studio/recipes/S019.txt",
-      "sha256": "d0aa1aeeff8966f36e8eec1c6adc506fa22d2422b62b11cb371cc354a02792b9",
-      "bytes": 5066
+      "sha256": "b6bdf8e25d444061bbf4966569537fc39b171b07dba066589c964f6c0a397988",
+      "bytes": 5179
     },
     {
       "path": "site-assets/studio/recipes/S020.txt",
-      "sha256": "61f5182012d56b1168d06344e71b1b6278596903cecdba8fd4ac50faea072f30",
-      "bytes": 5284
+      "sha256": "20891a2f4534a328eb37b08bab53fabd577a0eccebbfec349dd0554d3949a127",
+      "bytes": 5411
     },
     {
       "path": "site-assets/studio/recipes/S021.txt",
-      "sha256": "825e17865893d53cd52b68d293f4685fc0e37a8b24cac0650f7b58ecb415dc0a",
-      "bytes": 5151
+      "sha256": "85d7157e307eb189b94ad66282cc33cc3093a359be46624288e7688a33c318d2",
+      "bytes": 5554
     },
     {
       "path": "site-assets/studio/recipes/S022.txt",
-      "sha256": "8fd36654184c440f4e10b6569d00e9247f260628fb15058dcc767c6c2254e050",
-      "bytes": 5115
+      "sha256": "40c6003805d9e0e22ba7c0a036d3bf84010f35e682c10088a4176594e0932542",
+      "bytes": 6118
     },
     {
       "path": "site-assets/studio/recipes/S023.txt",
-      "sha256": "8904ece7c03a76e4823b9d024a076b3131e7eb5b00aef0cbadc2bd421edf8b25",
-      "bytes": 5372
+      "sha256": "ddde90b5415624377ad8ee84efbe067f8eba3ba201302082131ff1012bb9a729",
+      "bytes": 6623
     },
     {
       "path": "site-assets/studio/recipes/S023A.txt",
-      "sha256": "c5271085735bc590a1e63d32b258bffc3b7825111e13010b0090ee91c5247535",
-      "bytes": 5250
+      "sha256": "2298854b0e9967b489073b8e50fb01c712beb3db8107daca059b18d8469c732b",
+      "bytes": 5765
     },
     {
       "path": "site-assets/studio/recipes/S024.txt",
-      "sha256": "23673d30222745bc755bc9f4df220e113b7b63430a32faff3433056c13801c5c",
-      "bytes": 4982
+      "sha256": "ee827c0d2d0ed4b8ea8fd10f4d820d84d7ce16643bbdcc09d1a4941677e34cf4",
+      "bytes": 5202
     },
     {
       "path": "site-assets/studio/recipes/S025.txt",
@@ -2179,93 +2194,93 @@
     },
     {
       "path": "site-assets/studio/recipes/S044A.txt",
-      "sha256": "b433994560a8c805ea83982aa62796e01daf11cc91792cbbdab606daff9ffee6",
-      "bytes": 5304
+      "sha256": "7261caf8f90bf7a7b1250a95b084d89afaa3f8474c5bf997153e66d55fcef202",
+      "bytes": 5397
     },
     {
       "path": "site-assets/studio/recipes/S044B.txt",
-      "sha256": "bcd61767405c988df2c628db4eb757016985b37e8809ac96fff167531d94a68e",
-      "bytes": 5036
+      "sha256": "adbe28d333cfbfbade5b4ce1b0b91767f0f6ba4e4da3858501600b75bc8d147d",
+      "bytes": 5129
     },
     {
       "path": "site-assets/studio/recipes/S044C.txt",
-      "sha256": "4dd74ed2b2ba5c26ec1e877c925639f1fcc296ee68039532f13f9401f90e0593",
-      "bytes": 5369
+      "sha256": "289ac3600ac4d6db235ed1c4407791aa719d9024c9ba93b4e52aef26c8acbbff",
+      "bytes": 5852
     },
     {
       "path": "site-assets/studio/recipes/S045.txt",
-      "sha256": "d2120e6ade613126bde36c534fec2210b1ea9594b72ffbf9812909a29f35e906",
-      "bytes": 5019
+      "sha256": "5b839e7074b7de61e39462ab0c2e308a21582902c9588691567175300a6056e4",
+      "bytes": 5502
     },
     {
       "path": "site-assets/studio/recipes/S046.txt",
-      "sha256": "c403aaef88ceb4c3cc2d1167b856c9107b4ce6392b6a091d5fc367d306c5fc69",
-      "bytes": 5186
+      "sha256": "218a22e44d80d5d44bd958258b96b3483765f1b582b9f7c77dc86eb000d5a14f",
+      "bytes": 5669
     },
     {
       "path": "site-assets/studio/recipes/S046B.txt",
-      "sha256": "2c4d760b40bd519045eb7bac06764603b17de5ab88d43a44180544b5655381b5",
-      "bytes": 4759
+      "sha256": "6821cf9de76a09b37620c7093718c77862a8d6317034d248bf11698f1612e8dc",
+      "bytes": 5242
     },
     {
       "path": "site-assets/studio/recipes/S047.txt",
-      "sha256": "61215fe3e7bd9c339e5a08540e408215121e77aab9f1e5d9638cfb04844b53ab",
-      "bytes": 4974
+      "sha256": "0ea7b22cf2e0adfc93d8f93ce5f932fa3a4671964a36dc9be3eacb907d9fc777",
+      "bytes": 5457
     },
     {
       "path": "site-assets/studio/recipes/S047B.txt",
-      "sha256": "f7e4c5ea0504d09100ae559cda0b6b2e0235f4e84f613c7d689fe23b7a7a6cdf",
-      "bytes": 4729
+      "sha256": "74ee850586846c8fcb000f43d22364d4f72b55f3bf86eaca9cecf7991ec51e62",
+      "bytes": 5212
     },
     {
       "path": "site-assets/studio/recipes/S048.txt",
-      "sha256": "837999938f87b027576390c0b487b801650c04837d2cd9913eade7c7ef78be6b",
-      "bytes": 5055
+      "sha256": "3910d8a00cf1eed7fb2c630ba91b9a665ad22772c5d85562f71e14ae432c5f5e",
+      "bytes": 5538
     },
     {
       "path": "site-assets/studio/recipes/S048B.txt",
-      "sha256": "a5e9f5d9b3c56146b876d1834b56b1f74a5756eba58f8cdc40c0ca31c6d642a1",
-      "bytes": 5385
+      "sha256": "d79642b9c9b73f28001210ec7c3d16fc7a9d021b34a948fd18ffb7db19ceb3db",
+      "bytes": 5807
     },
     {
       "path": "site-assets/studio/recipes/S049.txt",
-      "sha256": "c9b3596c32a03166246499a4c6c7b5d999907168d93b5991f349e3afd4452a5f",
-      "bytes": 5255
+      "sha256": "02bdb5f566cf0bf491adaf44fc283fbff2513f5397b0cc6fa310dda218913572",
+      "bytes": 5677
     },
     {
       "path": "site-assets/studio/recipes/S050.txt",
-      "sha256": "b76642cb2858b18796c71c13498dee1605770898a955dce7342c1150851e18b2",
-      "bytes": 5028
+      "sha256": "7fdb567b9e829c9a6dbe4881a614b3d54e432dc8da8378ae7955f8bda2cefac5",
+      "bytes": 5450
     },
     {
       "path": "site-assets/studio/recipes/S051.txt",
-      "sha256": "79cccc1336db7309d114050b07d24b4a6a829dc322929d770815cc56a5f2a708",
-      "bytes": 5860
+      "sha256": "6f23f6b7df841ac5d3a36400a0f8f1efd7be8fe1f28de82b0e0382018002cf80",
+      "bytes": 6502
     },
     {
       "path": "site-assets/studio/recipes/S051B.txt",
-      "sha256": "7bcf303883e4a5b5f6265deaabede4ebfdd4c2830d48152a9471225de5ce37d6",
-      "bytes": 6865
+      "sha256": "aba77ef1f7bcb428a69fe97085f148b3022a9698822bad8c0c6dc76bcbc05764",
+      "bytes": 7041
     },
     {
       "path": "site-assets/studio/recipes/S051C.txt",
-      "sha256": "efecd7173483c9962cf7fbd48a39cb1b4ecf08df1928fba99709bb6d3a5cdfd4",
-      "bytes": 7986
+      "sha256": "d93da2dd4b43da9e708af671ed1ed0f85d9fa2d873e3a75e4e2a304af2a28543",
+      "bytes": 8044
     },
     {
       "path": "site-assets/studio/recipes/S052.txt",
-      "sha256": "d93402e7aea06392e1e0bd4e11db4065ebcd201b3d0164cf9a7c3a98a7a5eaf2",
-      "bytes": 7079
+      "sha256": "5aff0b58e6da9595d21b3166139d0ca7bc249461c96ff749a5f03cb0d095b27f",
+      "bytes": 7009
     },
     {
       "path": "site-assets/studio/recipes/S053.txt",
-      "sha256": "cdd966f9c95487f7154330c210357ea0febd4e1298a2ddc20ec504b40bf03468",
-      "bytes": 6868
+      "sha256": "e0aff71d9e87dff07b4e9e75eb4560881de25edf27b62d4611cd1c9be3abe5ce",
+      "bytes": 6599
     },
     {
       "path": "site-assets/studio/recipes/S054.txt",
-      "sha256": "27d0f94d4145db9f91dfe12af84727f80c3e26435c06f257c212527b95ea7bdc",
-      "bytes": 6312
+      "sha256": "08b272bc5b164258e863b861f059a9b8a32266308e05acf040c0fda9bcb807ad",
+      "bytes": 6106
     },
     {
       "path": "site-assets/studio/recipes/S054B.txt",
@@ -2624,8 +2639,8 @@
     },
     {
       "path": "site-assets/studio/studio.js",
-      "sha256": "c2fb47144a74d0c6ff5afd370da16668ff7b3bf48bfa984fe063317b449da02e",
-      "bytes": 14504
+      "sha256": "c448725e274fd196ed6d40f3a7b237c15e7023228106e891c9b990217a1f7e15",
+      "bytes": 14605
     },
     {
       "path": "site-assets/studio/vocals.mp3",

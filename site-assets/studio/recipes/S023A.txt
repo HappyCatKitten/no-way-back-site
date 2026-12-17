@@ -1,23 +1,23 @@
-S023A    01:01.400 – 01:03.100    Wave, approach, hug
+S023A    01:01.400 – 01:03.100    At the repair stall
 
-The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.
+The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.
 
-Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.
+From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.
 
 Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.
 
 Into S024 · He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.
 
-CHECK    Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.
+CHECK    Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.
 
 AUDIO    Soundtrack only. No lip sync. 01:00.500–01:04.920 “And it moves with you”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 Match the approved clothing, props and room layout.
-Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.
+From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.
 Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.
-
+The taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 01:00.500–01:04.920 “And it moves with you”
 Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
@@ -31,10 +31,10 @@ assets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked 
 assets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.
 
 OPENING
-Open S023A in the approved design. Match the approved clothing, props and room layout. Still on the right, he turns his palm towards the bench. Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.
+Open S023A in the approved design. Match the approved clothing, props and room layout. From that same position at the end of the bench he turns back to the equipment. Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.
 
 EXIT
-Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting. Preserve the same face, costume and scale through the last frame. Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.
+From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place. Preserve the same face, costume and scale through the last frame. Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

@@ -14,7 +14,7 @@ AUDIO    Soundtrack only. No lip sync. 02:05.360–02:07.140 “Into view”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
-Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.
+Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.
 Follow her upward turn, widening enough to include the friend’s eyes.
 
@@ -30,7 +30,7 @@ revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
 
 OPENING
-Open S049 in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Continue the same turn up and right. Follow her upward turn, widening enough to include the friend’s eyes.
+Open S049 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Continue the same turn up and right. Follow her upward turn, widening enough to include the friend’s eyes.
 
 EXIT
 Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles. Preserve the same face, costume and scale through the last frame. Follow her upward turn, widening enough to include the friend’s eyes.

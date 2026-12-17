@@ -34,8 +34,10 @@ footer{color:var(--fog);font-size:13px}audio{width:100%;height:40px;margin-top:8
 #summaryRows button{display:grid;grid-template-columns:100px 1fr auto;text-align:left;width:100%;background:transparent;gap:10px;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0}
 #summaryRows span{color:var(--fog);font:12px monospace}#summaryRows em{color:var(--gold);font-style:normal;font-size:13px}
 @media(max-width:870px){.grid{grid-template-columns:1fr}.intro{display:block}.intro>.nav{margin-top:16px}#chapters{flex-basis:100%}#summaryRows button{grid-template-columns:57px 1fr auto}.intro p{font-size:14px}header{padding-bottom:13px}main{padding-top:12px}.row time{font-size:12px}}
+#comparisons img{display:block;width:100%}#comparisons button{display:block;width:100%;margin:12px 0;padding:0;cursor:zoom-in;overflow:hidden}
+dialog{background:#0a0c13;color:white;border:1px solid var(--line);max-width:98vw;padding:0}dialog::backdrop{background:#000d}dialog img{width:max(1220px,96vw);display:block}dialog form{position:sticky;top:0;left:0;padding:5px;text-align:right}
 </style></head>
-<body><header><div><b>NO WAY BACK</b>　<small>R68 / Director review</small></div><nav><a id="openBoard" href="index.html">Storyboard</a><a href="#overview">21 sequences</a><a href="#rules">Continuity</a><a id="bank" href="revisions/r68/plan.json" download>Shot plan ↓</a></nav></header>
+<body><header><div><b>NO WAY BACK</b>　<small>R68 / Director review</small></div><nav><a id="openBoard" href="index.html">Storyboard</a><a href="#overview">21 sequences</a><a href="#sheets">Contact sheets</a><a href="#rules">Continuity</a><a id="bank" href="revisions/r68/plan.json" download>Shot plan ↓</a></nav></header>
 <main><div class="intro"><div><small style="color:var(--gold)">First cut · changes proposed</small><h1>Continuity review</h1><p>138 shots · 46 lyric cues · 04:33.285 &nbsp; / &nbsp; Original timing preserved. No new video has been rendered.</p></div><div class="nav"><button data-go="S022">Market</button><button data-go="S051C">Approach</button><button data-go="S052">Arcade</button><button data-go="S092">“I’m not”</button><button data-go="S099">Liftoff</button></div></div>
 <div class="nav" id="filters"><select id="chapters" aria-label="Sequence"></select><select id="pick" aria-label="Shot"></select><button id="back" aria-label="Previous shot">←</button><button id="forward" aria-label="Next shot">→</button><span id="num"></span></div>
 <div class="grid"><article>
@@ -54,11 +56,15 @@ footer{color:var(--fog);font-size:13px}audio{width:100%;height:40px;margin-top:8
 <details id="prompt"><summary>Read the full animation prompt</summary><pre id="words"></pre><button id="copy">Copy prompt</button> <span id="copied" role="status"></span></details>
 <details><summary>Reference frames</summary><p id="ref"></p><p class="muted">Use the approved portraits and the desired exit pose as visual references. Verify the actual last frame before using it to guide the next shot. Muse does not currently list exact frame locks on OpenRouter.</p></details>
 </article></div>
+<div class="under" id="sheets"><small>Existing frames above · revised sequence below</small><h2>Contact sheets</h2>
+<p class="muted">Select a sheet to enlarge. Teal outlines mark the proposed drawings. Repeated shot numbers show movement within the same cut.</p>
+<div id="comparisons"></div></div>
+<dialog id="largeSheet"><form method="dialog"><button>Close ×</button></form><img id="detail" alt="Full-size contact sheet"></dialog>
 <div class="under" id="overview"><small>First cut / edit decisions</small><h2>Sequence index</h2><div id="summaryRows"></div></div>
 <div id="rules" class="under"><h2>Continuity rules</h2><ol id="standards"></ol><p>Every frame of the first cut was decoded and checked for changes. Visual review used six frames per shot plus closer samples around difficult transitions. Caption times are estimates. Check the visible mouth against the recording, including consonants, breath and release.</p>
-<p>The three new keyframe studies show the intended staging. Preserve the approved faces and colours. Check hand placement before production.</p></div></main>
+<p>The four new keyframe studies show the intended staging. Preserve the approved faces and colours. Check hand placement before production.</p></div></main>
 <footer>R68 · Review only &nbsp; / &nbsp; Use ← and → to step between shots. &nbsp; <a href="https://openrouter.ai/meta/muse-video-2">Muse Video 2</a> · <a href="https://openrouter.ai/api/v1/videos/models">Model capabilities</a></footer>
-<script src="data.js?rev=r68"></script>
+<script src="data.js?rev=r68b"></script>
 <script>
 const $=id=>document.getElementById(id), d=window.STORYBOARD, rows=d.shots, rev=d.review
 const fmt=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+(t%60).toFixed(3).padStart(6,'0')
@@ -79,6 +85,13 @@ async function listen(a,b){
  try{await audio.play()}catch{txt('play','Audio unavailable')}
 }
 const refPath=p=>info?info[p]:p
+for(const name of ['Market','Arcade']){
+ const b=el('button','',$('comparisons')),im=new Image()
+ im.alt=name+' · existing storyboard and proposed sequence'
+ im.src=refPath('revisions/r68/'+name+'-contact-sheet.jpg')
+ b.append(im)
+ b.onclick=()=>{$('detail').src=im.src;$('largeSheet').showModal();$('largeSheet').scrollLeft=0}
+}
 function el(tag,content,host){const n=document.createElement(tag);n.textContent=content;host.append(n);return n}
 function show(path,label,mode){
  $('image').src=path;$('image').alt=label;txt('marker',label)
@@ -147,6 +160,6 @@ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('words').t
 if(info){$('openBoard').hidden=true;$('bank').href=URL.createObjectURL(new Blob([JSON.stringify(info.plan,null,2)],{type:'application/json'}));$('bank').download='plan.json'}
 audio.onplay=()=>{txt('play','Pause');function tick(){if(audio.paused)return;if(audio.currentTime>=stopAt){audio.pause();stopAt=Infinity}else requestAnimationFrame(tick)}tick()}
 audio.onpause=()=>{if(audio.paused){txt('play','Play cue');stopAt=Infinity}}
-document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||['SELECT','AUDIO'].includes(e.target.tagName))return;if(e.key==='ArrowRight')$('forward').click();if(e.key==='ArrowLeft')$('back').click()})
+document.addEventListener('keydown',e=>{if($('largeSheet').open||e.altKey||e.ctrlKey||e.metaKey||['SELECT','AUDIO'].includes(e.target.tagName))return;if(e.key==='ArrowRight')$('forward').click();if(e.key==='ArrowLeft')$('back').click()})
 render(location.hash.slice(1)||'S022')
 </script></body></html>

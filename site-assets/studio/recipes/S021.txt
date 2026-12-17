@@ -1,14 +1,14 @@
-S021    00:55.100 – 00:57.000    Wave, approach, hug
+S021    00:55.100 – 00:57.000    At the repair stall
 
-The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.
+The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.
 
-She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.
+She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.
 
 Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.
 
-Into S022 · He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.
+Into S022 · Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.
 
-CHECK    Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.
+CHECK    Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.
 
 AUDIO    Soundtrack only. No lip sync. 00:52.430–00:55.510 “A world I never knew”
 00:56.220–00:59.520 “I reach across the room”
@@ -16,9 +16,9 @@ AUDIO    Soundtrack only. No lip sync. 00:52.430–00:55.510 “A world I never 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 Match the approved clothing, props and room layout.
-She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.
+She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.
 Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.
-
+The taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 00:52.430–00:55.510 “A world I never knew”
 00:56.220–00:59.520 “I reach across the room”
@@ -33,10 +33,10 @@ assets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked 
 assets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.
 
 OPENING
-Open S021 in the approved design. Match the approved clothing, props and room layout. She looks screen-right, recognises her old friend and smiles. Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.
+Open S021 in the approved design. Match the approved clothing, props and room layout. She looks up and right. Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.
 
 EXIT
-She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him. Preserve the same face, costume and scale through the last frame. Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.
+She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk. Preserve the same face, costume and scale through the last frame. Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

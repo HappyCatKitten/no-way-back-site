@@ -35,7 +35,10 @@ const blocks=sequences.map(([id,title,decision,observed,direction,check],i)=>{
  const members=ids.slice(ids.indexOf(id),sequences[i+1]?ids.indexOf(sequences[i+1][0]):ids.length)
  return {title,decision,observed,direction,check,ids:members.map(x=>'S'+x),start:get(id).start,end:get(members.at(-1)).end}
 })
-const studies={'022':'market','023':'market','051B':'approach','051C':'approach','052':'arcade','053':'arcade','054':'arcade'}
+const studies={'022':'market','023':'corner','051C':'approach','052':'arcade'}
+const clothes='Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes.'
+const layout='Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.'
+const stall='The taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.'
 const world='Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.'
 const stage='One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.'
 const style='Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.'
@@ -57,14 +60,18 @@ for(const [i,s] of shots.entries()){
  const out=next?'Into '+next.id+' · '+next.action:'End aloft at 04:33.285. No title or added fade.'
  const audio=v?v.guard+' Guide '+fmt(v.start)+' for '+v.duration+' s. '+v.direction:'Soundtrack only. No lip sync. '+song
  const isWorld=s.start>=168.95, isBreak=['095','095B'].includes(key)
- const persistence=key==='044'?'He is alone with his own bag. The Cortex remains with her behind the closed doors.':s.start>=75.5&&s.start<113.35?'Case in her right hand, entirely unpowered. Fan stationary.':s.start>=114.3&&s.start<123.75?'Plum tee and metallic teal skirt. Alone.':s.start>=123.75&&s.start<141.2?'Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.':isBreak?stage:isWorld?world:'Match the approved clothing, props and room layout.'
+ const persistence=key==='044'?'He is alone with his own bag. The Cortex remains with her behind the closed doors.':s.start>=75.5&&s.start<113.35?'Case in her right hand, entirely unpowered. Fan stationary.':s.start>=114.3&&s.start<123.75?clothes+' Alone.':s.start>=123.75&&s.start<141.2?clothes+' Friend in black palm top, denim shorts and white sneakers.':isBreak?stage:isWorld?world:'Match the approved clothing, props and room layout.'
  const acting=['037','039'].includes(key)?'Only an indistinct conversational mouth movement. No audible dialogue, no miming the lyric.':'No on-camera singing. Keep mouth movements natural.'
- const fixed=['arcade','approach'].includes(studies[key])?'One continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.':key==='044A'?'Correct the old still. Handle on the right.':s.start>=80.64&&s.start<111.3?'Former partners with separate personal space. She is self-assured and has moved on.':s.start>=198.287&&s.start<224?'Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.':s.start>=255.88?'Continuous body motion independent of the camera and ribbons. No rigid layer.':''
+ const fixed=s.start>=130.77&&s.start<141.2?layout:s.start>=55.1&&s.start<64.92?stall:key==='044A'?'Correct the old still. Handle on the right.':s.start>=80.64&&s.start<111.3?'Former partners with separate personal space. She is self-assured and has moved on.':s.start>=198.287&&s.start<224?'Preserve her facial proportions and muted skin tone through the turn. Keep the colour in the environment.':s.start>=255.88?'Continuous body motion independent of the camera and ribbons. No rigid layer.':''
  const prompt=v?v.prompt:[style,persistence,action,camera,fixed,acting,'Off-camera song cue only · '+song,...(s.start>=13.3?[face]:[])].join('\n')
  const study=studies[key]?'revisions/r68/'+studies[key]+'.png':null
  const pack=[...new Map(p['9_generation'].referencePack.map(r=>[r.path,r])).values()]
  if(key==='044A')pack[0].role='Room and clothes only. Reboard with the case in her right hand before generation.'
- if(study)pack.push({path:study,role:'Proposed staging only. Check hands and match approved colours before use.'})
+ if(study)pack.push({path:study,role:({'022':'End of wave behind his bench.','023':'Entry at the open corner before contact.','051C':'Use for path and skirt length.','052':'Entry only. Cut to the approved controls.'})[key]+' Proposed study.'})
+ const addRef=(path,role)=>{if(!pack.some(r=>r.path===path))pack.push({path,role})}
+ if(s.start>=114.3&&s.start<141.2)addRef('revisions/r17/arcade-outfit-reference.png','Costume reference. Keep covered mid-thigh hem and pouch.')
+ if(key==='022'||key==='023')addRef(get('023A').image,'Same open end of the bench. Preserve height and eyeline.')
+ if(key==='023')addRef('revisions/r68/market.png','Preceding position behind the bench.')
  if(['051C','052'].includes(key))pack.push({path:'revisions/r68/'+(key==='051C'?'arcade':'approach')+'.png',role:'Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.'})
  if(v)for(const path of v.refs)if(!pack.some(r=>r.path===path))pack.push({path,role:'Same vocal take and identity.'})
  for(const ref of pack)assert(fs.existsSync(ref.path),ref.path)
@@ -77,12 +84,15 @@ for(const [i,s] of shots.entries()){
  if(key==='061B')s.lens=get('061').lens
  if(key==='016')s.angle='Ground-level lateral detail'
  if(key==='092')s.angle='Same low angle as S091, easing out only after the first words'
- if(key==='022')s.angle='From vendor close-up to a shared medium wide'
- if(key==='051C')s.angle='Rear follow to middle cabinet in the row'
- if(key==='052'||key==='054')s.angle='Rear two-shot of touching shoulders and the narrow middle cabinet'
- if(['052','054'].includes(key))s.lens='35 mm rear two-shot. Match the S052 insert at 65 mm.'
- if(key==='053')s.angle='From the centre CRT, tight on both friends'
- if(['arcade','approach'].includes(studies[key]))for(const ref of pack)if(ref.path.startsWith('assets/'))ref.role=ref.path===get('052').image?'Authority for joystick and button layout. Keep the deck compact.':'Original appearance and game reference only. Use R68 spacing and the three-machine row.'
+ if(key==='022')s.angle='Through the gap at his workbench'
+ if(key==='051C')s.angle='Diagonal rear follow to the right of the aisle'
+ if(key==='052')s.angle='Oblique shoulder view into the original control insert'
+ if(key==='053')s.angle='Original tight two-shot from the game'
+ if(key==='054')s.angle='Same oblique CRT detail as the end of S052'
+ for(const ref of pack){
+  if(ref.path===get('051C').image)ref.role='Original aisle perspective. Follow the outfit sheet for the hem.'
+  if(ref.path===get('052').image)ref.role='Original layout of the control deck, match and screen.'
+ }
  p['1_story']={scene:group.title,shotPurpose:group.direction,narrativeAdvance:action}
  p['2_changes']={decision:group.decision,firstCut:group.observed,preserve:'Original shot ID, edit window and source image. R68 directions take precedence over the original pose.'}
  p['3_timing']={start:s.start,end:s.end,editDuration:s.duration,music:song,note:'Caption estimates. Check onsets against the master before animation.',sourceGuide:v?.take||'Story action'}
@@ -123,7 +133,7 @@ save('../../site-assets/studio/data.js','window.NWB_STUDIO='+JSON.stringify(stud
 process.chdir('../..')
 const manifest=JSON.parse(fs.readFileSync('site-manifest.json'))
 manifest.storyboardVersion=d.version
-const paths=new Set([...manifest.files.map(x=>x.path),...['review.html','revisions/r68/plan.json','revisions/r68/market.png','revisions/r68/arcade.png','revisions/r68/approach.png','revisions/r68/studies.txt'].map(n=>'outputs/storyboard-ai-edit/'+n)])
+const paths=new Set([...manifest.files.map(x=>x.path),...['review.html','revisions/r68/Market-contact-sheet.jpg','revisions/r68/Arcade-contact-sheet.jpg','revisions/r68/plan.json','revisions/r68/market.png','revisions/r68/corner.png','revisions/r68/arcade.png','revisions/r68/approach.png','revisions/r68/studies.txt'].map(n=>'outputs/storyboard-ai-edit/'+n)])
 manifest.files=[...paths].sort().map(path=>{
  const bytes=fs.readFileSync(path)
  return {path,sha256:createHash('sha256').update(bytes).digest('hex'),bytes:bytes.length}

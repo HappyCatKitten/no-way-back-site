@@ -3749,7 +3749,7 @@ window.STORYBOARD={
       "angle": "Rear three-quarter market entrance discovery, slightly upward",
       "lens": "50 mm",
       "movement": "Rear three-quarter medium-wide discovery with a slight upward view, heroine on left. Short lateral reveal and settle, preserving selected sign, entrance posts and stall geography.",
-      "purpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+      "purpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
       "transition": "Into S020 · Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.",
       "motion": "none",
       "notes": "Supplied lyric timing anchors; interior cuts are proposed editorial choices.",
@@ -3787,17 +3787,17 @@ window.STORYBOARD={
       "storyBeat": "Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.",
       "continuity": "Match the approved clothing, props and room layout.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+      "subshotNotes": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
       "duration": 2.41,
       "production": {
         "1_story": {
-          "scene": "Wave, approach, hug",
-          "shotPurpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "scene": "At the repair stall",
+          "shotPurpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "narrativeAdvance": "Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
+          "firstCut": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -3811,7 +3811,7 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S016",
           "next": "S020",
-          "geography": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "geography": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "costumeProps": "Match the approved clothing, props and room layout.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle."
@@ -3828,7 +3828,7 @@ window.STORYBOARD={
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "emotionalProgression": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "bodyGazeBreathHands": "Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.",
           "entry": "From S016 · Locked ground-height side view. Enter frame left already walking. Heel rolls to toe, the other boot passes it, both leave right. End on rain rings alone. No plant-and-reverse, camera reversal or speed ramp.",
           "exit": "She slows, looks up at AFTERIMAGE, then down the aisle."
@@ -3841,7 +3841,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S016 · Locked ground-height side view. Enter frame left already walking. Heel rolls to toe, the other boot passes it, both leave right. End on rain rings alone. No plant-and-reverse, camera reversal or speed ramp.",
           "outgoingCut": "Into S020 · Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.",
-          "acceptance": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+          "acceptance": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -3885,7 +3885,7 @@ window.STORYBOARD={
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+            "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
           ],
           "sourceShot": "S019",
           "revision": "r68",
@@ -3893,13 +3893,13 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S019    00:50.020 – 00:52.430    Wave, approach, hug\n\nThe vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.\n\nContinue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.\n\nRear three-quarter medium-wide discovery with a slight upward view, heroine on left. Short lateral reveal and settle, preserving selected sign, entrance posts and stall geography.\n\nInto S020 · Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.\n\nCHECK    Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.\n\nAUDIO    Soundtrack only. No lip sync. 00:50.020–00:51.860 “Into view”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nContinue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.\nRear three-quarter medium-wide discovery with a slight upward view, heroine on left. Short lateral reveal and settle, preserving selected sign, entrance posts and stall geography.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:50.020–00:51.860 “Into view”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s019-dress-back-r62.png    Current published representative; preserve style, framing, clothes and visible prop states. It may depict a later instant than production first frame.\nassets/s015d-source-match-r57.png    Approved current heroine/body/outfit, finer organic drawing and home light.\nassets/s015k-source-match-r57.png    Approved current face/hair/slender hands and compact home hobby board design.\nassets/s021-source-match-r57.png    Current movie face/hair/shading authority; no historical original-sheet redraw.\nassets/s020-source-match-r57.png    Canopied specialist hardware stalls matching next scene; not crowded entry or overhead camera.\nassets/s005-source-match-r57.png    Current subdued city architecture/rendering.\n../character-sheets/07-hacker-market-teal-dress-approved.png    Costume construction only: use BACK panel for this rear three-quarter view. Current S019 governs face, pose, anatomy, hair, style and lighting.",
+      "editorBrief": "S019    00:50.020 – 00:52.430    At the repair stall\n\nThe first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.\n\nContinue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.\n\nRear three-quarter medium-wide discovery with a slight upward view, heroine on left. Short lateral reveal and settle, preserving selected sign, entrance posts and stall geography.\n\nInto S020 · Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.\n\nCHECK    Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.\n\nAUDIO    Soundtrack only. No lip sync. 00:50.020–00:51.860 “Into view”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nContinue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.\nRear three-quarter medium-wide discovery with a slight upward view, heroine on left. Short lateral reveal and settle, preserving selected sign, entrance posts and stall geography.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:50.020–00:51.860 “Into view”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s019-dress-back-r62.png    Current published representative; preserve style, framing, clothes and visible prop states. It may depict a later instant than production first frame.\nassets/s015d-source-match-r57.png    Approved current heroine/body/outfit, finer organic drawing and home light.\nassets/s015k-source-match-r57.png    Approved current face/hair/slender hands and compact home hobby board design.\nassets/s021-source-match-r57.png    Current movie face/hair/shading authority; no historical original-sheet redraw.\nassets/s020-source-match-r57.png    Canopied specialist hardware stalls matching next scene; not crowded entry or overhead camera.\nassets/s005-source-match-r57.png    Current subdued city architecture/rendering.\n../character-sheets/07-hacker-market-teal-dress-approved.png    Costume construction only: use BACK panel for this rear three-quarter view. Current S019 governs face, pose, anatomy, hair, style and lighting.",
       "approvedConceptId": "04-16",
       "review": {
-        "sequence": "Wave, approach, hug",
+        "sequence": "At the repair stall",
         "decision": "Rebuild",
-        "observed": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
-        "check": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+        "observed": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
+        "check": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
         "study": null,
         "guide": null,
         "frameIn": 1200,
@@ -3917,8 +3917,8 @@ window.STORYBOARD={
       "angle": "Bird’s-eye oblique wide, looking steeply down into the aisles",
       "lens": "24–28 mm perspective suggestion",
       "movement": "High overhead/oblique 24–28mm, one short diagonal drift following her aisle; retain foreground rigging for depth.",
-      "purpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-      "transition": "Into S021 · She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.",
+      "purpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+      "transition": "Into S021 · She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.",
       "motion": "none",
       "notes": "Supplied lyric timing anchors; interior cuts are proposed editorial choices.",
       "imageRevision": "full-source-match-r57",
@@ -3981,17 +3981,17 @@ window.STORYBOARD={
       "storyBeat": "Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.",
       "continuity": "Match the approved clothing, props and room layout.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+      "subshotNotes": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
       "duration": 2.67,
       "production": {
         "1_story": {
-          "scene": "Wave, approach, hug",
-          "shotPurpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "scene": "At the repair stall",
+          "shotPurpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "narrativeAdvance": "Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
+          "firstCut": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -4005,7 +4005,7 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S019",
           "next": "S021",
-          "geography": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "geography": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "costumeProps": "Match the approved clothing, props and room layout.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right."
@@ -4022,7 +4022,7 @@ window.STORYBOARD={
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "emotionalProgression": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "bodyGazeBreathHands": "Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.",
           "entry": "From S019 · Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.",
           "exit": "She spots him to her right."
@@ -4034,8 +4034,8 @@ window.STORYBOARD={
         },
         "8_editing": {
           "incomingState": "From S019 · Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.",
-          "outgoingCut": "Into S021 · She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.",
-          "acceptance": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+          "outgoingCut": "Into S021 · She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.",
+          "acceptance": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -4075,7 +4075,7 @@ window.STORYBOARD={
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+            "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
           ],
           "sourceShot": "S020",
           "revision": "r68",
@@ -4083,12 +4083,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S020    00:52.430 – 00:55.100    Wave, approach, hug\n\nThe vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.\n\nTrack her at walking pace along the same aisle to the open side of the stall. She spots him to her right.\n\nHigh overhead/oblique 24–28mm, one short diagonal drift following her aisle; retain foreground rigging for depth.\n\nInto S021 · She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.\n\nCHECK    Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.\n\nAUDIO    Soundtrack only. No lip sync. 00:52.430–00:55.510 “A world I never knew”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nTrack her at walking pace along the same aisle to the open side of the stall. She spots him to her right.\nHigh overhead/oblique 24–28mm, one short diagonal drift following her aisle; retain foreground rigging for depth.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:52.430–00:55.510 “A world I never knew”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s020-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.",
+      "editorBrief": "S020    00:52.430 – 00:55.100    At the repair stall\n\nThe first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.\n\nTrack her at walking pace along the same aisle to the open side of the stall. She spots him to her right.\n\nHigh overhead/oblique 24–28mm, one short diagonal drift following her aisle; retain foreground rigging for depth.\n\nInto S021 · She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.\n\nCHECK    Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.\n\nAUDIO    Soundtrack only. No lip sync. 00:52.430–00:55.510 “A world I never knew”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nTrack her at walking pace along the same aisle to the open side of the stall. She spots him to her right.\nHigh overhead/oblique 24–28mm, one short diagonal drift following her aisle; retain foreground rigging for depth.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:52.430–00:55.510 “A world I never knew”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s020-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.",
       "review": {
-        "sequence": "Wave, approach, hug",
+        "sequence": "At the repair stall",
         "decision": "Rebuild",
-        "observed": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
-        "check": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+        "observed": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
+        "check": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
         "study": null,
         "guide": null,
         "frameIn": 1258,
@@ -4102,12 +4102,12 @@ window.STORYBOARD={
       "end": 57,
       "section": "04 · AFTERIMAGE, old friend and first demonstration",
       "image": "assets/s021-source-match-r57.png",
-      "description": "She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.",
+      "description": "She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.",
       "angle": "Face close-up",
       "lens": "85 mm perspective suggestion",
       "movement": "Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.",
-      "purpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-      "transition": "Into S022 · He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.",
+      "purpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+      "transition": "Into S022 · Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.",
       "motion": "none",
       "notes": "Supplied lyric timing anchors; interior cuts are proposed editorial choices.",
       "imageRevision": "full-source-match-r57",
@@ -4219,20 +4219,20 @@ window.STORYBOARD={
         }
       ],
       "lyricContext": "00:52.430–00:55.510 “A world I never knew”\n00:56.220–00:59.520 “I reach across the room”",
-      "storyBeat": "She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.",
+      "storyBeat": "She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.",
       "continuity": "Match the approved clothing, props and room layout.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+      "subshotNotes": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
       "duration": 1.9,
       "production": {
         "1_story": {
-          "scene": "Wave, approach, hug",
-          "shotPurpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-          "narrativeAdvance": "She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him."
+          "scene": "At the repair stall",
+          "shotPurpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+          "narrativeAdvance": "She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
+          "firstCut": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -4246,10 +4246,10 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S020",
           "next": "S022",
-          "geography": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "geography": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "costumeProps": "Match the approved clothing, props and room layout.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-          "performanceArc": "She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him."
+          "performanceArc": "She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk."
         },
         "5_still": {
           "representativeImage": "assets/s021-source-match-r57.png",
@@ -4263,20 +4263,20 @@ window.STORYBOARD={
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-          "bodyGazeBreathHands": "She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.",
+          "emotionalProgression": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+          "bodyGazeBreathHands": "She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.",
           "entry": "From S020 · Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.",
-          "exit": "Her lead foot starts towards him."
+          "exit": "Start towards the near end of the workbench at a walk."
         },
         "7_motion": {
           "camera": "Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.",
-          "oneActionArc": "She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.",
-          "endingState": "Her lead foot starts towards him."
+          "oneActionArc": "She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.",
+          "endingState": "Start towards the near end of the workbench at a walk."
         },
         "8_editing": {
           "incomingState": "From S020 · Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.",
-          "outgoingCut": "Into S022 · He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.",
-          "acceptance": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+          "outgoingCut": "Into S022 · Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.",
+          "acceptance": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -4306,17 +4306,17 @@ window.STORYBOARD={
               "role": "Old beanie friend identity, only if visible in this shot."
             }
           ],
-          "firstFramePrompt": "Open S021 in the approved design. Match the approved clothing, props and room layout. She looks screen-right, recognises her old friend and smiles. Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.",
+          "firstFramePrompt": "Open S021 in the approved design. Match the approved clothing, props and room layout. She looks up and right. Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.",
           "endFrameRecommended": true,
-          "endFramePrompt": "She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him. Preserve the same face, costume and scale through the last frame. Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nShe looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.\nClose-up, 85mm; stable camera, near eye sharp, stall lights secondary.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:52.430–00:55.510 “A world I never knew”\n00:56.220–00:59.520 “I reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "endFramePrompt": "She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk. Preserve the same face, costume and scale through the last frame. Close-up, 85mm; stable camera, near eye sharp, stall lights secondary.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nShe looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.\nClose-up, 85mm; stable camera, near eye sharp, stall lights secondary.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:52.430–00:55.510 “A world I never knew”\n00:56.220–00:59.520 “I reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 00:52.430–00:55.510 “A world I never knew”\n00:56.220–00:59.520 “I reach across the room”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+            "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
           ],
           "sourceShot": "S021",
           "revision": "r68",
@@ -4324,12 +4324,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S021    00:55.100 – 00:57.000    Wave, approach, hug\n\nThe vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.\n\nShe looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.\n\nClose-up, 85mm; stable camera, near eye sharp, stall lights secondary.\n\nInto S022 · He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.\n\nCHECK    Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.\n\nAUDIO    Soundtrack only. No lip sync. 00:52.430–00:55.510 “A world I never knew”\n00:56.220–00:59.520 “I reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nShe looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.\nClose-up, 85mm; stable camera, near eye sharp, stall lights secondary.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:52.430–00:55.510 “A world I never knew”\n00:56.220–00:59.520 “I reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s021-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.",
+      "editorBrief": "S021    00:55.100 – 00:57.000    At the repair stall\n\nThe first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.\n\nShe looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.\n\nClose-up, 85mm; stable camera, near eye sharp, stall lights secondary.\n\nInto S022 · Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.\n\nCHECK    Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.\n\nAUDIO    Soundtrack only. No lip sync. 00:52.430–00:55.510 “A world I never knew”\n00:56.220–00:59.520 “I reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nShe looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.\nClose-up, 85mm; stable camera, near eye sharp, stall lights secondary.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:52.430–00:55.510 “A world I never knew”\n00:56.220–00:59.520 “I reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s021-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.",
       "review": {
-        "sequence": "Wave, approach, hug",
+        "sequence": "At the repair stall",
         "decision": "Rebuild",
-        "observed": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
-        "check": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+        "observed": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
+        "check": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
         "study": null,
         "guide": null,
         "frameIn": 1322,
@@ -4343,12 +4343,12 @@ window.STORYBOARD={
       "end": 59.25,
       "section": "04 · AFTERIMAGE, old friend and first demonstration",
       "image": "assets/s022-source-match-r57.png",
-      "description": "He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.",
-      "angle": "From vendor close-up to a shared medium wide",
+      "description": "Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.",
+      "angle": "Through the gap at his workbench",
       "lens": "65 mm perspective suggestion",
-      "movement": "Move from the wave to a medium wide showing the clear route at the open end of the bench.",
-      "purpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-      "transition": "Into S023 · Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.",
+      "movement": "Original S022 portrait through the bench, 65 mm. Drift only enough to catch her arrival on the left. Keep his beanie at the upper edge.",
+      "purpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+      "transition": "Into S023 · Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.",
       "motion": "none",
       "notes": "Supplied lyric timing anchors; interior cuts are proposed editorial choices.",
       "imageRevision": "full-source-match-r57",
@@ -4408,20 +4408,20 @@ window.STORYBOARD={
         }
       ],
       "lyricContext": "00:56.220–00:59.520 “I reach across the room”",
-      "storyBeat": "He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.",
+      "storyBeat": "Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.",
       "continuity": "Match the approved clothing, props and room layout.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+      "subshotNotes": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
       "duration": 2.25,
       "production": {
         "1_story": {
-          "scene": "Wave, approach, hug",
-          "shotPurpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-          "narrativeAdvance": "He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart."
+          "scene": "At the repair stall",
+          "shotPurpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+          "narrativeAdvance": "Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
+          "firstCut": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -4435,14 +4435,14 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S021",
           "next": "S023",
-          "geography": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "geography": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "costumeProps": "Match the approved clothing, props and room layout.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-          "performanceArc": "He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart."
+          "performanceArc": "Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end."
         },
         "5_still": {
           "representativeImage": "assets/s022-source-match-r57.png",
-          "composition": "From vendor close-up to a shared medium wide",
+          "composition": "Through the gap at his workbench",
           "perspective": "65 mm perspective suggestion",
           "keyframeRule": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.",
           "proposedStudy": "revisions/r68/market.png",
@@ -4452,20 +4452,20 @@ window.STORYBOARD={
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-          "bodyGazeBreathHands": "He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.",
-          "entry": "From S021 · She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.",
-          "exit": "Hold their shared look and opening arms one stride apart."
+          "emotionalProgression": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+          "bodyGazeBreathHands": "Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.",
+          "entry": "From S021 · She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.",
+          "exit": "He turns in place towards the open end."
         },
         "7_motion": {
-          "camera": "Move from the wave to a medium wide showing the clear route at the open end of the bench.",
-          "oneActionArc": "He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.",
-          "endingState": "Hold their shared look and opening arms one stride apart."
+          "camera": "Original S022 portrait through the bench, 65 mm. Drift only enough to catch her arrival on the left. Keep his beanie at the upper edge.",
+          "oneActionArc": "Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.",
+          "endingState": "He turns in place towards the open end."
         },
         "8_editing": {
-          "incomingState": "From S021 · She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.",
-          "outgoingCut": "Into S023 · Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.",
-          "acceptance": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+          "incomingState": "From S021 · She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.",
+          "outgoingCut": "Into S023 · Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.",
+          "acceptance": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -4480,20 +4480,24 @@ window.STORYBOARD={
             },
             {
               "path": "revisions/r68/market.png",
-              "role": "Proposed staging only. Check hands and match approved colours before use."
+              "role": "End of wave behind his bench. Proposed study."
+            },
+            {
+              "path": "assets/s023a-source-match-r57.png",
+              "role": "Same open end of the bench. Preserve height and eyeline."
             }
           ],
-          "firstFramePrompt": "Open S022 in the approved design. Match the approved clothing, props and room layout. He looks left and waves once. Move from the wave to a medium wide showing the clear route at the open end of the bench.",
+          "firstFramePrompt": "Open S022 in the approved design. Match the approved clothing, props and room layout. Behind the workbench between the blue scope and the parts drawers he gives one small wave. Original S022 portrait through the bench, 65 mm. Drift only enough to catch her arrival on the left. Keep his beanie at the upper edge.",
           "endFrameRecommended": true,
-          "endFramePrompt": "He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart. Preserve the same face, costume and scale through the last frame. Move from the wave to a medium wide showing the clear route at the open end of the bench.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nHe looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.\nMove from the wave to a medium wide showing the clear route at the open end of the bench.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:56.220–00:59.520 “I reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "endFramePrompt": "Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end. Preserve the same face, costume and scale through the last frame. Original S022 portrait through the bench, 65 mm. Drift only enough to catch her arrival on the left. Keep his beanie at the upper edge.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nBehind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.\nOriginal S022 portrait through the bench, 65 mm. Drift only enough to catch her arrival on the left. Keep his beanie at the upper edge.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:56.220–00:59.520 “I reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 00:56.220–00:59.520 “I reach across the room”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+            "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
           ],
           "sourceShot": "S022",
           "revision": "r68",
@@ -4501,12 +4505,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S022    00:57.000 – 00:59.250    Wave, approach, hug\n\nThe vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.\n\nHe looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.\n\nMove from the wave to a medium wide showing the clear route at the open end of the bench.\n\nInto S023 · Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.\n\nCHECK    Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.\n\nAUDIO    Soundtrack only. No lip sync. 00:56.220–00:59.520 “I reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nHe looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.\nMove from the wave to a medium wide showing the clear route at the open end of the bench.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:56.220–00:59.520 “I reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nrevisions/r68/market.png    Proposed staging only. Check hands and match approved colours before use.",
+      "editorBrief": "S022    00:57.000 – 00:59.250    At the repair stall\n\nThe first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.\n\nBehind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.\n\nOriginal S022 portrait through the bench, 65 mm. Drift only enough to catch her arrival on the left. Keep his beanie at the upper edge.\n\nInto S023 · Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.\n\nCHECK    Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.\n\nAUDIO    Soundtrack only. No lip sync. 00:56.220–00:59.520 “I reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nBehind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.\nOriginal S022 portrait through the bench, 65 mm. Drift only enough to catch her arrival on the left. Keep his beanie at the upper edge.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:56.220–00:59.520 “I reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nrevisions/r68/market.png    End of wave behind his bench. Proposed study.\nassets/s023a-source-match-r57.png    Same open end of the bench. Preserve height and eyeline.",
       "review": {
-        "sequence": "Wave, approach, hug",
+        "sequence": "At the repair stall",
         "decision": "Rebuild",
-        "observed": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
-        "check": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+        "observed": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
+        "check": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
         "study": "revisions/r68/market.png",
         "guide": null,
         "frameIn": 1368,
@@ -4520,12 +4524,12 @@ window.STORYBOARD={
       "end": 61.4,
       "section": "04 · AFTERIMAGE, old friend and first demonstration",
       "image": "assets/s023-source-match-r57.png",
-      "description": "Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.",
+      "description": "Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.",
       "angle": "Candid three-quarter reunion",
       "lens": "50 mm perspective suggestion",
-      "movement": "Stay on the same side of the line. Ease in as they close the distance.",
-      "purpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-      "transition": "Into S023A · Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.",
+      "movement": "Cut on the movement of her hair. Same three-quarter view as the hug. Let the bench end slip to lower right as she reaches him.",
+      "purpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+      "transition": "Into S023A · From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.",
       "motion": "none",
       "notes": "Supplied lyric timing anchors; interior cuts are proposed editorial choices.",
       "imageRevision": "full-source-match-r57",
@@ -4637,20 +4641,20 @@ window.STORYBOARD={
         }
       ],
       "lyricContext": "00:56.220–00:59.520 “I reach across the room”\n01:00.500–01:04.920 “And it moves with you”",
-      "storyBeat": "Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.",
+      "storyBeat": "Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.",
       "continuity": "Match the approved clothing, props and room layout.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+      "subshotNotes": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
       "duration": 2.15,
       "production": {
         "1_story": {
-          "scene": "Wave, approach, hug",
-          "shotPurpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-          "narrativeAdvance": "Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right."
+          "scene": "At the repair stall",
+          "shotPurpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+          "narrativeAdvance": "Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
+          "firstCut": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -4664,37 +4668,37 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S022",
           "next": "S023A",
-          "geography": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "geography": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "costumeProps": "Match the approved clothing, props and room layout.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-          "performanceArc": "Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right."
+          "performanceArc": "Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right."
         },
         "5_still": {
           "representativeImage": "assets/s023-source-match-r57.png",
           "composition": "Candid three-quarter reunion",
           "perspective": "50 mm perspective suggestion",
           "keyframeRule": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.",
-          "proposedStudy": "revisions/r68/market.png",
+          "proposedStudy": "revisions/r68/corner.png",
           "artworkDimensions": [
             1672,
             941
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-          "bodyGazeBreathHands": "Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.",
-          "entry": "From S022 · He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.",
-          "exit": "He remains on the right."
+          "emotionalProgression": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+          "bodyGazeBreathHands": "Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.",
+          "entry": "From S022 · Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.",
+          "exit": "Keep him on the right."
         },
         "7_motion": {
-          "camera": "Stay on the same side of the line. Ease in as they close the distance.",
-          "oneActionArc": "Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.",
-          "endingState": "He remains on the right."
+          "camera": "Cut on the movement of her hair. Same three-quarter view as the hug. Let the bench end slip to lower right as she reaches him.",
+          "oneActionArc": "Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.",
+          "endingState": "Keep him on the right."
         },
         "8_editing": {
-          "incomingState": "From S022 · He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.",
-          "outgoingCut": "Into S023A · Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.",
-          "acceptance": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+          "incomingState": "From S022 · Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.",
+          "outgoingCut": "Into S023A · From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.",
+          "acceptance": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -4724,21 +4728,29 @@ window.STORYBOARD={
               "role": "Old beanie friend identity, only if visible in this shot."
             },
             {
+              "path": "revisions/r68/corner.png",
+              "role": "Entry at the open corner before contact. Proposed study."
+            },
+            {
+              "path": "assets/s023a-source-match-r57.png",
+              "role": "Same open end of the bench. Preserve height and eyeline."
+            },
+            {
               "path": "revisions/r68/market.png",
-              "role": "Proposed staging only. Check hands and match approved colours before use."
+              "role": "Preceding position behind the bench."
             }
           ],
-          "firstFramePrompt": "Open S023 in the approved design. Match the approved clothing, props and room layout. Start with the same gap. Stay on the same side of the line. Ease in as they close the distance.",
+          "firstFramePrompt": "Open S023 in the approved design. Match the approved clothing, props and room layout. Carry her movement past the open corner. Cut on the movement of her hair. Same three-quarter view as the hug. Let the bench end slip to lower right as she reaches him.",
           "endFrameRecommended": true,
-          "endFramePrompt": "Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right. Preserve the same face, costume and scale through the last frame. Stay on the same side of the line. Ease in as they close the distance.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nStart with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.\nStay on the same side of the line. Ease in as they close the distance.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:56.220–00:59.520 “I reach across the room”\n01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "endFramePrompt": "Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right. Preserve the same face, costume and scale through the last frame. Cut on the movement of her hair. Same three-quarter view as the hug. Let the bench end slip to lower right as she reaches him.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nCarry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.\nCut on the movement of her hair. Same three-quarter view as the hug. Let the bench end slip to lower right as she reaches him.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:56.220–00:59.520 “I reach across the room”\n01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 00:56.220–00:59.520 “I reach across the room”\n01:00.500–01:04.920 “And it moves with you”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+            "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
           ],
           "sourceShot": "S023",
           "revision": "r68",
@@ -4746,13 +4758,13 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S023    00:59.250 – 01:01.400    Wave, approach, hug\n\nThe vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.\n\nStart with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.\n\nStay on the same side of the line. Ease in as they close the distance.\n\nInto S023A · Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.\n\nCHECK    Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.\n\nAUDIO    Soundtrack only. No lip sync. 00:56.220–00:59.520 “I reach across the room”\n01:00.500–01:04.920 “And it moves with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nStart with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.\nStay on the same side of the line. Ease in as they close the distance.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:56.220–00:59.520 “I reach across the room”\n01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s023-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.\nrevisions/r68/market.png    Proposed staging only. Check hands and match approved colours before use.",
+      "editorBrief": "S023    00:59.250 – 01:01.400    At the repair stall\n\nThe first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.\n\nCarry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.\n\nCut on the movement of her hair. Same three-quarter view as the hug. Let the bench end slip to lower right as she reaches him.\n\nInto S023A · From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.\n\nCHECK    Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.\n\nAUDIO    Soundtrack only. No lip sync. 00:56.220–00:59.520 “I reach across the room”\n01:00.500–01:04.920 “And it moves with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nCarry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.\nCut on the movement of her hair. Same three-quarter view as the hug. Let the bench end slip to lower right as she reaches him.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 00:56.220–00:59.520 “I reach across the room”\n01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s023-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.\nrevisions/r68/corner.png    Entry at the open corner before contact. Proposed study.\nassets/s023a-source-match-r57.png    Same open end of the bench. Preserve height and eyeline.\nrevisions/r68/market.png    Preceding position behind the bench.",
       "review": {
-        "sequence": "Wave, approach, hug",
+        "sequence": "At the repair stall",
         "decision": "Rebuild",
-        "observed": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
-        "check": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
-        "study": "revisions/r68/market.png",
+        "observed": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
+        "check": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
+        "study": "revisions/r68/corner.png",
         "guide": null,
         "frameIn": 1422,
         "frameOut": 1473
@@ -4765,20 +4777,20 @@ window.STORYBOARD={
       "end": 63.1,
       "section": "04 · AFTERIMAGE, old friend and first demonstration",
       "image": "assets/s023a-source-match-r57.png",
-      "description": "Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.",
+      "description": "From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.",
       "angle": "Oblique over her left shoulder; friend and inviting hand beyond, blurred hardware foreground",
       "lens": "50 mm perspective suggestion",
       "movement": "Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.",
-      "purpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+      "purpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
       "transition": "Into S024 · He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.",
       "motion": "none",
       "notes": "Inserted invitation beat requested by user. Implied dialogue only; the music master is unchanged.",
       "imageRevision": "full-source-match-r57",
       "contentRevision": "r68",
-      "storyBeat": "Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.",
+      "storyBeat": "From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.",
       "continuity": "Match the approved clothing, props and room layout.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+      "subshotNotes": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
       "lyricCues": [
         {
           "cue": 12,
@@ -4837,13 +4849,13 @@ window.STORYBOARD={
       "duration": 1.7,
       "production": {
         "1_story": {
-          "scene": "Wave, approach, hug",
-          "shotPurpose": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-          "narrativeAdvance": "Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting."
+          "scene": "At the repair stall",
+          "shotPurpose": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+          "narrativeAdvance": "From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
+          "firstCut": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -4857,10 +4869,10 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S023",
           "next": "S024",
-          "geography": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
+          "geography": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
           "costumeProps": "Match the approved clothing, props and room layout.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-          "performanceArc": "Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting."
+          "performanceArc": "From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place."
         },
         "5_still": {
           "representativeImage": "assets/s023a-source-match-r57.png",
@@ -4874,20 +4886,20 @@ window.STORYBOARD={
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-          "bodyGazeBreathHands": "Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.",
-          "entry": "From S023 · Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.",
-          "exit": "No second greeting."
+          "emotionalProgression": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+          "bodyGazeBreathHands": "From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.",
+          "entry": "From S023 · Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.",
+          "exit": "Keep the lamp and blue display in place."
         },
         "7_motion": {
           "camera": "Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.",
-          "oneActionArc": "Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.",
-          "endingState": "No second greeting."
+          "oneActionArc": "From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.",
+          "endingState": "Keep the lamp and blue display in place."
         },
         "8_editing": {
-          "incomingState": "From S023 · Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.",
+          "incomingState": "From S023 · Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.",
           "outgoingCut": "Into S024 · He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.",
-          "acceptance": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+          "acceptance": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -4917,17 +4929,17 @@ window.STORYBOARD={
               "role": "Old beanie friend identity, only if visible in this shot."
             }
           ],
-          "firstFramePrompt": "Open S023A in the approved design. Match the approved clothing, props and room layout. Still on the right, he turns his palm towards the bench. Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.",
+          "firstFramePrompt": "Open S023A in the approved design. Match the approved clothing, props and room layout. From that same position at the end of the bench he turns back to the equipment. Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.",
           "endFrameRecommended": true,
-          "endFramePrompt": "Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting. Preserve the same face, costume and scale through the last frame. Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nStill on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.\nOver her near shoulder towards him and the bench, 50mm; short pan following the invitation.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "endFramePrompt": "From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place. Preserve the same face, costume and scale through the last frame. Over her near shoulder towards him and the bench, 50mm; short pan following the invitation.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nFrom that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.\nOver her near shoulder towards him and the bench, 50mm; short pan following the invitation.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 01:00.500–01:04.920 “And it moves with you”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side."
+            "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact."
           ],
           "sourceShot": "S023A",
           "revision": "r68",
@@ -4935,12 +4947,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S023A    01:01.400 – 01:03.100    Wave, approach, hug\n\nThe vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.\n\nStill on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.\n\nOver her near shoulder towards him and the bench, 50mm; short pan following the invitation.\n\nInto S024 · He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\n\nCHECK    Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.\n\nAUDIO    Soundtrack only. No lip sync. 01:00.500–01:04.920 “And it moves with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nStill on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.\nOver her near shoulder towards him and the bench, 50mm; short pan following the invitation.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s023a-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.",
+      "editorBrief": "S023A    01:01.400 – 01:03.100    At the repair stall\n\nThe first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.\n\nFrom that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.\n\nOver her near shoulder towards him and the bench, 50mm; short pan following the invitation.\n\nInto S024 · He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\n\nCHECK    Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.\n\nAUDIO    Soundtrack only. No lip sync. 01:00.500–01:04.920 “And it moves with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nFrom that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.\nOver her near shoulder towards him and the bench, 50mm; short pan following the invitation.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s023a-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.",
       "review": {
-        "sequence": "Wave, approach, hug",
+        "sequence": "At the repair stall",
         "decision": "Rebuild",
-        "observed": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
-        "check": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+        "observed": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
+        "check": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
         "study": null,
         "guide": null,
         "frameIn": 1474,
@@ -5065,7 +5077,7 @@ window.STORYBOARD={
         "6_performance": {
           "emotionalProgression": "Keep one board. Show power on for the test only. Disconnect before the case closes, then hand it to her. She can run now.",
           "bodyGazeBreathHands": "He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.",
-          "entry": "From S023A · Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.",
+          "entry": "From S023A · From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.",
           "exit": "She leans in to inspect it."
         },
         "7_motion": {
@@ -5074,7 +5086,7 @@ window.STORYBOARD={
           "endingState": "She leans in to inspect it."
         },
         "8_editing": {
-          "incomingState": "From S023A · Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.",
+          "incomingState": "From S023A · From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.",
           "outgoingCut": "Into S025 · One contact is already attached. He seats the other, she feels the first and both hands withdraw.",
           "acceptance": "Check the light goes dark, the fan stops, the pads come off and her right hand takes the handle."
         },
@@ -5105,7 +5117,7 @@ window.STORYBOARD={
           "firstFramePrompt": "Open S024 in the approved design. Match the approved clothing, props and room layout. He indicates the chip and cooler on one compact Cortex Array. Tight two-person hardware composition, 65mm; fixed camera with focus favouring the module.",
           "endFrameRecommended": true,
           "endFramePrompt": "He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it. Preserve the same face, costume and scale through the last frame. Tight two-person hardware composition, 65mm; fixed camera with focus favouring the module.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nHe indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\nTight two-person hardware composition, 65mm; fixed camera with focus favouring the module.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nHe indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\nTight two-person hardware composition, 65mm; fixed camera with focus favouring the module.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 01:00.500–01:04.920 “And it moves with you”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
@@ -5120,7 +5132,7 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S024    01:03.100 – 01:04.920    The demonstration\n\nThe demonstration works, but the edit jumps from the connected test to the carry case. A lit or spinning board later reads as still plugged in.\n\nHe indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\n\nTight two-person hardware composition, 65mm; fixed camera with focus favouring the module.\n\nInto S025 · One contact is already attached. He seats the other, she feels the first and both hands withdraw.\n\nCHECK    Check the light goes dark, the fan stops, the pads come off and her right hand takes the handle.\n\nAUDIO    Soundtrack only. No lip sync. 01:00.500–01:04.920 “And it moves with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nHe indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\nTight two-person hardware composition, 65mm; fixed camera with focus favouring the module.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.",
+      "editorBrief": "S024    01:03.100 – 01:04.920    The demonstration\n\nThe demonstration works, but the edit jumps from the connected test to the carry case. A lit or spinning board later reads as still plugged in.\n\nHe indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\n\nTight two-person hardware composition, 65mm; fixed camera with focus favouring the module.\n\nInto S025 · One contact is already attached. He seats the other, she feels the first and both hands withdraw.\n\nCHECK    Check the light goes dark, the fan stops, the pads come off and her right hand takes the handle.\n\nAUDIO    Soundtrack only. No lip sync. 01:00.500–01:04.920 “And it moves with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nHe indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\nTight two-person hardware composition, 65mm; fixed camera with focus favouring the module.\nThe taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:00.500–01:04.920 “And it moves with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.",
       "review": {
         "sequence": "The demonstration",
         "decision": "Refine",
@@ -8579,7 +8591,7 @@ window.STORYBOARD={
       ],
       "lyricContext": "01:52.740–01:55.800 “You only wanted me halfway”",
       "continuity": "Case in her right hand, entirely unpowered. Fan stationary.",
-      "subshotNotes": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+      "subshotNotes": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
       "production": {
         "1_story": {
           "scene": "Race to the arcade",
@@ -8632,7 +8644,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S044 · He stands alone on the landing facing closed doors. One shoulder drops a fraction. No return to the cabin.",
           "outgoingCut": "Into S044B · Place it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.",
-          "acceptance": "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+          "acceptance": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -8668,7 +8680,7 @@ window.STORYBOARD={
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+            "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
           ],
           "sourceShot": "S044A",
           "revision": "r68",
@@ -8676,12 +8688,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S044A    01:52.550 – 01:53.350    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nShe walks through the apartment door with the same unpowered case on her right. Cut across the handle.\n\nHigh wide from inside. Reboard the hand positions to match S038 and S044B. Left hand on the door, right hand on the case.\n\nInto S044B · Place it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.\n\nCHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.\n\nAUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nCase in her right hand, entirely unpowered. Fan stationary.\nShe walks through the apartment door with the same unpowered case on her right. Cut across the handle.\nHigh wide from inside. Reboard the hand positions to match S038 and S044B. Left hand on the door, right hand on the case.\nCorrect the old still. Handle on the right.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:52.740–01:55.800 “You only wanted me halfway”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s044a-source-match-r57.png    Room and clothes only. Reboard with the case in her right hand before generation.\nreferences/locked-characters/01-heroine-face.png    Original adult face.\nreferences/locked-characters/02-heroine-profile-hair.png    Original mid-back hair.\nrevisions/r18/elevator-wrap-dress-reference.png    Market wardrobe only.\nassets/s044b-source-match-r57.png    Same rigid processor case and dark home grade; no apartment floor-plan invention.",
+      "editorBrief": "S044A    01:52.550 – 01:53.350    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nShe walks through the apartment door with the same unpowered case on her right. Cut across the handle.\n\nHigh wide from inside. Reboard the hand positions to match S038 and S044B. Left hand on the door, right hand on the case.\n\nInto S044B · Place it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.\n\nCHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.\n\nAUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nCase in her right hand, entirely unpowered. Fan stationary.\nShe walks through the apartment door with the same unpowered case on her right. Cut across the handle.\nHigh wide from inside. Reboard the hand positions to match S038 and S044B. Left hand on the door, right hand on the case.\nCorrect the old still. Handle on the right.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:52.740–01:55.800 “You only wanted me halfway”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s044a-source-match-r57.png    Room and clothes only. Reboard with the case in her right hand before generation.\nreferences/locked-characters/01-heroine-face.png    Original adult face.\nreferences/locked-characters/02-heroine-profile-hair.png    Original mid-back hair.\nrevisions/r18/elevator-wrap-dress-reference.png    Market wardrobe only.\nassets/s044b-source-match-r57.png    Same rigid processor case and dark home grade; no apartment floor-plan invention.",
       "review": {
         "sequence": "Race to the arcade",
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "study": null,
         "guide": null,
         "frameIn": 2701,
@@ -8754,7 +8766,7 @@ window.STORYBOARD={
       ],
       "lyricContext": "01:52.740–01:55.800 “You only wanted me halfway”",
       "continuity": "Match the approved clothing, props and room layout.",
-      "subshotNotes": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+      "subshotNotes": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
       "production": {
         "1_story": {
           "scene": "Race to the arcade",
@@ -8807,7 +8819,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S044A · She walks through the apartment door with the same unpowered case on her right. Cut across the handle.",
           "outgoingCut": "Into S044C · Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.",
-          "acceptance": "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+          "acceptance": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -8839,7 +8851,7 @@ window.STORYBOARD={
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+            "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
           ],
           "sourceShot": "S044B",
           "revision": "r68",
@@ -8847,12 +8859,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S044B    01:53.350 – 01:54.300    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nPlace it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.\n\nMedium three-quarter, 50mm; nearly locked, follow only the final head turn. Keep the transformed tech apartment readable.\n\nInto S044C · Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\n\nCHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.\n\nAUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nPlace it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.\nMedium three-quarter, 50mm; nearly locked, follow only the final head turn. Keep the transformed tech apartment readable.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:52.740–01:55.800 “You only wanted me halfway”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s044b-source-match-r57.png    Same approved bench view; teal market outfit corrected.\nreferences/locked-characters/01-heroine-face.png    Original adult face.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair.\nrevisions/r18/elevator-wrap-dress-reference.png    Market wardrobe only.",
+      "editorBrief": "S044B    01:53.350 – 01:54.300    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nPlace it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.\n\nMedium three-quarter, 50mm; nearly locked, follow only the final head turn. Keep the transformed tech apartment readable.\n\nInto S044C · Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\n\nCHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.\n\nAUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nMatch the approved clothing, props and room layout.\nPlace it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.\nMedium three-quarter, 50mm; nearly locked, follow only the final head turn. Keep the transformed tech apartment readable.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:52.740–01:55.800 “You only wanted me halfway”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s044b-source-match-r57.png    Same approved bench view; teal market outfit corrected.\nreferences/locked-characters/01-heroine-face.png    Original adult face.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair.\nrevisions/r18/elevator-wrap-dress-reference.png    Market wardrobe only.",
       "review": {
         "sequence": "Race to the arcade",
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "study": null,
         "guide": null,
         "frameIn": 2720,
@@ -8922,9 +8934,9 @@ window.STORYBOARD={
       ],
       "lyricContext": "01:52.740–01:55.800 “You only wanted me halfway”",
       "storyBeat": "Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.",
-      "continuity": "Plum tee and metallic teal skirt. Alone.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+      "subshotNotes": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
       "duration": 1.5,
       "production": {
         "1_story": {
@@ -8949,7 +8961,7 @@ window.STORYBOARD={
           "previous": "S044B",
           "next": "S045",
           "geography": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.",
-          "costumeProps": "Plum tee and metallic teal skirt. Alone.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread."
         },
@@ -8978,7 +8990,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S044B · Place it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.",
           "outgoingCut": "Into S045 · Continue the run towards the arcade sign, looking towards the racing cabinet.",
-          "acceptance": "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+          "acceptance": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -9004,17 +9016,17 @@ window.STORYBOARD={
               "role": "Approved stairwell camera, architecture and dark lighting only; superseded clothing/action."
             }
           ],
-          "firstFramePrompt": "Open S044C in the approved design. Plum tee and metallic teal skirt. Alone. Now in arcade clothes with hands free, she runs lightly down the stairs. High rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.",
+          "firstFramePrompt": "Open S044C in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone. Now in arcade clothes with hands free, she runs lightly down the stairs. High rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.",
           "endFrameRecommended": true,
           "endFramePrompt": "Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread. Preserve the same face, costume and scale through the last frame. High rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nNow in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\nHigh rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:52.740–01:55.800 “You only wanted me halfway”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nNow in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\nHigh rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:52.740–01:55.800 “You only wanted me halfway”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+            "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
           ],
           "sourceShot": "S044C",
           "revision": "r68",
@@ -9022,12 +9034,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S044C    01:54.300 – 01:55.800    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nNow in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\n\nHigh rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.\n\nInto S045 · Continue the run towards the arcade sign, looking towards the racing cabinet.\n\nCHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.\n\nAUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nNow in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\nHigh rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:52.740–01:55.800 “You only wanted me halfway”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s044c-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nrevisions/arcade-stairs-r34/source-stairs.png    Approved stairwell camera, architecture and dark lighting only; superseded clothing/action.",
+      "editorBrief": "S044C    01:54.300 – 01:55.800    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nNow in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\n\nHigh rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.\n\nInto S045 · Continue the run towards the arcade sign, looking towards the racing cabinet.\n\nCHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.\n\nAUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nNow in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\nHigh rear oblique, 35mm; short descending follow along the stair diagonal, railings provide foreground parallax without losing her footing or destination.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:52.740–01:55.800 “You only wanted me halfway”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s044c-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nrevisions/arcade-stairs-r34/source-stairs.png    Approved stairwell camera, architecture and dark lighting only; superseded clothing/action.",
       "review": {
         "sequence": "Race to the arcade",
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "study": null,
         "guide": null,
         "frameIn": 2743,
@@ -9111,9 +9123,9 @@ window.STORYBOARD={
       ],
       "lyricContext": "01:56.520–01:59.560 “Now you want what you let go”",
       "storyBeat": "Continue the run towards the arcade sign, looking towards the racing cabinet.",
-      "continuity": "Plum tee and metallic teal skirt. Alone.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+      "subshotNotes": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
       "duration": 1.5,
       "production": {
         "1_story": {
@@ -9138,7 +9150,7 @@ window.STORYBOARD={
           "previous": "S044C",
           "next": "S046",
           "geography": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.",
-          "costumeProps": "Plum tee and metallic teal skirt. Alone.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "Continue the run towards the arcade sign, looking towards the racing cabinet."
         },
@@ -9167,7 +9179,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S044C · Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.",
           "outgoingCut": "Into S046 · She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.",
-          "acceptance": "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+          "acceptance": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -9189,17 +9201,17 @@ window.STORYBOARD={
               "role": "Wardrobe only; retain original body proportions and slim legs."
             }
           ],
-          "firstFramePrompt": "Open S045 in the approved design. Plum tee and metallic teal skirt. Alone. Continue the run towards the arcade sign, looking towards the racing cabinet. Tighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.",
+          "firstFramePrompt": "Open S045 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone. Continue the run towards the arcade sign, looking towards the racing cabinet. Tighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.",
           "endFrameRecommended": true,
           "endFramePrompt": "Continue the run towards the arcade sign, looking towards the racing cabinet. Preserve the same face, costume and scale through the last frame. Tighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nContinue the run towards the arcade sign, looking towards the racing cabinet.\nTighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nContinue the run towards the arcade sign, looking towards the racing cabinet.\nTighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+            "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
           ],
           "sourceShot": "S045",
           "revision": "r68",
@@ -9207,12 +9219,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S045    01:55.800 – 01:57.300    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nContinue the run towards the arcade sign, looking towards the racing cabinet.\n\nTighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.\n\nInto S046 · She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\n\nCHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.\n\nAUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nContinue the run towards the arcade sign, looking towards the racing cabinet.\nTighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s045-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
+      "editorBrief": "S045    01:55.800 – 01:57.300    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nContinue the run towards the arcade sign, looking towards the racing cabinet.\n\nTighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.\n\nInto S046 · She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\n\nCHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.\n\nAUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nContinue the run towards the arcade sign, looking towards the racing cabinet.\nTighter high oblique, 28mm; short descending follow with her eager diagonal approach, retain the doorway and city layers.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s045-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
       "review": {
         "sequence": "Race to the arcade",
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "study": null,
         "guide": null,
         "frameIn": 2779,
@@ -9296,9 +9308,9 @@ window.STORYBOARD={
       ],
       "lyricContext": "01:56.520–01:59.560 “Now you want what you let go”",
       "storyBeat": "She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.",
-      "continuity": "Plum tee and metallic teal skirt. Alone.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+      "subshotNotes": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
       "duration": 1.2,
       "production": {
         "1_story": {
@@ -9323,7 +9335,7 @@ window.STORYBOARD={
           "previous": "S045",
           "next": "S046B",
           "geography": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.",
-          "costumeProps": "Plum tee and metallic teal skirt. Alone.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only."
         },
@@ -9352,7 +9364,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S045 · Continue the run towards the arcade sign, looking towards the racing cabinet.",
           "outgoingCut": "Into S046B · Her fingers push one quarter into the slot and withdraw. She stays in the seat.",
-          "acceptance": "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+          "acceptance": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -9374,17 +9386,17 @@ window.STORYBOARD={
               "role": "Wardrobe only; retain original body proportions and slim legs."
             }
           ],
-          "firstFramePrompt": "Open S046 in the approved design. Plum tee and metallic teal skirt. Alone. She hops in through the open side and settles in the single driver seat, hands reaching forward. Steep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.",
+          "firstFramePrompt": "Open S046 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone. She hops in through the open side and settles in the single driver seat, hands reaching forward. Steep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.",
           "endFrameRecommended": true,
           "endFramePrompt": "She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only. Preserve the same face, costume and scale through the last frame. Steep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nShe hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\nSteep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nShe hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\nSteep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+            "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
           ],
           "sourceShot": "S046",
           "revision": "r68",
@@ -9392,12 +9404,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S046    01:57.300 – 01:58.500    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nShe hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\n\nSteep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.\n\nInto S046B · Her fingers push one quarter into the slot and withdraw. She stays in the seat.\n\nCHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.\n\nAUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nShe hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\nSteep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s046-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
+      "editorBrief": "S046    01:57.300 – 01:58.500    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nShe hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\n\nSteep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.\n\nInto S046B · Her fingers push one quarter into the slot and withdraw. She stays in the seat.\n\nCHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.\n\nAUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nShe hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\nSteep high oblique, 35mm; hold the readable marquee and right-side entry in one coherent view, only a slight downward follow as she sits.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s046-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
       "review": {
         "sequence": "Race to the arcade",
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "study": null,
         "guide": null,
         "frameIn": 2815,
@@ -9481,9 +9493,9 @@ window.STORYBOARD={
       ],
       "lyricContext": "01:56.520–01:59.560 “Now you want what you let go”",
       "storyBeat": "Her fingers push one quarter into the slot and withdraw. She stays in the seat.",
-      "continuity": "Plum tee and metallic teal skirt. Alone.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+      "subshotNotes": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
       "duration": 0.8,
       "production": {
         "1_story": {
@@ -9508,7 +9520,7 @@ window.STORYBOARD={
           "previous": "S046",
           "next": "S047",
           "geography": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.",
-          "costumeProps": "Plum tee and metallic teal skirt. Alone.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "Her fingers push one quarter into the slot and withdraw. She stays in the seat."
         },
@@ -9537,7 +9549,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S046 · She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.",
           "outgoingCut": "Into S047 · Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.",
-          "acceptance": "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+          "acceptance": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -9559,17 +9571,17 @@ window.STORYBOARD={
               "role": "Wardrobe only; retain original body proportions and slim legs."
             }
           ],
-          "firstFramePrompt": "Open S046B in the approved design. Plum tee and metallic teal skirt. Alone. Her fingers push one quarter into the slot and withdraw. Macro at coin-panel height, 100mm; locked shot, one action completed within the short duration.",
+          "firstFramePrompt": "Open S046B in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone. Her fingers push one quarter into the slot and withdraw. Macro at coin-panel height, 100mm; locked shot, one action completed within the short duration.",
           "endFrameRecommended": true,
           "endFramePrompt": "Her fingers push one quarter into the slot and withdraw. She stays in the seat. Preserve the same face, costume and scale through the last frame. Macro at coin-panel height, 100mm; locked shot, one action completed within the short duration.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nHer fingers push one quarter into the slot and withdraw. She stays in the seat.\nMacro at coin-panel height, 100mm; locked shot, one action completed within the short duration.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nHer fingers push one quarter into the slot and withdraw. She stays in the seat.\nMacro at coin-panel height, 100mm; locked shot, one action completed within the short duration.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+            "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
           ],
           "sourceShot": "S046B",
           "revision": "r68",
@@ -9577,12 +9589,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S046B    01:58.500 – 01:59.300    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nHer fingers push one quarter into the slot and withdraw. She stays in the seat.\n\nMacro at coin-panel height, 100mm; locked shot, one action completed within the short duration.\n\nInto S047 · Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.\n\nCHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.\n\nAUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nHer fingers push one quarter into the slot and withdraw. She stays in the seat.\nMacro at coin-panel height, 100mm; locked shot, one action completed within the short duration.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s046b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
+      "editorBrief": "S046B    01:58.500 – 01:59.300    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nHer fingers push one quarter into the slot and withdraw. She stays in the seat.\n\nMacro at coin-panel height, 100mm; locked shot, one action completed within the short duration.\n\nInto S047 · Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.\n\nCHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.\n\nAUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nHer fingers push one quarter into the slot and withdraw. She stays in the seat.\nMacro at coin-panel height, 100mm; locked shot, one action completed within the short duration.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s046b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
       "review": {
         "sequence": "Race to the arcade",
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "study": null,
         "guide": null,
         "frameIn": 2844,
@@ -9728,9 +9740,9 @@ window.STORYBOARD={
       ],
       "lyricContext": "01:56.520–01:59.560 “Now you want what you let go”\n02:00.230–02:04.110 “You should have said it then”",
       "storyBeat": "Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.",
-      "continuity": "Plum tee and metallic teal skirt. Alone.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+      "subshotNotes": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
       "duration": 1.4,
       "production": {
         "1_story": {
@@ -9755,7 +9767,7 @@ window.STORYBOARD={
           "previous": "S046B",
           "next": "S047B",
           "geography": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.",
-          "costumeProps": "Plum tee and metallic teal skirt. Alone.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "Alone in the seat she turns the wheel into the bend. Her eyes follow the bend."
         },
@@ -9784,7 +9796,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S046B · Her fingers push one quarter into the slot and withdraw. She stays in the seat.",
           "outgoingCut": "Into S047B · Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.",
-          "acceptance": "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+          "acceptance": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -9806,17 +9818,17 @@ window.STORYBOARD={
               "role": "Wardrobe only; retain original body proportions and slim legs."
             }
           ],
-          "firstFramePrompt": "Open S047 in the approved design. Plum tee and metallic teal skirt. Alone. Alone in the seat she turns the wheel into the bend. Low side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.",
+          "firstFramePrompt": "Open S047 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone. Alone in the seat she turns the wheel into the bend. Low side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.",
           "endFrameRecommended": true,
           "endFramePrompt": "Alone in the seat she turns the wheel into the bend. Her eyes follow the bend. Preserve the same face, costume and scale through the last frame. Low side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nAlone in the seat she turns the wheel into the bend. Her eyes follow the bend.\nLow side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\n02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nAlone in the seat she turns the wheel into the bend. Her eyes follow the bend.\nLow side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\n02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”\n02:00.230–02:04.110 “You should have said it then”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+            "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
           ],
           "sourceShot": "S047",
           "revision": "r68",
@@ -9824,12 +9836,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S047    01:59.300 – 02:00.700    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nAlone in the seat she turns the wheel into the bend. Her eyes follow the bend.\n\nLow side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.\n\nInto S047B · Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\n\nCHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.\n\nAUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”\n02:00.230–02:04.110 “You should have said it then”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nAlone in the seat she turns the wheel into the bend. Her eyes follow the bend.\nLow side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\n02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s047-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
+      "editorBrief": "S047    01:59.300 – 02:00.700    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nAlone in the seat she turns the wheel into the bend. Her eyes follow the bend.\n\nLow side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.\n\nInto S047B · Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\n\nCHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.\n\nAUDIO    Soundtrack only. No lip sync. 01:56.520–01:59.560 “Now you want what you let go”\n02:00.230–02:04.110 “You should have said it then”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nAlone in the seat she turns the wheel into the bend. Her eyes follow the bend.\nLow side view across dashboard, 50mm; short lateral move reveals her concentration without orbiting.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 01:56.520–01:59.560 “Now you want what you let go”\n02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s047-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
       "review": {
         "sequence": "Race to the arcade",
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "study": null,
         "guide": null,
         "frameIn": 2863,
@@ -9919,9 +9931,9 @@ window.STORYBOARD={
       ],
       "lyricContext": "02:00.230–02:04.110 “You should have said it then”",
       "storyBeat": "Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.",
-      "continuity": "Plum tee and metallic teal skirt. Alone.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+      "subshotNotes": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
       "duration": 1.05,
       "production": {
         "1_story": {
@@ -9946,7 +9958,7 @@ window.STORYBOARD={
           "previous": "S047",
           "next": "S048",
           "geography": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.",
-          "costumeProps": "Plum tee and metallic teal skirt. Alone.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction."
         },
@@ -9975,7 +9987,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S047 · Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.",
           "outgoingCut": "Into S048 · She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.",
-          "acceptance": "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+          "acceptance": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -9997,17 +10009,17 @@ window.STORYBOARD={
               "role": "Wardrobe only; retain original body proportions and slim legs."
             }
           ],
-          "firstFramePrompt": "Open S047B in the approved design. Plum tee and metallic teal skirt. Alone. Over her shoulder, she corrects the wheel and the same car follows. High over-shoulder detail, 65mm; keep wheel and display relation fixed.",
+          "firstFramePrompt": "Open S047B in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone. Over her shoulder, she corrects the wheel and the same car follows. High over-shoulder detail, 65mm; keep wheel and display relation fixed.",
           "endFrameRecommended": true,
           "endFramePrompt": "Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction. Preserve the same face, costume and scale through the last frame. High over-shoulder detail, 65mm; keep wheel and display relation fixed.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nOver her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\nHigh over-shoulder detail, 65mm; keep wheel and display relation fixed.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nOver her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\nHigh over-shoulder detail, 65mm; keep wheel and display relation fixed.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+            "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
           ],
           "sourceShot": "S047B",
           "revision": "r68",
@@ -10015,12 +10027,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S047B    02:00.700 – 02:01.750    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nOver her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\n\nHigh over-shoulder detail, 65mm; keep wheel and display relation fixed.\n\nInto S048 · She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\n\nCHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.\n\nAUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nOver her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\nHigh over-shoulder detail, 65mm; keep wheel and display relation fixed.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s047b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
+      "editorBrief": "S047B    02:00.700 – 02:01.750    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nOver her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\n\nHigh over-shoulder detail, 65mm; keep wheel and display relation fixed.\n\nInto S048 · She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\n\nCHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.\n\nAUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nOver her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\nHigh over-shoulder detail, 65mm; keep wheel and display relation fixed.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s047b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
       "review": {
         "sequence": "Race to the arcade",
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "study": null,
         "guide": null,
         "frameIn": 2897,
@@ -10110,9 +10122,9 @@ window.STORYBOARD={
       ],
       "lyricContext": "02:00.230–02:04.110 “You should have said it then”",
       "storyBeat": "She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.",
-      "continuity": "Plum tee and metallic teal skirt. Alone.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+      "subshotNotes": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
       "duration": 2,
       "production": {
         "1_story": {
@@ -10137,7 +10149,7 @@ window.STORYBOARD={
           "previous": "S047B",
           "next": "S048B",
           "geography": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.",
-          "costumeProps": "Plum tee and metallic teal skirt. Alone.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up."
         },
@@ -10166,7 +10178,7 @@ window.STORYBOARD={
         "8_editing": {
           "incomingState": "From S047B · Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.",
           "outgoingCut": "Into S048B · The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.",
-          "acceptance": "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+          "acceptance": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
@@ -10188,17 +10200,17 @@ window.STORYBOARD={
               "role": "Wardrobe only; retain original body proportions and slim legs."
             }
           ],
-          "firstFramePrompt": "Open S048 in the approved design. Plum tee and metallic teal skirt. Alone. She concentrates, then loses the round. Monitor-side tight close-up, 85mm; locked camera with restrained moving screen light.",
+          "firstFramePrompt": "Open S048 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone. She concentrates, then loses the round. Monitor-side tight close-up, 85mm; locked camera with restrained moving screen light.",
           "endFrameRecommended": true,
           "endFramePrompt": "She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up. Preserve the same face, costume and scale through the last frame. Monitor-side tight close-up, 85mm; locked camera with restrained moving screen light.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nShe concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\nMonitor-side tight close-up, 85mm; locked camera with restrained moving screen light.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nShe concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\nMonitor-side tight close-up, 85mm; locked camera with restrained moving screen light.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "The case stays home. Confirm the purple top and teal skirt survive the entire evening."
+            "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run."
           ],
           "sourceShot": "S048",
           "revision": "r68",
@@ -10206,12 +10218,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S048    02:01.750 – 02:03.750    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nShe concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\n\nMonitor-side tight close-up, 85mm; locked camera with restrained moving screen light.\n\nInto S048B · The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\n\nCHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.\n\nAUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Alone.\nShe concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\nMonitor-side tight close-up, 85mm; locked camera with restrained moving screen light.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s048-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
+      "editorBrief": "S048    02:01.750 – 02:03.750    Race to the arcade\n\nThe short trip home, costume change and run work if the case and the transition to the racer remain clear.\n\nShe concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\n\nMonitor-side tight close-up, 85mm; locked camera with restrained moving screen light.\n\nInto S048B · The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\n\nCHECK    The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.\n\nAUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Alone.\nShe concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\nMonitor-side tight close-up, 85mm; locked camera with restrained moving screen light.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s048-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
       "review": {
         "sequence": "Race to the arcade",
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "study": null,
         "guide": null,
         "frameIn": 2922,
@@ -10301,7 +10313,7 @@ window.STORYBOARD={
       ],
       "lyricContext": "02:00.230–02:04.110 “You should have said it then”",
       "storyBeat": "The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.",
-      "continuity": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
       "subshotNotes": "The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.",
       "duration": 1.61,
@@ -10328,7 +10340,7 @@ window.STORYBOARD={
           "previous": "S048",
           "next": "S049",
           "geography": "Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.",
-          "costumeProps": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap."
         },
@@ -10383,10 +10395,10 @@ window.STORYBOARD={
               "role": "Female friend identity and palm-print outfit."
             }
           ],
-          "firstFramePrompt": "Open S048B in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. The friend reaches from screen-right and taps the shoulder nearest her once. Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.",
+          "firstFramePrompt": "Open S048B in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. The friend reaches from screen-right and taps the shoulder nearest her once. Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.",
           "endFrameRecommended": true,
           "endFramePrompt": "The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap. Preserve the same face, costume and scale through the last frame. Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nThe friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\nRear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nThe friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\nRear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
@@ -10401,7 +10413,7 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S048B    02:03.750 – 02:05.360    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nThe friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\n\nRear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.\n\nInto S049 · Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nThe friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\nRear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s048b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Female friend identity and palm-print outfit.",
+      "editorBrief": "S048B    02:03.750 – 02:05.360    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nThe friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\n\nRear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.\n\nInto S049 · Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nThe friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\nRear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:00.230–02:04.110 “You should have said it then”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s048b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Female friend identity and palm-print outfit.",
       "review": {
         "sequence": "Find her friend",
         "decision": "Rebuild",
@@ -10460,7 +10472,7 @@ window.STORYBOARD={
       ],
       "lyricContext": "02:05.360–02:07.140 “Into view”",
       "storyBeat": "Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.",
-      "continuity": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
       "subshotNotes": "The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.",
       "duration": 2.34,
@@ -10487,7 +10499,7 @@ window.STORYBOARD={
           "previous": "S048B",
           "next": "S050",
           "geography": "Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.",
-          "costumeProps": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles."
         },
@@ -10542,10 +10554,10 @@ window.STORYBOARD={
               "role": "Female friend identity and palm-print outfit."
             }
           ],
-          "firstFramePrompt": "Open S049 in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Continue the same turn up and right. Follow her upward turn, widening enough to include the friend’s eyes.",
+          "firstFramePrompt": "Open S049 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Continue the same turn up and right. Follow her upward turn, widening enough to include the friend’s eyes.",
           "endFrameRecommended": true,
           "endFramePrompt": "Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles. Preserve the same face, costume and scale through the last frame. Follow her upward turn, widening enough to include the friend’s eyes.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nContinue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\nFollow her upward turn, widening enough to include the friend’s eyes.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:05.360–02:07.140 “Into view”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nContinue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\nFollow her upward turn, widening enough to include the friend’s eyes.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:05.360–02:07.140 “Into view”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:05.360–02:07.140 “Into view”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
@@ -10560,7 +10572,7 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S049    02:05.360 – 02:07.700    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nContinue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\n\nFollow her upward turn, widening enough to include the friend’s eyes.\n\nInto S050 · Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:05.360–02:07.140 “Into view”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nContinue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\nFollow her upward turn, widening enough to include the friend’s eyes.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:05.360–02:07.140 “Into view”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s049-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Female friend identity and palm-print outfit.",
+      "editorBrief": "S049    02:05.360 – 02:07.700    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nContinue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\n\nFollow her upward turn, widening enough to include the friend’s eyes.\n\nInto S050 · Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:05.360–02:07.140 “Into view”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nContinue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\nFollow her upward turn, widening enough to include the friend’s eyes.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:05.360–02:07.140 “Into view”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s049-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Female friend identity and palm-print outfit.",
       "review": {
         "sequence": "Find her friend",
         "decision": "Rebuild",
@@ -10644,7 +10656,7 @@ window.STORYBOARD={
       ],
       "lyricContext": "02:07.800–02:10.320 “The distance falls in two”",
       "storyBeat": "Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.",
-      "continuity": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
       "subshotNotes": "The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.",
       "duration": 3.07,
@@ -10671,7 +10683,7 @@ window.STORYBOARD={
           "previous": "S049",
           "next": "S051",
           "geography": "Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.",
-          "costumeProps": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise."
         },
@@ -10722,10 +10734,10 @@ window.STORYBOARD={
               "role": "Wardrobe only; retain original body proportions and slim legs."
             }
           ],
-          "firstFramePrompt": "Open S050 in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Hold both faces. Stay in the same two-shot through the shared grin and start of the rise.",
+          "firstFramePrompt": "Open S050 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Hold both faces. Stay in the same two-shot through the shared grin and start of the rise.",
           "endFrameRecommended": true,
           "endFramePrompt": "Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise. Preserve the same face, costume and scale through the last frame. Stay in the same two-shot through the shared grin and start of the rise.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nHold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\nStay in the same two-shot through the shared grin and start of the rise.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:07.800–02:10.320 “The distance falls in two”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nHold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\nStay in the same two-shot through the shared grin and start of the rise.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:07.800–02:10.320 “The distance falls in two”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:07.800–02:10.320 “The distance falls in two”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
@@ -10740,7 +10752,7 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S050    02:07.700 – 02:10.770    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nHold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\n\nStay in the same two-shot through the shared grin and start of the rise.\n\nInto S051 · She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:07.800–02:10.320 “The distance falls in two”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nHold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\nStay in the same two-shot through the shared grin and start of the rise.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:07.800–02:10.320 “The distance falls in two”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s050-source-match-r57.png    Female friend identity and palm-print outfit.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
+      "editorBrief": "S050    02:07.700 – 02:10.770    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nHold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\n\nStay in the same two-shot through the shared grin and start of the rise.\n\nInto S051 · She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:07.800–02:10.320 “The distance falls in two”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nHold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\nStay in the same two-shot through the shared grin and start of the rise.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:07.800–02:10.320 “The distance falls in two”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s050-source-match-r57.png    Female friend identity and palm-print outfit.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.",
       "review": {
         "sequence": "Find her friend",
         "decision": "Rebuild",
@@ -10764,7 +10776,7 @@ window.STORYBOARD={
       "lens": "65mm",
       "movement": "Intimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.",
       "purpose": "Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.",
-      "transition": "Into S051B · Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.",
+      "transition": "Into S051B · Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.",
       "motion": "She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.",
       "notes": "Supplied lyric timing anchors; interior cuts are proposed editorial choices.",
       "imageRevision": "full-source-match-r57",
@@ -10825,7 +10837,7 @@ window.STORYBOARD={
       ],
       "lyricContext": "02:10.770–02:14.870 “You reach across the room”",
       "storyBeat": "She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.",
-      "continuity": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
       "subshotNotes": "The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.",
       "duration": 0.85,
@@ -10852,7 +10864,7 @@ window.STORYBOARD={
           "previous": "S050",
           "next": "S051B",
           "geography": "Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.",
-          "costumeProps": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "performanceArc": "She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge."
         },
@@ -10880,7 +10892,7 @@ window.STORYBOARD={
         },
         "8_editing": {
           "incomingState": "From S050 · Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.",
-          "outgoingCut": "Into S051B · Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.",
+          "outgoingCut": "Into S051B · Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.",
           "acceptance": "The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away."
         },
         "9_generation": {
@@ -10900,21 +10912,25 @@ window.STORYBOARD={
             },
             {
               "path": "assets/s052-source-match-r57.png",
-              "role": "Actual next control geometry, heroine red LEFT/friend blue RIGHT; anatomical left joystick/right buttons."
+              "role": "Original layout of the control deck, match and screen."
             },
             {
               "path": "assets/s051c-source-match-r57.png",
-              "role": "Same racer-to-fighting-cabinet short aisle/player lanes; no mirrored room or swapped sides."
+              "role": "Original aisle perspective. Follow the outfit sheet for the hem."
             },
             {
               "path": "assets/s049-source-match-r57.png",
               "role": "Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement."
+            },
+            {
+              "path": "revisions/r17/arcade-outfit-reference.png",
+              "role": "Costume reference. Keep covered mid-thigh hem and pouch."
             }
           ],
-          "firstFramePrompt": "Open S051 in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. She finishes standing beside her friend. Intimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.",
+          "firstFramePrompt": "Open S051 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. She finishes standing beside her friend. Intimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.",
           "endFrameRecommended": true,
           "endFramePrompt": "She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge. Preserve the same face, costume and scale through the last frame. Intimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nShe finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\nIntimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nShe finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\nIntimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
@@ -10929,7 +10945,7 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S051    02:10.770 – 02:11.620    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nShe finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\n\nIntimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.\n\nInto S051B · Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nShe finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\nIntimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.\n\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s051-source-match-r57.png    Selected individual representative; retain native art and composition, prepare first action instant separately.\nassets/s050-source-match-r57.png    Previous reassurance, current heroine/friend faces and arcade wardrobe/light.\nassets/s053-source-match-r57.png    Current face/hair/outfit/arcade drawing reference and future game reaction.\nassets/s052-source-match-r57.png    Actual next control geometry, heroine red LEFT/friend blue RIGHT; anatomical left joystick/right buttons.\nassets/s051c-source-match-r57.png    Same racer-to-fighting-cabinet short aisle/player lanes; no mirrored room or swapped sides.\nassets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.",
+      "editorBrief": "S051    02:10.770 – 02:11.620    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nShe finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\n\nIntimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.\n\nInto S051B · Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nShe finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\nIntimate 65 mm two-shot, tiny lateral drift at most; hold the exchanged eyeline.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s051-source-match-r57.png    Selected individual representative; retain native art and composition, prepare first action instant separately.\nassets/s050-source-match-r57.png    Previous reassurance, current heroine/friend faces and arcade wardrobe/light.\nassets/s053-source-match-r57.png    Current face/hair/outfit/arcade drawing reference and future game reaction.\nassets/s052-source-match-r57.png    Original layout of the control deck, match and screen.\nassets/s051c-source-match-r57.png    Original aisle perspective. Follow the outfit sheet for the hem.\nassets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.\nrevisions/r17/arcade-outfit-reference.png    Costume reference. Keep covered mid-thigh hem and pouch.",
       "review": {
         "sequence": "Find her friend",
         "decision": "Rebuild",
@@ -10948,13 +10964,13 @@ window.STORYBOARD={
       "end": 132.42,
       "section": "06 · An evening of ordinary friendship",
       "image": "assets/s051b-source-match-r57.png",
-      "description": "Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.",
+      "description": "Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.",
       "angle": "Waist-up two-shot, heroine left/friend right, both ready to go; game glows at background right.",
       "lens": "40mm",
       "movement": "Waist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.",
       "purpose": "Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.",
-      "transition": "Into S051C · Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.",
-      "motion": "Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.",
+      "transition": "Into S051C · Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.",
+      "motion": "Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.",
       "notes": "Added lettered shot from user selection 03 FRIENDLY CHALLENGE — A. Original S051 personal notes remain on stable S051 and in prior snapshot.",
       "imageRevision": "full-source-match-r57",
       "contentRevision": "r68",
@@ -11013,8 +11029,8 @@ window.STORYBOARD={
         }
       ],
       "lyricContext": "02:10.770–02:14.870 “You reach across the room”",
-      "storyBeat": "Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.",
-      "continuity": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+      "storyBeat": "Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
       "subshotNotes": "The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.",
       "duration": 0.8,
@@ -11022,7 +11038,7 @@ window.STORYBOARD={
         "1_story": {
           "scene": "Find her friend",
           "shotPurpose": "Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.",
-          "narrativeAdvance": "Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn."
+          "narrativeAdvance": "Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right."
         },
         "2_changes": {
           "decision": "Rebuild",
@@ -11041,16 +11057,16 @@ window.STORYBOARD={
           "previous": "S051",
           "next": "S051C",
           "geography": "Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.",
-          "costumeProps": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-          "performanceArc": "Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn."
+          "performanceArc": "Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right."
         },
         "5_still": {
           "representativeImage": "assets/s051b-source-match-r57.png",
           "composition": "Waist-up two-shot, heroine left/friend right, both ready to go; game glows at background right.",
           "perspective": "40mm",
           "keyframeRule": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.",
-          "proposedStudy": "revisions/r68/approach.png",
+          "proposedStudy": null,
           "artworkDimensions": [
             1672,
             941
@@ -11058,18 +11074,18 @@ window.STORYBOARD={
         },
         "6_performance": {
           "emotionalProgression": "Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.",
-          "bodyGazeBreathHands": "Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.",
+          "bodyGazeBreathHands": "Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.",
           "entry": "From S051 · She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.",
-          "exit": "Lower hands as they turn."
+          "exit": "Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right."
         },
         "7_motion": {
           "camera": "Waist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.",
-          "oneActionArc": "Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.",
-          "endingState": "Lower hands as they turn."
+          "oneActionArc": "Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.",
+          "endingState": "Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right."
         },
         "8_editing": {
           "incomingState": "From S051 · She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.",
-          "outgoingCut": "Into S051C · Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.",
+          "outgoingCut": "Into S051C · Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.",
           "acceptance": "The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away."
         },
         "9_generation": {
@@ -11077,37 +11093,37 @@ window.STORYBOARD={
           "referencePack": [
             {
               "path": "assets/s051b-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Selected individual representative; retain native art and composition, prepare first action instant separately."
             },
             {
               "path": "assets/s050-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Previous reassurance, current heroine/friend faces and arcade wardrobe/light."
             },
             {
               "path": "assets/s053-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Current face/hair/outfit/arcade drawing reference and future game reaction."
             },
             {
               "path": "assets/s052-source-match-r57.png",
-              "role": "Authority for joystick and button layout. Keep the deck compact."
+              "role": "Original layout of the control deck, match and screen."
             },
             {
               "path": "assets/s051c-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Original aisle perspective. Follow the outfit sheet for the hem."
             },
             {
               "path": "assets/s049-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement."
             },
             {
-              "path": "revisions/r68/approach.png",
-              "role": "Proposed staging only. Check hands and match approved colours before use."
+              "path": "revisions/r17/arcade-outfit-reference.png",
+              "role": "Costume reference. Keep covered mid-thigh hem and pouch."
             }
           ],
-          "firstFramePrompt": "Open S051B in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. Waist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.",
+          "firstFramePrompt": "Open S051B in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Keep their shared grin and eye contact. Waist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.",
           "endFrameRecommended": true,
-          "endFramePrompt": "Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn. Preserve the same face, costume and scale through the last frame. Waist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nBoth women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.\nWaist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "endFramePrompt": "Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right. Preserve the same face, costume and scale through the last frame. Waist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nKeep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.\nWaist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
@@ -11122,13 +11138,13 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S051B    02:11.620 – 02:12.420    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nBoth women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.\n\nWaist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.\n\nInto S051C · Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nBoth women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.\nWaist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s051b-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nassets/s050-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nassets/s053-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nassets/s052-source-match-r57.png    Authority for joystick and button layout. Keep the deck compact.\nassets/s051c-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nassets/s049-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nrevisions/r68/approach.png    Proposed staging only. Check hands and match approved colours before use.",
+      "editorBrief": "S051B    02:11.620 – 02:12.420    Find her friend\n\nThe tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.\n\nKeep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.\n\nWaist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.\n\nInto S051C · Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.\n\nCHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.\n\nAUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nKeep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.\nWaist-up 40 mm from the same side of their conversational axis; nearly fixed, widen the shot size rather than reverse the room.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s051b-source-match-r57.png    Selected individual representative; retain native art and composition, prepare first action instant separately.\nassets/s050-source-match-r57.png    Previous reassurance, current heroine/friend faces and arcade wardrobe/light.\nassets/s053-source-match-r57.png    Current face/hair/outfit/arcade drawing reference and future game reaction.\nassets/s052-source-match-r57.png    Original layout of the control deck, match and screen.\nassets/s051c-source-match-r57.png    Original aisle perspective. Follow the outfit sheet for the hem.\nassets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.\nrevisions/r17/arcade-outfit-reference.png    Costume reference. Keep covered mid-thigh hem and pouch.",
       "review": {
         "sequence": "Find her friend",
         "decision": "Rebuild",
         "observed": "The tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.",
         "check": "The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.",
-        "study": "revisions/r68/approach.png",
+        "study": null,
         "guide": null,
         "frameIn": 3159,
         "frameOut": 3177
@@ -11141,13 +11157,13 @@ window.STORYBOARD={
       "end": 133.95,
       "section": "06 · An evening of ordinary friendship",
       "image": "assets/s051c-source-match-r57.png",
-      "description": "Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.",
-      "angle": "Rear follow to middle cabinet in the row",
+      "description": "Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.",
+      "angle": "Diagonal rear follow to the right of the aisle",
       "lens": "28mm",
-      "movement": "Follow from behind to a straight rear view. Close in until three adjacent marquees each occupy a third of the frame. Both women stop at the middle one. End with the same shoulder contact as S052.",
-      "purpose": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-      "transition": "Into S052 · Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.",
-      "motion": "Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.",
+      "movement": "Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective and right-hand destination. Keep the path on the left open.",
+      "purpose": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+      "transition": "Into S052 · Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.",
+      "motion": "Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.",
       "notes": "Added lettered shot from user selection 04 COME ON! — B. Original S051 personal notes remain on stable S051 and in prior snapshot.",
       "imageRevision": "full-source-match-r57",
       "contentRevision": "r68",
@@ -11206,20 +11222,20 @@ window.STORYBOARD={
         }
       ],
       "lyricContext": "02:10.770–02:14.870 “You reach across the room”",
-      "storyBeat": "Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.",
-      "continuity": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+      "storyBeat": "Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.",
+      "subshotNotes": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.",
       "duration": 1.53,
       "production": {
         "1_story": {
-          "scene": "One Street Fighter II cabinet",
-          "shotPurpose": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "narrativeAdvance": "Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck."
+          "scene": "From the racer to Street Fighter II",
+          "shotPurpose": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "narrativeAdvance": "Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
+          "firstCut": "At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -11233,14 +11249,14 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S051B",
           "next": "S052",
-          "geography": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "costumeProps": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+          "geography": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-          "performanceArc": "Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck."
+          "performanceArc": "Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride."
         },
         "5_still": {
           "representativeImage": "assets/s051c-source-match-r57.png",
-          "composition": "Rear follow to middle cabinet in the row",
+          "composition": "Diagonal rear follow to the right of the aisle",
           "perspective": "28mm",
           "keyframeRule": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.",
           "proposedStudy": "revisions/r68/approach.png",
@@ -11250,64 +11266,68 @@ window.STORYBOARD={
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "bodyGazeBreathHands": "Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.",
-          "entry": "From S051B · Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.",
-          "exit": "Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck."
+          "emotionalProgression": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "bodyGazeBreathHands": "Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.",
+          "entry": "From S051B · Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.",
+          "exit": "Keep the full pleated hem down through the stride."
         },
         "7_motion": {
-          "camera": "Follow from behind to a straight rear view. Close in until three adjacent marquees each occupy a third of the frame. Both women stop at the middle one. End with the same shoulder contact as S052.",
-          "oneActionArc": "Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.",
-          "endingState": "Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck."
+          "camera": "Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective and right-hand destination. Keep the path on the left open.",
+          "oneActionArc": "Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.",
+          "endingState": "Keep the full pleated hem down through the stride."
         },
         "8_editing": {
-          "incomingState": "From S051B · Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.",
-          "outgoingCut": "Into S052 · Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.",
-          "acceptance": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets."
+          "incomingState": "From S051B · Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.",
+          "outgoingCut": "Into S052 · Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.",
+          "acceptance": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
           "referencePack": [
             {
               "path": "assets/s051c-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Original aisle perspective. Follow the outfit sheet for the hem."
             },
             {
               "path": "assets/s050-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Previous reassurance, current heroine/friend faces and arcade wardrobe/light."
             },
             {
               "path": "assets/s053-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Current face/hair/outfit/arcade drawing reference and future game reaction."
             },
             {
               "path": "assets/s052-source-match-r57.png",
-              "role": "Authority for joystick and button layout. Keep the deck compact."
+              "role": "Original layout of the control deck, match and screen."
             },
             {
               "path": "assets/s049-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement."
             },
             {
               "path": "revisions/r68/approach.png",
-              "role": "Proposed staging only. Check hands and match approved colours before use."
+              "role": "Use for path and skirt length. Proposed study."
+            },
+            {
+              "path": "revisions/r17/arcade-outfit-reference.png",
+              "role": "Costume reference. Keep covered mid-thigh hem and pouch."
             },
             {
               "path": "revisions/r68/arcade.png",
               "role": "Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls."
             }
           ],
-          "firstFramePrompt": "Open S051C in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Both dash towards the middle of a tight row of three slim cabinets. Follow from behind to a straight rear view. Close in until three adjacent marquees each occupy a third of the frame. Both women stop at the middle one. End with the same shoulder contact as S052.",
+          "firstFramePrompt": "Open S051C in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Her friend sets off half a step ahead. Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective and right-hand destination. Keep the path on the left open.",
           "endFrameRecommended": true,
-          "endFramePrompt": "Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck. Preserve the same face, costume and scale through the last frame. Follow from behind to a straight rear view. Close in until three adjacent marquees each occupy a third of the frame. Both women stop at the middle one. End with the same shoulder contact as S052.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nBoth dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.\nFollow from behind to a straight rear view. Close in until three adjacent marquees each occupy a third of the frame. Both women stop at the middle one. End with the same shoulder contact as S052.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "endFramePrompt": "Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride. Preserve the same face, costume and scale through the last frame. Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective and right-hand destination. Keep the path on the left open.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nHer friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.\nElevated rear three-quarter follow, 28 mm. Retain the diagonal perspective and right-hand destination. Keep the path on the left open.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets."
+            "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round."
           ],
           "sourceShot": "S051C",
           "revision": "r68",
@@ -11315,12 +11335,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S051C    02:12.420 – 02:13.950    One Street Fighter II cabinet\n\nThe women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.\n\nBoth dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.\n\nFollow from behind to a straight rear view. Close in until three adjacent marquees each occupy a third of the frame. Both women stop at the middle one. End with the same shoulder contact as S052.\n\nInto S052 · Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.\n\nCHECK    In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.\n\nAUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nBoth dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.\nFollow from behind to a straight rear view. Close in until three adjacent marquees each occupy a third of the frame. Both women stop at the middle one. End with the same shoulder contact as S052.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s051c-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nassets/s050-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nassets/s053-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nassets/s052-source-match-r57.png    Authority for joystick and button layout. Keep the deck compact.\nassets/s049-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nrevisions/r68/approach.png    Proposed staging only. Check hands and match approved colours before use.\nrevisions/r68/arcade.png    Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.",
+      "editorBrief": "S051C    02:12.420 – 02:13.950    From the racer to Street Fighter II\n\nAt frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.\n\nHer friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.\n\nElevated rear three-quarter follow, 28 mm. Retain the diagonal perspective and right-hand destination. Keep the path on the left open.\n\nInto S052 · Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.\n\nCHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.\n\nAUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nHer friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.\nElevated rear three-quarter follow, 28 mm. Retain the diagonal perspective and right-hand destination. Keep the path on the left open.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s051c-source-match-r57.png    Original aisle perspective. Follow the outfit sheet for the hem.\nassets/s050-source-match-r57.png    Previous reassurance, current heroine/friend faces and arcade wardrobe/light.\nassets/s053-source-match-r57.png    Current face/hair/outfit/arcade drawing reference and future game reaction.\nassets/s052-source-match-r57.png    Original layout of the control deck, match and screen.\nassets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.\nrevisions/r68/approach.png    Use for path and skirt length. Proposed study.\nrevisions/r17/arcade-outfit-reference.png    Costume reference. Keep covered mid-thigh hem and pouch.\nrevisions/r68/arcade.png    Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.",
       "review": {
-        "sequence": "One Street Fighter II cabinet",
+        "sequence": "From the racer to Street Fighter II",
         "decision": "Rebuild",
-        "observed": "The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
-        "check": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.",
+        "observed": "At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
+        "check": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.",
         "study": "revisions/r68/approach.png",
         "guide": null,
         "frameIn": 3178,
@@ -11334,12 +11354,12 @@ window.STORYBOARD={
       "end": 135.75,
       "section": "06 · An evening of ordinary friendship",
       "image": "assets/s052-source-match-r57.png",
-      "description": "Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.",
-      "angle": "Rear two-shot of touching shoulders and the narrow middle cabinet",
-      "lens": "35 mm rear two-shot. Match the S052 insert at 65 mm.",
-      "movement": "Hold the rear view of all three machines. Cut on hand contact to the original S052 insert. Match the two sticks and button groups on one compact deck, with the adjacent bezels at the edges.",
-      "purpose": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-      "transition": "Into S053 · Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.",
+      "description": "Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.",
+      "angle": "Oblique shoulder view into the original control insert",
+      "lens": "65 mm perspective suggestion",
+      "movement": "Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.",
+      "purpose": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+      "transition": "Into S053 · Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.",
       "motion": "none",
       "notes": "Supplied lyric timing anchors; interior cuts are proposed editorial choices.",
       "imageRevision": "full-source-match-r57",
@@ -11399,20 +11419,20 @@ window.STORYBOARD={
         }
       ],
       "lyricContext": "02:10.770–02:14.870 “You reach across the room”",
-      "storyBeat": "Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.",
-      "continuity": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+      "storyBeat": "Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.",
+      "subshotNotes": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.",
       "duration": 1.8,
       "production": {
         "1_story": {
-          "scene": "One Street Fighter II cabinet",
-          "shotPurpose": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "narrativeAdvance": "Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons."
+          "scene": "From the racer to Street Fighter II",
+          "shotPurpose": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "narrativeAdvance": "Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
+          "firstCut": "At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -11426,15 +11446,15 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S051C",
           "next": "S053",
-          "geography": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "costumeProps": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+          "geography": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-          "performanceArc": "Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons."
+          "performanceArc": "Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round."
         },
         "5_still": {
           "representativeImage": "assets/s052-source-match-r57.png",
-          "composition": "Rear two-shot of touching shoulders and the narrow middle cabinet",
-          "perspective": "35 mm rear two-shot. Match the S052 insert at 65 mm.",
+          "composition": "Oblique shoulder view into the original control insert",
+          "perspective": "65 mm perspective suggestion",
           "keyframeRule": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.",
           "proposedStudy": "revisions/r68/arcade.png",
           "artworkDimensions": [
@@ -11443,27 +11463,27 @@ window.STORYBOARD={
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "bodyGazeBreathHands": "Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.",
-          "entry": "From S051C · Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.",
-          "exit": "Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons."
+          "emotionalProgression": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "bodyGazeBreathHands": "Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.",
+          "entry": "From S051C · Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.",
+          "exit": "One screen and one round."
         },
         "7_motion": {
-          "camera": "Hold the rear view of all three machines. Cut on hand contact to the original S052 insert. Match the two sticks and button groups on one compact deck, with the adjacent bezels at the edges.",
-          "oneActionArc": "Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.",
-          "endingState": "Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons."
+          "camera": "Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.",
+          "oneActionArc": "Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.",
+          "endingState": "One screen and one round."
         },
         "8_editing": {
-          "incomingState": "From S051C · Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.",
-          "outgoingCut": "Into S053 · Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.",
-          "acceptance": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets."
+          "incomingState": "From S051C · Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.",
+          "outgoingCut": "Into S053 · Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.",
+          "acceptance": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
           "referencePack": [
             {
               "path": "assets/s052-source-match-r57.png",
-              "role": "Authority for joystick and button layout. Keep the deck compact."
+              "role": "Original layout of the control deck, match and screen."
             },
             {
               "path": "references/locked-characters/01-heroine-face.png",
@@ -11479,28 +11499,28 @@ window.STORYBOARD={
             },
             {
               "path": "assets/s050-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Female friend identity and palm-print outfit."
             },
             {
               "path": "revisions/r68/arcade.png",
-              "role": "Proposed staging only. Check hands and match approved colours before use."
+              "role": "Entry only. Cut to the approved controls. Proposed study."
             },
             {
               "path": "revisions/r68/approach.png",
               "role": "Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls."
             }
           ],
-          "firstFramePrompt": "Open S052 in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Begin behind the pair. Hold the rear view of all three machines. Cut on hand contact to the original S052 insert. Match the two sticks and button groups on one compact deck, with the adjacent bezels at the edges.",
+          "firstFramePrompt": "Open S052 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Begin close behind their touching shoulders looking diagonally right. Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.",
           "endFrameRecommended": true,
-          "endFramePrompt": "Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons. Preserve the same face, costume and scale through the last frame. Hold the rear view of all three machines. Cut on hand contact to the original S052 insert. Match the two sticks and button groups on one compact deck, with the adjacent bezels at the edges.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nBegin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.\nHold the rear view of all three machines. Cut on hand contact to the original S052 insert. Match the two sticks and button groups on one compact deck, with the adjacent bezels at the edges.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "endFramePrompt": "Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round. Preserve the same face, costume and scale through the last frame. Short oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nBegin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.\nShort oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets."
+            "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round."
           ],
           "sourceShot": "S052",
           "revision": "r68",
@@ -11508,12 +11528,12 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S052    02:13.950 – 02:15.750    One Street Fighter II cabinet\n\nThe women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.\n\nBegin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.\n\nHold the rear view of all three machines. Cut on hand contact to the original S052 insert. Match the two sticks and button groups on one compact deck, with the adjacent bezels at the edges.\n\nInto S053 · Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.\n\nCHECK    In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.\n\nAUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nBegin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.\nHold the rear view of all three machines. Cut on hand contact to the original S052 insert. Match the two sticks and button groups on one compact deck, with the adjacent bezels at the edges.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s052-source-match-r57.png    Authority for joystick and button layout. Keep the deck compact.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nrevisions/r68/arcade.png    Proposed staging only. Check hands and match approved colours before use.\nrevisions/r68/approach.png    Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.",
+      "editorBrief": "S052    02:13.950 – 02:15.750    From the racer to Street Fighter II\n\nAt frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.\n\nBegin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.\n\nShort oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.\n\nInto S053 · Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.\n\nCHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.\n\nAUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nBegin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.\nShort oblique view at shoulder height for the first half second. Then cut directly to the original tight hands-and-screen angle for the remaining 1.3 seconds.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:10.770–02:14.870 “You reach across the room”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s052-source-match-r57.png    Original layout of the control deck, match and screen.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Female friend identity and palm-print outfit.\nrevisions/r68/arcade.png    Entry only. Cut to the approved controls. Proposed study.\nrevisions/r68/approach.png    Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.",
       "review": {
-        "sequence": "One Street Fighter II cabinet",
+        "sequence": "From the racer to Street Fighter II",
         "decision": "Rebuild",
-        "observed": "The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
-        "check": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.",
+        "observed": "At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
+        "check": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.",
         "study": "revisions/r68/arcade.png",
         "guide": null,
         "frameIn": 3215,
@@ -11527,12 +11547,12 @@ window.STORYBOARD={
       "end": 138.5,
       "section": "06 · An evening of ordinary friendship",
       "image": "assets/s053-source-match-r57.png",
-      "description": "Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.",
-      "angle": "From the centre CRT, tight on both friends",
+      "description": "Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.",
+      "angle": "Original tight two-shot from the game",
       "lens": "65 mm perspective suggestion",
       "movement": "Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.",
-      "purpose": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-      "transition": "Into S054 · Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.",
+      "purpose": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+      "transition": "Into S054 · Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.",
       "motion": "none",
       "notes": "Supplied lyric timing anchors; interior cuts are proposed editorial choices.",
       "imageRevision": "full-source-match-r57",
@@ -11591,20 +11611,20 @@ window.STORYBOARD={
         }
       ],
       "lyricContext": "02:15.820–02:21.200 “And I move with you”",
-      "storyBeat": "Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.",
-      "continuity": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+      "storyBeat": "Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.",
+      "subshotNotes": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.",
       "duration": 2.75,
       "production": {
         "1_story": {
-          "scene": "One Street Fighter II cabinet",
-          "shotPurpose": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "narrativeAdvance": "Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s."
+          "scene": "From the racer to Street Fighter II",
+          "shotPurpose": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "narrativeAdvance": "Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
+          "firstCut": "At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -11618,44 +11638,44 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S052",
           "next": "S054",
-          "geography": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "costumeProps": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+          "geography": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-          "performanceArc": "Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s."
+          "performanceArc": "Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop."
         },
         "5_still": {
           "representativeImage": "assets/s053-source-match-r57.png",
-          "composition": "From the centre CRT, tight on both friends",
+          "composition": "Original tight two-shot from the game",
           "perspective": "65 mm perspective suggestion",
           "keyframeRule": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.",
-          "proposedStudy": "revisions/r68/arcade.png",
+          "proposedStudy": null,
           "artworkDimensions": [
             1672,
             941
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "bodyGazeBreathHands": "Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.",
-          "entry": "From S052 · Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.",
-          "exit": "Keep cyan light on the heroine’s outer side, violet on her friend’s."
+          "emotionalProgression": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "bodyGazeBreathHands": "Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.",
+          "entry": "From S052 · Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.",
+          "exit": "Keep cabinet edges and hands outside the crop."
         },
         "7_motion": {
           "camera": "Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.",
-          "oneActionArc": "Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.",
-          "endingState": "Keep cyan light on the heroine’s outer side, violet on her friend’s."
+          "oneActionArc": "Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.",
+          "endingState": "Keep cabinet edges and hands outside the crop."
         },
         "8_editing": {
-          "incomingState": "From S052 · Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.",
-          "outgoingCut": "Into S054 · Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.",
-          "acceptance": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets."
+          "incomingState": "From S052 · Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.",
+          "outgoingCut": "Into S054 · Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.",
+          "acceptance": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
           "referencePack": [
             {
               "path": "assets/s053-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Representative composition and scene rendering; not automatically a production first frame."
             },
             {
               "path": "references/locked-characters/01-heroine-face.png",
@@ -11671,28 +11691,24 @@ window.STORYBOARD={
             },
             {
               "path": "assets/s050-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Female friend identity and palm-print outfit."
             },
             {
               "path": "assets/s049-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
-            },
-            {
-              "path": "revisions/r68/arcade.png",
-              "role": "Proposed staging only. Check hands and match approved colours before use."
+              "role": "Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement."
             }
           ],
-          "firstFramePrompt": "Open S053 in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Reverse from the monitor. Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.",
+          "firstFramePrompt": "Open S053 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Use the existing tight reaction after the control insert. Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.",
           "endFrameRecommended": true,
-          "endFramePrompt": "Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s. Preserve the same face, costume and scale through the last frame. Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nReverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.\nTight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:15.820–02:21.200 “And I move with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "endFramePrompt": "Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop. Preserve the same face, costume and scale through the last frame. Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nUse the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.\nTight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:15.820–02:21.200 “And I move with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets."
+            "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round."
           ],
           "sourceShot": "S053",
           "revision": "r68",
@@ -11700,13 +11716,13 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S053    02:15.750 – 02:18.500    One Street Fighter II cabinet\n\nThe women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.\n\nReverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.\n\nTight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.\n\nInto S054 · Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.\n\nCHECK    In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.\n\nAUDIO    Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nReverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.\nTight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:15.820–02:21.200 “And I move with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s053-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nassets/s049-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nrevisions/r68/arcade.png    Proposed staging only. Check hands and match approved colours before use.",
+      "editorBrief": "S053    02:15.750 – 02:18.500    From the racer to Street Fighter II\n\nAt frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.\n\nUse the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.\n\nTight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.\n\nInto S054 · Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.\n\nCHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.\n\nAUDIO    Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nUse the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.\nTight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:15.820–02:21.200 “And I move with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s053-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Female friend identity and palm-print outfit.\nassets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.",
       "review": {
-        "sequence": "One Street Fighter II cabinet",
+        "sequence": "From the racer to Street Fighter II",
         "decision": "Rebuild",
-        "observed": "The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
-        "check": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.",
-        "study": "revisions/r68/arcade.png",
+        "observed": "At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
+        "check": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.",
+        "study": null,
         "guide": null,
         "frameIn": 3258,
         "frameOut": 3323
@@ -11719,11 +11735,11 @@ window.STORYBOARD={
       "end": 141.2,
       "section": "06 · An evening of ordinary friendship",
       "image": "assets/s054-source-match-r57.png",
-      "description": "Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.",
-      "angle": "Rear two-shot of touching shoulders and the narrow middle cabinet",
-      "lens": "35 mm rear two-shot. Match the S052 insert at 65 mm.",
-      "movement": "Match the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.",
-      "purpose": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
+      "description": "Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.",
+      "angle": "Same oblique CRT detail as the end of S052",
+      "lens": "65 mm perspective suggestion",
+      "movement": "Return to the original CRT detail. Match S052 framing, cabinet art and hand positions.",
+      "purpose": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
       "transition": "Into S054B · Outside the same flat, reveal the heroine already at her bench in her sage outfit. One moving hand leads into the insert.",
       "motion": "none",
       "notes": "Supplied lyric timing anchors; interior cuts are proposed editorial choices.",
@@ -11783,20 +11799,20 @@ window.STORYBOARD={
         }
       ],
       "lyricContext": "02:15.820–02:21.200 “And I move with you”",
-      "storyBeat": "Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.",
-      "continuity": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+      "storyBeat": "Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.",
+      "continuity": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
       "revisionStatus": "R68 proposal · awaiting review · no generation",
-      "subshotNotes": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.",
+      "subshotNotes": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.",
       "duration": 2.7,
       "production": {
         "1_story": {
-          "scene": "One Street Fighter II cabinet",
-          "shotPurpose": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "narrativeAdvance": "Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides."
+          "scene": "From the racer to Street Fighter II",
+          "shotPurpose": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "narrativeAdvance": "Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round."
         },
         "2_changes": {
           "decision": "Rebuild",
-          "firstCut": "The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
+          "firstCut": "At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
           "preserve": "Original shot ID, edit window and source image. R68 directions take precedence over the original pose."
         },
         "3_timing": {
@@ -11810,44 +11826,44 @@ window.STORYBOARD={
         "4_continuity": {
           "previous": "S053",
           "next": "S054B",
-          "geography": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "costumeProps": "Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.",
+          "geography": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "costumeProps": "Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.",
           "identity": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-          "performanceArc": "Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides."
+          "performanceArc": "Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round."
         },
         "5_still": {
           "representativeImage": "assets/s054-source-match-r57.png",
-          "composition": "Rear two-shot of touching shoulders and the narrow middle cabinet",
-          "perspective": "35 mm rear two-shot. Match the S052 insert at 65 mm.",
+          "composition": "Same oblique CRT detail as the end of S052",
+          "perspective": "65 mm perspective suggestion",
           "keyframeRule": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.",
-          "proposedStudy": "revisions/r68/arcade.png",
+          "proposedStudy": null,
           "artworkDimensions": [
             1672,
             941
           ]
         },
         "6_performance": {
-          "emotionalProgression": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-          "bodyGazeBreathHands": "Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.",
-          "entry": "From S053 · Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.",
-          "exit": "The adjacent machines stay flush against both sides."
+          "emotionalProgression": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+          "bodyGazeBreathHands": "Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.",
+          "entry": "From S053 · Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.",
+          "exit": "No new location or reset of the round."
         },
         "7_motion": {
-          "camera": "Match the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.",
-          "oneActionArc": "Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.",
-          "endingState": "The adjacent machines stay flush against both sides."
+          "camera": "Return to the original CRT detail. Match S052 framing, cabinet art and hand positions.",
+          "oneActionArc": "Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.",
+          "endingState": "No new location or reset of the round."
         },
         "8_editing": {
-          "incomingState": "From S053 · Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.",
+          "incomingState": "From S053 · Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.",
           "outgoingCut": "Into S054B · Outside the same flat, reveal the heroine already at her bench in her sage outfit. One moving hand leads into the insert.",
-          "acceptance": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets."
+          "acceptance": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round."
         },
         "9_generation": {
           "status": "R68 proposal · awaiting review · no generation",
           "referencePack": [
             {
               "path": "assets/s054-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
+              "role": "Representative composition and scene rendering; not automatically a production first frame."
             },
             {
               "path": "references/locked-characters/01-heroine-face.png",
@@ -11863,24 +11879,20 @@ window.STORYBOARD={
             },
             {
               "path": "assets/s050-source-match-r57.png",
-              "role": "Original appearance and game reference only. Use R68 spacing and the three-machine row."
-            },
-            {
-              "path": "revisions/r68/arcade.png",
-              "role": "Proposed staging only. Check hands and match approved colours before use."
+              "role": "Female friend identity and palm-print outfit."
             }
           ],
-          "firstFramePrompt": "Open S054 in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Return behind their touching shoulders to the same round and narrow deck. Match the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.",
+          "firstFramePrompt": "Open S054 in the approved design. Plum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Return to the same CRT angle and deck as S052. Return to the original CRT detail. Match S052 framing, cabinet art and hand positions.",
           "endFrameRecommended": true,
-          "endFramePrompt": "Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides. Preserve the same face, costume and scale through the last frame. Match the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.",
-          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nReturn behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.\nMatch the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:15.820–02:21.200 “And I move with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
+          "endFramePrompt": "Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round. Preserve the same face, costume and scale through the last frame. Return to the original CRT detail. Match S052 framing, cabinet art and hand positions.",
+          "videoPrompt": "Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nReturn to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.\nReturn to the original CRT detail. Match S052 framing, cabinet art and hand positions.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:15.820–02:21.200 “And I move with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
           "audio": "Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”",
           "specialHandling": "Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible."
         },
         "10_review": {
           "status": "R68 proposal · awaiting review · no generation",
           "checks": [
-            "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets."
+            "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round."
           ],
           "sourceShot": "S054",
           "revision": "r68",
@@ -11888,13 +11900,13 @@ window.STORYBOARD={
           "artworkApproval": "R67 art retained. R68 staging studies under review."
         }
       },
-      "editorBrief": "S054    02:18.500 – 02:21.200    One Street Fighter II cabinet\n\nThe women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.\n\nReturn behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.\n\nMatch the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.\n\nInto S054B · Outside the same flat, reveal the heroine already at her bench in her sage outfit. One moving hand leads into the insert.\n\nCHECK    In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.\n\nAUDIO    Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum tee and metallic teal skirt. Friend in black palm top and denim shorts.\nReturn behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.\nMatch the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.\nOne continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:15.820–02:21.200 “And I move with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s054-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.\nrevisions/r68/arcade.png    Proposed staging only. Check hands and match approved colours before use.",
+      "editorBrief": "S054    02:18.500 – 02:21.200    From the racer to Street Fighter II\n\nAt frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.\n\nReturn to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.\n\nReturn to the original CRT detail. Match S052 framing, cabinet art and hand positions.\n\nInto S054B · Outside the same flat, reveal the heroine already at her bench in her sage outfit. One moving hand leads into the insert.\n\nCHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.\n\nAUDIO    Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”\n\nPROMPT\nFluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.\nPlum striped tee, belted dark metallic teal pleated skirt and black pouch. Keep the weighted hem at mid-thigh or just below, with the same coverage on the stairs, in the racer and at the game. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.\nReturn to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.\nReturn to the original CRT detail. Match S052 framing, cabinet art and hand positions.\nPreserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. Only their edges appear. Keep the established camera side and one shared deck.\nNo on-camera singing. Keep mouth movements natural.\nOff-camera song cue only · 02:15.820–02:21.200 “And I move with you”\nUse the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.\n\nREFERENCES\nassets/s054-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.\nreferences/locked-characters/01-heroine-face.png    Mandatory original heroine identity.\nreferences/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.\nrevisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.\nassets/s050-source-match-r57.png    Female friend identity and palm-print outfit.",
       "review": {
-        "sequence": "One Street Fighter II cabinet",
+        "sequence": "From the racer to Street Fighter II",
         "decision": "Rebuild",
-        "observed": "The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
-        "check": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.",
-        "study": "revisions/r68/arcade.png",
+        "observed": "At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
+        "check": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.",
+        "study": null,
         "guide": null,
         "frameIn": 3324,
         "frameOut": 3388
@@ -11965,7 +11977,7 @@ window.STORYBOARD={
         "6_performance": {
           "emotionalProgression": "Keep her sage outfit and bench layout. Seat the connector before power and let the ready screen trigger her smile.",
           "bodyGazeBreathHands": "Outside the same flat, reveal the heroine already at her bench in her sage outfit. One moving hand leads into the insert.",
-          "entry": "From S054 · Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.",
+          "entry": "From S054 · Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.",
           "exit": "One moving hand leads into the insert."
         },
         "7_motion": {
@@ -11974,7 +11986,7 @@ window.STORYBOARD={
           "endingState": "One moving hand leads into the insert."
         },
         "8_editing": {
-          "incomingState": "From S054 · Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.",
+          "incomingState": "From S054 · Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.",
           "outgoingCut": "Into S055 · The case is open at home. She steadies the same module and brings the tool to the last fastener.",
           "acceptance": "Hold tool, fastener and cable positions across cuts. No restart between the display and her reaction."
         },
@@ -24784,9 +24796,9 @@ window.STORYBOARD={
     "Carry the cyan towers into the amber road, then the correct window. Let the exterior establish her place before we enter. End the exterior before the sit. Show one descent into the sofa, a grip and one tear. Begin the walk earlier, using the end of the eye shot for anticipation. She walks at an ordinary pace.",
     "End the exterior before the sit. Show one descent into the sofa, a grip and one tear. Begin the walk earlier, using the end of the eye shot for anticipation. She walks at an ordinary pace. Preserve hand ownership. Cut between the two matching views of the calendar and keep the May and August dates legible.",
     "Preserve hand ownership. Cut between the two matching views of the calendar and keep the May and August dates legible. Leave the book down before lifting the box. Show the inspection and contact light. She walks out empty-handed. Shoot side-on with a fixed lens. Both boots cross left to right, the trailing heel leaves, and the ripples continue on empty pavement.",
-    "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board. Keep one board. Show power on for the test only. Disconnect before the case closes, then hand it to her. She can run now.",
+    "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment. Keep one board. Show power on for the test only. Disconnect before the case closes, then hand it to her. She can run now.",
     "They are exes. Brush sleeves once. She holds her own weight. At “You say you nearly called” he mutters a few indistinct syllables. She registers it, gives a restrained answer and looks ahead. Use the threshold stripe as a fixed boundary. He alone crosses. Hold her feet inside, keep her eyes open, let a small satisfied smile emerge. Close the doors once and cut to him outside.",
-    "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone. Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game. Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
+    "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone. Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game. Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
     "Keep her sage outfit and bench layout. Seat the connector before power and let the ready screen trigger her smile.",
     "Start with one ordinary step. The trailing foot catches the existing caster. Keep desk left, chair rear right. Carry the same forward momentum through palms, bent elbows, rug, glance, knee tuck, push and rise. Keep the change of clothes as a deliberate time cut. Preserve one recumbent face dissolving into one standing figure.",
     "Keep the change of clothes as a deliberate time cut. Preserve one recumbent face dissolving into one standing figure. Keep the reflexive turn private. The spoken lines play over the exploration. A touch lights the leaf before the pool appears. Give the singer the entire line in text and audio even when the picture cuts away. Retain the full singing take beneath the inserts. One touch of water triggers one travelling wave. Keep the moving orbit and independent footwork. Guide every view with the approved face and profile, plus a matched exit pose. Replace the recycled inserts with a continuous turn ending in an upward breath. Record both declarations as one uninterrupted performance with a breath before the first onset. Keep her mouth visible through “I’m”, “not”, both syllables of “coming” and the release of “back”. Keep the two quiet lines separate. Return to the scheduled wide and profile. Animate a weight shift, inhale and return to the lens. Sing the entire repeated line without cutting away early.",
@@ -24851,17 +24863,17 @@ window.STORYBOARD={
       "name": "04 · AFTERIMAGE, old friend and first demonstration",
       "first": "S019",
       "last": "S030",
-      "story": "Wave, approach, hug → The demonstration",
+      "story": "At the repair stall → The demonstration",
       "music": "00:50.020–00:51.860 “Into view”\n00:52.430–00:55.510 “A world I never knew”\n00:56.220–00:59.520 “I reach across the room”\n01:00.500–01:04.920 “And it moves with you”",
-      "changes": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing. The demonstration works, but the edit jumps from the connected test to the carry case. A lit or spinning board later reads as still plugged in.",
+      "changes": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity. The demonstration works, but the edit jumps from the connected test to the carry case. A lit or spinning board later reads as still plugged in.",
       "rhythm": "00:50.020 – 01:20.640",
-      "continuity": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board. Keep one board. Show power on for the test only. Disconnect before the case closes, then hand it to her. She can run now.",
+      "continuity": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment. Keep one board. Show power on for the test only. Disconnect before the case closes, then hand it to her. She can run now.",
       "look": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-      "acting": "S019 Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.\nS020 Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.\nS021 She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.\nS022 He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.\nS023 Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.\nS023A Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.\nS024 He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\nS025 One contact is already attached. He seats the other, she feels the first and both hands withdraw.\nS026 The vendor presses the connected test control once. Only now do the blue status lights respond.\nS027 Her eyes close as light currents build and soften. Keep her real pose and face beneath the colour.\nS028 She opens her eyes and smiles at him. He switches off, removes the contacts and disconnects the test lead. Let the fan stop before the handoff.\nS029 The unlit board is inside the clear rigid case. He supports the base until she closes her right hand round the handle. He lets go. Fixed blades and dark LEDs.\nS030 Case secure at her right thigh, she breaks into an excited run away from the stall. Let her slow before the lobby cut.",
+      "acting": "S019 Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.\nS020 Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.\nS021 She looks up and right. Recognition softens her mouth. Start towards the near end of the workbench at a walk.\nS022 Behind the workbench between the blue scope and the parts drawers he gives one small wave. Lower the hand to the bench and straighten to his full height. Keep his eyes on her as her curls enter soft focus at lower left. He turns in place towards the open end.\nS023 Carry her movement past the open corner. His eyes are above hers. She covers the last half step as he turns and dips his head slightly. Only now do their shoulders touch. Keep moving through this pose without a pause. One quick friendly hug, then release and meet her eyes again. Keep him on the right.\nS023A From that same position at the end of the bench he turns back to the equipment. She follows his small gesture to the right. Keep the lamp and blue display in place.\nS024 He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.\nS025 One contact is already attached. He seats the other, she feels the first and both hands withdraw.\nS026 The vendor presses the connected test control once. Only now do the blue status lights respond.\nS027 Her eyes close as light currents build and soften. Keep her real pose and face beneath the colour.\nS028 She opens her eyes and smiles at him. He switches off, removes the contacts and disconnects the test lead. Let the fan stop before the handoff.\nS029 The unlit board is inside the clear rigid case. He supports the base until she closes her right hand round the handle. He lets go. Fixed blades and dark LEDs.\nS030 Case secure at her right thigh, she breaks into an excited run away from the stall. Let her slow before the lobby cut.",
       "camera": "See the current shot instructions.",
       "editing": "Keep the 273.285-second recording, the 138 shot IDs and their edit times. Borrow motion across adjacent shots, never time-stretch the singing or slide the song.",
       "production": "R68 proposal · awaiting review · no generation",
-      "review": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side. Check the light goes dark, the fan stops, the pads come off and her right hand takes the handle."
+      "review": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact. Check the light goes dark, the fan stops, the pads come off and her right hand takes the handle."
     },
     {
       "id": "lift",
@@ -24885,17 +24897,17 @@ window.STORYBOARD={
       "name": "06 · An evening of ordinary friendship",
       "first": "S044A",
       "last": "S054",
-      "story": "Race to the arcade → Find her friend → One Street Fighter II cabinet",
+      "story": "Race to the arcade → Find her friend → From the racer to Street Fighter II",
       "music": "01:52.740–01:55.800 “You only wanted me halfway”\n01:56.520–01:59.560 “Now you want what you let go”\n02:00.230–02:04.110 “You should have said it then”\n02:05.360–02:07.140 “Into view”\n02:07.800–02:10.320 “The distance falls in two”\n02:10.770–02:14.870 “You reach across the room”\n02:15.820–02:21.200 “And I move with you”",
-      "changes": "The short trip home, costume change and run work if the case and the transition to the racer remain clear. The tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge. The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
+      "changes": "The short trip home, costume change and run work if the case and the transition to the racer remain clear. The tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge. At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
       "rhythm": "01:52.550 – 02:21.200",
-      "continuity": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone. Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game. Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
+      "continuity": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone. Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game. Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
       "look": "Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.",
-      "acting": "S044A She walks through the apartment door with the same unpowered case on her right. Cut across the handle.\nS044B Place it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.\nS044C Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\nS045 Continue the run towards the arcade sign, looking towards the racing cabinet.\nS046 She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\nS046B Her fingers push one quarter into the slot and withdraw. She stays in the seat.\nS047 Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.\nS047B Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\nS048 She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\nS048B The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\nS049 Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\nS050 Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\nS051 She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\nS051B Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.\nS051C Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.\nS052 Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.\nS053 Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.\nS054 Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.",
+      "acting": "S044A She walks through the apartment door with the same unpowered case on her right. Cut across the handle.\nS044B Place it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.\nS044C Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.\nS045 Continue the run towards the arcade sign, looking towards the racing cabinet.\nS046 She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.\nS046B Her fingers push one quarter into the slot and withdraw. She stays in the seat.\nS047 Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.\nS047B Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.\nS048 She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.\nS048B The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.\nS049 Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.\nS050 Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.\nS051 She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.\nS051B Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.\nS051C Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.\nS052 Begin close behind their touching shoulders looking diagonally right. Both settle at the narrow Street Fighter II cabinet. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.\nS053 Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.\nS054 Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.",
       "camera": "See the current shot instructions.",
       "editing": "Keep the 273.285-second recording, the 138 shot IDs and their edit times. Borrow motion across adjacent shots, never time-stretch the singing or slide the song.",
       "production": "R68 proposal · awaiting review · no generation",
-      "review": "The case stays home. Confirm the purple top and teal skirt survive the entire evening. The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away. In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets."
+      "review": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run. The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away. Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round."
     },
     {
       "id": "build",
@@ -25094,11 +25106,11 @@ window.STORYBOARD={
         "end": 50.02
       },
       {
-        "title": "Wave, approach, hug",
+        "title": "At the repair stall",
         "decision": "Rebuild",
-        "observed": "The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.",
-        "direction": "Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.",
-        "check": "Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.",
+        "observed": "The first cut jumps from a wave behind the parts drawers to a hug at frame 1422. Placing him in the aisle in a posed wide shot loses the bench, the difference in height and the spontaneity.",
+        "direction": "She walks around the open end. He stays at his station, straightens and turns towards her. Follow the curls past the end of the bench into the existing hug. His gaze comes down to meet hers. They turn together towards the equipment.",
+        "check": "Follow the amber lamp, blue scope and counter edge. The taller man never crosses the furniture. No staged open arms, new wide shot or jump into contact.",
         "ids": [
           "S019",
           "S020",
@@ -25169,7 +25181,7 @@ window.STORYBOARD={
         "decision": "Refine",
         "observed": "The short trip home, costume change and run work if the case and the transition to the racer remain clear.",
         "direction": "Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.",
-        "check": "The case stays home. Confirm the purple top and teal skirt survive the entire evening.",
+        "check": "The case stays home. Check the plum tee and dark teal pleats against S044C and the outfit sheet. Keep the same mid-thigh hem, pouch, socks and platform Mary Janes through the run.",
         "ids": [
           "S044A",
           "S044B",
@@ -25201,11 +25213,11 @@ window.STORYBOARD={
         "end": 132.42
       },
       {
-        "title": "One Street Fighter II cabinet",
+        "title": "From the racer to Street Fighter II",
         "decision": "Rebuild",
-        "observed": "The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.",
-        "direction": "Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.",
-        "check": "In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.",
+        "observed": "At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.",
+        "direction": "Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.",
+        "check": "Compare the stairs, racer and approach. Keep the hem down through each stride. Both stop at one narrow cabinet. Check the neighbouring edges, red left and blue right sticks, and the same game round.",
         "ids": [
           "S051C",
           "S052",
