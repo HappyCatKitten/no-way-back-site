@@ -1854,8 +1854,8 @@
     },
     {
       "path": "site-assets/studio/02-blue-dress-v3.png",
-      "sha256": "e9e988c984579608c8b91bdf6798a0828571cefd4c07394d26d5be7b90c33bb2",
-      "bytes": 2058620
+      "sha256": "f8174c9270c1ccfb103e5d6799f2746b2c7f5e1bda0c26b35894d67be8a7cdef",
+      "bytes": 2294916
     },
     {
       "path": "site-assets/studio/02-heroine-profile-hair.png",
@@ -1904,7 +1904,7 @@
     },
     {
       "path": "site-assets/studio/data.js",
-      "sha256": "b1b6e8f762d3802adfcbd07df1708ff112da63520b47172b7409928b88763cf4",
+      "sha256": "3156ccdeeda2c787ea5d0df6d7eb29abb995d37025144d56513b1f96d3b9b559",
       "bytes": 951052
     },
     {
@@ -1929,7 +1929,7 @@
     },
     {
       "path": "site-assets/studio/provenance.json",
-      "sha256": "4a2c98a2325b4cb45c0ba4a9a51b5da817128f13cc5ee9e9b73d6e626c3c8215",
+      "sha256": "c2b52a3bcda8ce57873afff801ef3f7a53ff2ad41ab41c3ae148b2e8044a5133",
       "bytes": 6995
     },
     {
@@ -2639,8 +2639,8 @@
     },
     {
       "path": "site-assets/studio/studio.js",
-      "sha256": "c448725e274fd196ed6d40f3a7b237c15e7023228106e891c9b990217a1f7e15",
-      "bytes": 14605
+      "sha256": "6448265a7dc140b3fbf70db6a624cacf4b3572993cda6369de8b9e0fc3755a6e",
+      "bytes": 14659
     },
     {
       "path": "site-assets/studio/vocals.mp3",

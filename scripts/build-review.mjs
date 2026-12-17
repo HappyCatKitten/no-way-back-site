@@ -12,6 +12,7 @@ const d=JSON.parse(raw),shots=d.shots
 const w={}
 runInNewContext(execFileSync('git',['show',base+':site-assets/studio/data.js'],{maxBuffer:10e6,encoding:'utf8'}),{window:w})
 const studio=w.NWB_STUDIO
+studio.cast=JSON.parse(fs.readFileSync('../../site-assets/studio/provenance.json')).cast
 const save=(path,x)=>fs.writeFileSync(path,typeof x==='string'?x:JSON.stringify(x,null,2)+'\n')
 const fmt=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+(t%60).toFixed(3).padStart(6,'0')
 const time=str=>Number(str.split(':').reduce((n,t)=>n*60+Number(t),0).toFixed(3))
