@@ -1,19 +1,36 @@
-S002 — Steep downward aerial beside the paired cyan-crowned landmark towers, with sharply drawn roof equipment, window bands and amber-lit streets threading through smaller blocks. The diagonal viaduct and streets retain the original framing; surrounding roofs vary in height.
+S002    00:03.800 – 00:06.100    The city descent
+
+The warm apartment appears before the planned window cut. In the first edit the change lands at frame 312, seven frames ahead of the S006 marker.
+
+Glide briefly along the existing road direction while miniature traffic moves steadily below.
+
+Short forward overhead glide beside the landmark towers; fixed downward tilt, subtle parallax, no orbit or combined spinning descent.
+
+Into S002B · Follow the amber route toward the tree-covered lower quarter. Tiny road traffic continues; roofs remain rigid and legible.
+
+CHECK    Do the landmark and window survive the change of scale?
+
+AUDIO    Soundtrack only. No lip sync. Instrumental or breath
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Match the approved clothing, props and room layout.
+Glide briefly along the existing road direction while miniature traffic moves steadily below.
+Short forward overhead glide beside the landmark towers; fixed downward tilt, subtle parallax, no orbit or combined spinning descent.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · Instrumental or breath
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s002-city-detail-r59.png — Current representative composition, geography, detail and exposure.
-outputs/storyboard-ai-edit/assets/s001-city-detail-r59.png — City palette and irregular height-cluster style anchor; do not copy its camera angle.
+assets/s002-city-detail-r59.png    Current representative composition, geography, detail and exposure.
+assets/s001-city-detail-r59.png    City palette and irregular height-cluster style anchor; do not copy its camera angle.
 
-ARTWORK PROMPT
+OPENING
+Open S002 in the approved design. Match the approved clothing, props and room layout. Glide briefly along the existing road direction while miniature traffic moves steadily below. Short forward overhead glide beside the landmark towers; fixed downward tilt, subtle parallax, no orbit or combined spinning descent.
+
+EXIT
+Glide briefly along the existing road direction while miniature traffic moves steadily below. Preserve the same face, costume and scale through the last frame. Short forward overhead glide beside the landmark towers; fixed downward tilt, subtle parallax, no orbit or combined spinning descent.
+
+ORIGINAL ART RECORD
 Use case: precise-object-edit. Image1 is the S002 edit target, exact camera/composition anchor. Image2 is the new S001 skyline, only a fine drawing, palette and height-distribution reference.
 Remake S002 with much sharper facade, roof and street construction detail while preserving the same steep downward aerial camera, two cyan-crowned landmark towers in the central frame, their roof geometry and spires, diagonal elevated road through the upper-left, street network and overall framing. Increase deliberate window frames, rooftop vents, parapets, structural seams and material textures; no oversharpening halos or photo finish. Background buildings may vary in height in coherent clusters as in S001, but keep both central paired landmarks and elevated roads recognizable and spatially unchanged. Use the newly approved S1 skyline's organic height variation: abundant skyscrapers but uneven neighbourhood clusters, lower rooftop pockets and a few exceptional peaks. Artistic mixed lognormal height guide: 24% lower blocks,38% medium towers,32% tall towers,6% exceptional peaks; strong local variation and district grouping, never evenly spaced identical heights. Do not turn architecture into massive stepped arcologies or add huge portrait adverts. Premium cinematic anime illustration with crisp fine construction lines and detailed material shading. Deep navy/slate night shadows, restrained amber occupied windows, selective cyan and magenta signs, red roof beacons; match reference exposure, no global brightening. Native landscape1672x941. No baked shot badge, numbers, watermark, border or added characters. Ordinary traffic tiny.
-
-
-FIRST FRAME
-One clean native 1672×941 illustrated landscape first frame for S002. The paired cyan roofs occupy the central-right view; the diagonal amber viaduct crosses the upper street network. Steep downward aerial beside the paired cyan-crowned landmark towers, with sharply drawn roof equipment, window bands and amber-lit streets threading through smaller blocks. The diagonal viaduct and streets retain the original framing; surrounding roofs vary in height. Fine illustrated architectural edges and material detail; cool navy/steel-blue shadows, small cyan-white crown lights and localized amber windows/roads. Distance softens gradually; no global haze veil, HDR fill or saturated neon wash. No baked shot labels. Same inhabited 2074 metropolis: paired cyan-crowned landmarks, amber street/viaduct network, dense irregular heights with tall towers grouped among lower roofs. S004 selects the original older rustic apartment block; fixed window placement and May closed horizontal sliding sashes lead into unchanged S006. Architectural landmarks must remain stable during each clip; angle changes between cuts do not relocate the apartment. Use the current representative image as composition reference. Do not render later action, captions, shot badges or a foreground character.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 2.300s selected action plus editorial handles, 16:9. Start: The paired cyan roofs occupy the central-right view; the diagonal amber viaduct crosses the upper street network. Action: Glide briefly along the existing road direction while miniature traffic moves steadily below. End: The road diagonal stays readable; the paired landmarks remain stable enough to recognize at a different scale in the next cut. Camera: Short forward overhead glide beside the landmark towers; fixed downward tilt, subtle parallax, no orbit or combined spinning descent. Same inhabited 2074 metropolis: paired cyan-crowned landmarks, amber street/viaduct network, dense irregular heights with tall towers grouped among lower roofs. S004 selects the original older rustic apartment block; fixed window placement and May closed horizontal sliding sashes lead into unchanged S006. Architectural landmarks must remain stable during each clip; angle changes between cuts do not relocate the apartment. Maintain fine drawn edges and Fine illustrated architectural edges and material detail; cool navy/steel-blue shadows, small cyan-white crown lights and localized amber windows/roads. Distance softens gradually; no global haze veil, HDR fill or saturated neon wash. No baked shot labels. No added speech, music, cut, time-lapse or foreground character. Generate one simple camera motion; the timeline editor handles the next-angle cut.
-
-STATUS
-Native representative artwork generated and visually inspected. Production first/end frames and video not generated.

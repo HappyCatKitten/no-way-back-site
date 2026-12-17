@@ -1,14 +1,41 @@
-S076 — Silver-dress profile at the stand microphone; necklace and hair catch backlight through a defined spotlight beam.
+S076    03:13.200 – 03:14.553    Stage and water
+
+The stage and pool alternate. The profile cuts away mid-line and the water inserts are only eleven or twelve frames long.
+
+Show the opening of the full line in profile. Keep the mic below the lips and continue the complete take under the water inserts.
+
+Intimate profile, 85mm; hold, with at most a very shallow partial arc.
+
+Into S076A · Left index touches the surface once. The water dimples and a cyan point answers.
+
+CHECK    Make the singer visible for the first syllable. No singing by the navy-dress explorer or reset of the hand.
+
+AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:12.700 for 5 s. Begin at +0.500 s. Perform the complete phrase, including the part covered by the inserts.
+
+PROMPT
+One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
++0.500–3.860 s   “I can feel it on my skin”
+Begin at +0.500 s. Perform the complete phrase, including the part covered by the inserts.
+Show the opening of the full line in profile. Keep the mic below the lips and continue the complete take under the water inserts. Intimate profile, 85mm; hold, with at most a very shallow partial arc.
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s076-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/assets/s067-world-barefoot.jpg — Entrance architecture and navy exploration dress; barefoot/left anklet override.
-outputs/storyboard-ai-edit/assets/s090-world-angles.jpg — Great arch to oval-pool destination and night palette.
-outputs/storyboard-ai-edit/assets/s073-source-match-r57.png — Same empty fantasy theatre, silver outfit and stand microphone.
+assets/s076-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
+assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
+assets/s073-source-match-r57.png    Same empty fantasy theatre, silver outfit and stand microphone.
 
-ARTWORK PROMPT
+OPENING
+Open S076 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Show the opening of the full line in profile. Intimate profile, 85mm; hold, with at most a very shallow partial arc.
+
+EXIT
+Show the opening of the full line in profile. Keep the mic below the lips and continue the complete take under the water inserts. Preserve the same face, costume and scale through the last frame. Intimate profile, 85mm; hold, with at most a very shallow partial arc.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / lighting-weather.
 Asset type: faithful reconstruction of an approved illustrated film still.
 Input 1 is the ONLY reference and exact authority for the entire image, including colour, dark exposure, shadow placement and drawing. Produce one native 1672×941 landscape image. Replicate this image, do not redesign or relight it.
@@ -18,13 +45,3 @@ Keep the original late-1980s cel-painted anime/manga film finish: controlled ink
 Preserve exact normalized framing, subject scale/position, face proportions, hairstyle/curl silhouette/hairline, brown eyes, expression, gaze, mouth/eye state, pose, body proportions/slim legs, hands, costume, jewellery, prop hands, cabinet/furniture geometry, open windows, readable in-world signs, screen details, all existing light/energy trails and all original light-source positions. No camera move, zoom, reframing, new props or copied colour reference composition. Keep neon/magic luminous exactly where it exists; leave shadow areas dark.
 Priority: original colour/exposure and geometry fidelity above detail enhancement. No shot ID, overlay or watermark anywhere.
 Specific correction: Match original dark brown-tanned face/neck/shoulder, with original simple cel-shadow bands and narrow cool rim. No peach brightening, polished skin gradients or new shoulder highlights. Preserve original blue stage haze depth and locally luminous sequins.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S076. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: Silver-dress profile at the stand mic under one defined beam. Performance at that instant must permit: Necklace and bracelet catch restrained points of light; microphone remains fixed on stand. Explorer: short navy slip dress, bare feet, crystal anklet on anatomical LEFT, necklace and bracelets. Stage S073/S076/S079/S091: silver sequin dress, heels, stand mic, subtly glowing necklace/bracelets. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Deep indigo moonlit environment, selective blue foliage and amber architecture. Brighter luminous details are allowed, but keep skin and stone grounded. Stage is an empty magnificent theatre with real overhead beams and low haze. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Entrance arch → leaf → circular pool → illuminated carving → rightward path → great arch → oval pool. Navy short dress, bare feet, left anklet and subtle jewellery. No rails, protective barriers or standing on water.
-
-ANIMATION BRIEF
-One continuous original stage-profile clip, selected1.353s from193.200 to194.553. Keep original silver outfit and stand microphone. Hold sung conviction, no new gesture or camera arc beyond the current brief. Cut to left-fingertip contact on194.553 beat.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

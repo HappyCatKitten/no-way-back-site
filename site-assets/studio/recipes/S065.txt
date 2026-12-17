@@ -1,14 +1,42 @@
-S065 — RIGHT wrist cuff and LEFT bare finger pressing blue connect control, cables visibly attached, relaxed hand
+S065    02:45.150 – 02:46.050    Switching worlds
+
+The chair transition is legible. The dissolve has a short burst of motion as the second figure appears.
+
+One left fingertip presses the right cuff once, then withdraws. The indicator steadies.
+
+Locked control macro, 100mm; action supplies the entire movement.
+
+Into S066 · A cool reflection moves across the closed lid. Let her brow release on an exhale.
+
+CHECK    One button press. Closed eyes until the transition. No duplicate standing person or headset in the courtyard.
+
+AUDIO    Soundtrack only. No lip sync. Instrumental or breath
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Match the approved clothing, props and room layout.
+One left fingertip presses the right cuff once, then withdraws. The indicator steadies.
+Locked control macro, 100mm; action supplies the entire movement.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · Instrumental or breath
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s065-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/assets/s024-source-match-r57.png — CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
-outputs/storyboard-ai-edit/assets/s015c-window-bench.jpg — Apartment architectural anchor; main bench parallel to city window, secondary desk inside.
-outputs/storyboard-ai-edit/assets/s063-ai-edit-r28.png — Charcoal chair outfit, supported pose and external contacts.
+assets/s065-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+assets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
+assets/s015c-window-bench.jpg    Apartment architectural anchor; main bench parallel to city window, secondary desk inside.
+assets/s063-ai-edit-r28.png    Charcoal chair outfit, supported pose and external contacts.
 
-ARTWORK PROMPT
+OPENING
+Open S065 in the approved design. Match the approved clothing, props and room layout. One left fingertip presses the right cuff once, then withdraws. Locked control macro, 100mm; action supplies the entire movement.
+
+EXIT
+One left fingertip presses the right cuff once, then withdraws. The indicator steadies. Preserve the same face, costume and scale through the last frame. Locked control macro, 100mm; action supplies the entire movement.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S065.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -18,13 +46,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): RIGHT wrist cuff and LEFT bare finger pressing blue connect control, cables visibly attached, relaxed hand
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S065. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: Right wrist control is ready; left index finger hovers over the blue connect point. Performance at that instant must permit: Relaxed wrist and natural finger joint; no frantic repeated tapping. Sage playsuit/peach tank/bare feet through S062; charcoal short one-piece, external contacts and bare feet from S062B. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Same dark workshop and cool contact light. The near-chair angle may see city glazing beyond; workbench close-ups looking inward do not. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Sage outfit through S062; charcoal outfit from S062B. Clothes change occurs across a cut, not a morph. External contacts, right wrist control, left finger activating. Uncrossed bare legs remain supported.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 0.900 seconds of selected action, 16:9. Start: Right wrist control is ready; left index finger hovers over the blue connect point. Action: Left finger presses once and releases as the light steadies. End: Connection indicator remains active. Performance: A deliberate choice to enter. Relaxed wrist and natural finger joint; no frantic repeated tapping. Camera: Locked control macro, 100mm; action supplies the entire movement. Sage playsuit/peach tank/bare feet through S062; charcoal short one-piece, external contacts and bare feet from S062B. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

@@ -1,13 +1,41 @@
-S095B — CLOSE SIDE PROFILE at eye-height, 65mm impression, camera on singer anatomical right side. Original face matches original profile reference, lips at rest/lightly parted for a breath, calm thoughtful OPEN brown eye, no sung shout or smile. Both dainty hands at mounted black microphone, collarbone, silver strap and pendant visible. Beautiful original grouped chestnut curls END MID-BACK, not waist. Same overhead beam gives narrow cool hair rim, warm amber arch bokeh and indigo haze behind. This is the start of a gentle side-to-front camera move and small turn of her attention toward lens, a quiet preparation for the final line; avoid windstorm hair, another wide view or facial distortion.
+S095B    04:06.840 – 04:08.880    Breath and quiet repeat
+
+The previous edit extended S094 by one second and used two lit stills in the break. The second line needs its own fresh breath.
+
+Side profile. She leans back towards the mic while inhaling. Let her curls follow and hold the lips at rest until the repeat.
+
+Move15 degrees from anatomical-right profile toward a frontal three-quarter; her tiny head turn restores direct lens attention. No rushed whip or reverse.
+
+Into S096 · Look into the lens and sing the complete quiet repeat, distinct from the first take. Keep her mouth visible through the last V and cut to the iris only on release.
+
+CHECK    The profile is silent. Compare the last consonant and release with the master before cutting to the iris.
+
+AUDIO    Soundtrack only. No lip sync. Instrumental or breath
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Side profile. She leans back towards the mic while inhaling. Let her curls follow and hold the lips at rest until the repeat.
+Move15 degrees from anatomical-right profile toward a frontal three-quarter; her tiny head turn restores direct lens attention. No rushed whip or reverse.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · Instrumental or breath
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s095b-source-match-r57.png — New representative camera, costume and emotional state.
-outputs/storyboard-ai-edit/assets/s073-source-match-r57.png — Established empty theatre, silver outfit and mic/lighting
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original face
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Mandatory mid-back hair silhouette
-outputs/storyboard-ai-edit/assets/s091-character-r14.jpg — Established empty theatre, silver outfit and mic/lighting
+assets/s095b-source-match-r57.png    New representative camera, costume and emotional state.
+assets/s073-source-match-r57.png    Established empty theatre, silver outfit and mic/lighting
+references/locked-characters/01-heroine-face.png    Mandatory original face
+references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
+assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
 
-ARTWORK PROMPT
+OPENING
+Open S095B in the approved design. One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips. Side profile. Move15 degrees from anatomical-right profile toward a frontal three-quarter; her tiny head turn restores direct lens attention. No rushed whip or reverse.
+
+EXIT
+Side profile. She leans back towards the mic while inhaling. Let her curls follow and hold the lips at rest until the repeat. Preserve the same face, costume and scale through the last frame. Move15 degrees from anatomical-right profile toward a frontal three-quarter; her tiny head turn restores direct lens attention. No rushed whip or reverse.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S095B.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +45,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): CLOSE SIDE PROFILE at eye-height, 65mm impression, camera on singer anatomical right side. Original face matches original profile reference, lips at rest/lightly parted for a breath, calm thoughtful OPEN brown eye, no sung shout or smile. Both dainty hands at mounted black microphone, collarbone, silver strap and pendant visible. Beautiful original grouped chestnut curls END MID-BACK, not waist. Same overhead beam gives narrow cool hair rim, warm amber arch bokeh and indigo haze behind. This is the start of a gentle side-to-front camera move and small turn of her attention toward lens, a quiet preparation for the final line; avoid windstorm hair, another wide view or facial distortion.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean16:9 conformed first frame for S095B. CLOSE SIDE PROFILE at eye-height, 65mm impression, camera on singer anatomical right side. Original face matches original profile reference, lips at rest/lightly parted for a breath, calm thoughtful OPEN brown eye, no sung shout or smile. Both dainty hands at mounted black microphone, collarbone, silver strap and pendant visible. Beautiful original grouped chestnut curls END MID-BACK, not waist. Same overhead beam gives narrow cool hair rim, warm amber arch bokeh and indigo haze behind. This is the start of a gentle side-to-front camera move and small turn of her attention toward lens, a quiet preparation for the final line; avoid windstorm hair, another wide view or facial distortion. Original adult heroine with brown almond eyes, reference-matched face/brow/nose/jaw, swept chestnut fringe and grouped curls ending mid-back above waist. Slim tapered legs, curvier hips, dainty natural hands; no extra-long red ringlets or redesigned model face. Silver sequin fitted evening dress with slender straps and side slit, silver heels, gold hoops, fine crystal necklace and bracelets with restrained glints. Black microphone fixed horizontally in clip on upright black stand. Same empty fantasy theatre as S073/S079/S088A: dark circular stage, amber-lit worn arches, empty stepped seating, floating ruins and blue waterfalls through the arches. Singer and microphone remain at centre stage; camera changes viewpoint without moving architecture. Deep indigo/navy shadows, muted warm-brown skin, blue-white overhead spotlight beams, selective rose/violet/cyan rims, restrained amber/gold architecture and low haze. Hand-drawn ink/cel shading, no broad orange fill, bright grey shadows, audience or glossy 3D. Select the correct starting phoneme/posture using the unchanged master at04:06.840; no labels or lyric overlay.
-
-ANIMATION BRIEF
-One uninterrupted16:9 hand-drawn illustrated clip, selected duration2.04s with0.5s source handles each side. Original adult heroine with brown almond eyes, reference-matched face/brow/nose/jaw, swept chestnut fringe and grouped curls ending mid-back above waist. Slim tapered legs, curvier hips, dainty natural hands; no extra-long red ringlets or redesigned model face. Silver sequin fitted evening dress with slender straps and side slit, silver heels, gold hoops, fine crystal necklace and bracelets with restrained glints. Black microphone fixed horizontally in clip on upright black stand. Same empty fantasy theatre as S073/S079/S088A: dark circular stage, amber-lit worn arches, empty stepped seating, floating ruins and blue waterfalls through the arches. Singer and microphone remain at centre stage; camera changes viewpoint without moving architecture. Deep indigo/navy shadows, muted warm-brown skin, blue-white overhead spotlight beams, selective rose/violet/cyan rims, restrained amber/gold architecture and low haze. Hand-drawn ink/cel shading, no broad orange fill, bright grey shadows, audience or glossy 3D. First posture: CLOSE SIDE PROFILE at eye-height, 65mm impression, camera on singer anatomical right side. Original face matches original profile reference, lips at rest/lightly parted for a breath, calm thoughtful OPEN brown eye, no sung shout or smile. Both dainty hands at mounted black microphone, collarbone, silver strap and pendant visible. Beautiful original grouped chestnut curls END MID-BACK, not waist. Same overhead beam gives narrow cool hair rim, warm amber arch bokeh and indigo haze behind. This is the start of a gentle side-to-front camera move and small turn of her attention toward lens, a quiet preparation for the final line; avoid windstorm hair, another wide view or facial distortion. Action: Draw a small preparatory breath as camera travels from profile toward front. End: Eyes find the lens; lower hand rejoins the other at mic, prepared for the intimate repeated line. Camera: Move15 degrees from anatomical-right profile toward a frontal three-quarter; her tiny head turn restores direct lens attention. No rushed whip or reverse. Acting: Quiet anticipation of the repeated line; gentle breathing and returning attention. Lightly parted resting lips for breath, small head turn, one hand at mounted mic and other lightly on upper stand; no singing or dramatic hair whipping. Use original song.mp3 at04:06.840–04:08.880 for singing lip sync; no generated replacement song or dialogue. Mouth at rest/preparatory breath only; no invented singing. No internal edits, captions, audience, duplicated hands/microphones, costume morph or camera roll.
-
-STATUS
-Native individual storyboard artwork created using built-in ImageGen and visually reviewed. Animated clips, exact lip sync and conformed production first/end frames not rendered.

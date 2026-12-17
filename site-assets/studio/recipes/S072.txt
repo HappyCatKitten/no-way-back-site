@@ -1,13 +1,41 @@
-S072 — Reflected plant and pool light plays across her quietly absorbed eyes.
+S072    03:04.410 – 03:07.040    The garden answers
+
+The leaf and the reveal of the pool give the new place a clear geography.
+
+The reflection travels through brown irises. Her lips part on a breath. Hold the gaze into the cut.
+
+Held emotional close-up, 85mm, no ornamental push.
+
+Into S073 · In silver, lean into the stand mic on the first word. Round the opening vowel, close for B and release the last consonant. Finish the breath in the same wide.
+
+CHECK    One woman, one route and no lip performance outside the theatre.
+
+AUDIO    Soundtrack only. No lip sync. 03:02.670–03:04.470 “When you’ve been someone else for years.”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+The reflection travels through brown irises. Her lips part on a breath. Hold the gaze into the cut.
+Held emotional close-up, 85mm, no ornamental push.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 03:02.670–03:04.470 “When you’ve been someone else for years.”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s072-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/assets/s067-world-barefoot.jpg — Entrance architecture and navy exploration dress; barefoot/left anklet override.
-outputs/storyboard-ai-edit/assets/s090-world-angles.jpg — Great arch to oval-pool destination and night palette.
+assets/s072-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
+assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
 
-ARTWORK PROMPT
+OPENING
+Open S072 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. The reflection travels through brown irises. Held emotional close-up, 85mm, no ornamental push.
+
+EXIT
+The reflection travels through brown irises. Her lips part on a breath. Hold the gaze into the cut. Preserve the same face, costume and scale through the last frame. Held emotional close-up, 85mm, no ornamental push.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S072.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +45,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Reflected plant and pool light plays across her quietly absorbed eyes.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S072. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: Her eyes are directed towards the newly revealed pool. Performance at that instant must permit: Mature absorbed face, no grin or tearful melodrama; breathing is the main action. Explorer: short navy slip dress, bare feet, crystal anklet on anatomical LEFT, necklace and bracelets. Stage S073/S076/S079/S091: silver sequin dress, heels, stand mic, subtly glowing necklace/bracelets. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Deep indigo moonlit environment, selective blue foliage and amber architecture. Brighter luminous details are allowed, but keep skin and stone grounded. Stage is an empty magnificent theatre with real overhead beams and low haze. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Entrance arch → leaf → circular pool → illuminated carving → rightward path → great arch → oval pool. Navy short dress, bare feet, left anklet and subtle jewellery. No rails, protective barriers or standing on water.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 2.630 seconds of selected action, 16:9. Start: Her eyes are directed towards the newly revealed pool. Action: A faint reflected cyan pulse crosses the irises; lips part in a soft breath, then her gaze fixes with intent. End: She starts a small head turn towards the route. Performance: Awe becomes the wish to explore further. Mature absorbed face, no grin or tearful melodrama; breathing is the main action. Camera: Held emotional close-up, 85mm, no ornamental push. Explorer: short navy slip dress, bare feet, crystal anklet on anatomical LEFT, necklace and bracelets. Stage S073/S076/S079/S091: silver sequin dress, heels, stand mic, subtly glowing necklace/bracelets. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

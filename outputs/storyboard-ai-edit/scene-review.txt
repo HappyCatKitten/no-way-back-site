@@ -1,411 +1,291 @@
-NO WAY BACK — STORYBOARD AI EDIT
-138 active shots · unchanged audio04:33.285 ·16:9
-Current revision: opening-city-detail-r59. Four opening exterior shots within 13.300s; all later timing and master audio unchanged.
-
-01 · Metropolis to apartment [S001–S006]
-
-1 STORY
-The dense metropolis descent reaches one weathered apartment window. She is already alone and returning briskly to the sofa, before the interior sit cut.
-
-2 SHOT CHANGES
-Use the selected clustered-height S001 and detailed remakes of S002/S004. Add S002B as a wider high near-vertical aerial after S002; retire S005 from the active cut, retaining its artwork and full packet. S006 and all later timing remain unchanged.
-
-3 TIMING / MUSIC
-Instrumental city approach; the strong hand-grip cut at 19.500 marks the user-reported first beat/vocal entrance.
-
-3 RHYTHM
-Four exterior cuts at 0.000, 3.800, 6.100 and 9.600; S006 begins at 13.300. Durations 3.8 / 2.3 / 3.5 / 3.7 seconds. Brisk interior coverage retains the 19.500 first vocal/drop.
-
-4 CONTINUITY
-One fixed May 2074 apartment: charcoal sofa against wall below palm/city print, orange cushion left and pale patterned cushions right. Coffee table faces city glazing; bookcase, amber lamps and plants fixed. Rear-right kitchen opening leads to black gooseneck tap and metal sink. She rises from sofa, crosses the floor to kitchen, then finishes the evening at the same kitchen task-light switch. No return to the window. No furniture rearrangement, new side window, workshop, neural hardware, man, keys, jacket action or stairs. No drinking cup in this sequence. Exterior retains S004/S005 older rustic block: weathered indigo-charcoal metal horizontal sliding sashes with rectangular divisions, crossrails, tracks, handle and aged concrete/render sill. May window stays CLOSED; reflections stay on glass, no sash movement or modern curtain wall.
-
-5 COMPOSITION / LIGHT
-Cool steel blue/indigo city, restrained cyan-white and amber practical light. Deep shadows; no broad neon wash. Exterior glass remains a foreground plane.
-
-6 PERFORMANCE
-Hurt body language during a quick return to the seat; no boyfriend or argument.
-
-7 CAMERA
-High oblique panorama → steep tower aerial → wider high near-vertical roofscape → lower oblique residential approach → exterior window at 13.300. Vary altitude and perspective; no arbitrary orbit, roll or impossible zoom through buildings.
-
-8 EDITING
-S001 → S002 → S002B → S004 → S006. Carry restrained cyan landmarks and amber road direction across changing perspectives, then match the warm window attention point into S006. S005 is no longer an active facade insert.
-
-9 GENERATION
-Use the approved S010 room geometry and new S007 interior anchor for the exterior. Keep furniture positions exact; remove storyboard labels from clean keyframes. S004/S005 are the protected exterior architecture baseline: an older rustic cyberpunk apartment block, weathered indigo-charcoal metal horizontal sliding sashes, practical rectangular divisions, tracks/handles, aged concrete/render reveals and sill. Never modernize them into new curtain-wall glazing or polished cladding. Preserve camera, aperture location and the existing interior floor plan. Windows are operable horizontally, not permanently sealed. S006 window remains closed.
-
-10 REVIEW
-Check this five-shot order and the exact S006 13.300 anchor. Keep the older apartment architecture and closed May sliding sash, original cinematic palette and byte-identical later shot records from S007. New aerial adds a distinct angle, not a second version of S002.
-
-========================================================================
-
-02 · Private aftermath [S007–S015]
-
-1 STORY
-He has already left. She sits and folds forward, a tense grip lands on the first beat/vocal, composure gives way to one tear, then she hurries to wet a cloth, cools her cheek and ends the evening at the task-light switch.
-
-2 SHOT CHANGES
-Remove S007D repeated face reaction; grip cuts directly to one tear. Extend cloth and switch action without changing the19.500 beat cue. Regenerate all retained stills as individual960×540 frames.
-
-3 TIMING / MUSIC
-First vocal/beat remains19.500. Verse recalls the breakup; picture shows aftermath. Blackout ends34.000; empty May holds as the chorus begins before the35.400 matched August cut.
-
-3 RHYTHM
-2.0s exterior,2.2s sit,2.0s fold,2.4s grip,3.7s tear,3.0s crossing,1.5s cloth,2.8s cheek,1.1s switch/fade. One emotional pivot then purposeful action.
-
-4 CONTINUITY
-One fixed apartment: charcoal sofa under palm/city print, orange cushion at her left seat and pale cushions at the empty end, coffee table before it, bookcase/lamp/plant fixed, rear-right kitchen route. City glazing remains weathered rectangular horizontal sliding sashes. Never move furniture or mirror the room to accommodate a camera. Cloth anatomical LEFT at cheek, RIGHT counter/switch; tap off and cloth down before the switch. May window closed; no workshop, jacket, keys or man.
-
-5 COMPOSITION / LIGHT
-Original dark hand-drawn cel shading, indigo/charcoal shadows, muted warm skin, restrained amber practical lamps and selective cool city rims. Kitchen task light can be locally warmer without lifting the room exposure; no glossy 3D finish.
-
-6 PERFORMANCE
-Contained hurt → grip tightening → composure cracks → one tear → practical self-comfort and steadier breathing. Travel is hurried; sadness never turns abruptly into a grin.
-
-7 CAMERA
-Exterior wide → low sit → higher fold → hand insert → face → eye → room route → sink detail → cheek medium → high switch detail. Short motivated moves and a still tear hold.
-
-8 EDITING
-Grip → single tear; rise and kitchen crossing within one clip. Cloth stays LEFT, tap is off before cheek, cloth down before RIGHT switch. Picture fades to black; master audio never fades.
-
-9 GENERATION
-Approved contact panels are extracted directly without restaging or enlargement. Ten categories distinguish representative still from before-action keyframes, performance, camera and full source action.
-
-10 REVIEW
-Check exact 19.500 action cut, one tear, fixed apartment, cloth/hand continuity, quick physical travel and deterministic blackout at 34.600.
-
-========================================================================
-
-03 · Three months and a rediscovered interest [S015B–S017]
-
-1 STORY
-The identical empty room shifts from May to August 2074. Her personal workshop leads to rediscovering her worn 2064 AI circuitry book and a big battered box of old engineering projects. She lifts a favourite homemade REV B handheld from loose advanced chips, unusual modules and unfinished inventions, recognises her own handiwork, briefly tests its side connector, then leaves everything at home and hurries into the city. AFTERIMAGE appears on Into view.
-
-2 SHOT CHANGES
-Import approved maker-stash Version B as S015I and regenerate S015D/F/G/K/L/M for prop consistency. Seven images, same timings and stable IDs; B/C shared prop direction updated without changing those images. Retired shots stay archived.
-
-3 TIMING / MUSIC
-The first chorus carries the time jump and recovery of curiosity; AFTERIMAGE is first readable at 50.020 and remains through Into view.
-
-3 RHYTHM
-Existing holds preserved: matched room1.4s each, shelf1.3s, book1.5s, retrieval1.4s, box/handset lift1.4s, recognition1.45s, connector test1.65s, departure1.4s. One action per shot, no extra opening/placement/unplugging shot.
-
-4 CONTINUITY
-May/August retain the identical room camera, single calendar position and year2074. Main freestanding wooden desk remains under and parallel to the same sliding city window, with visible legs/open knee space and a black rolling chair on its room side. Shelf origin is the middle bookcase shelf beside sofa/window. Inward face close-ups show interior shelves/amber lamps, not a new exterior behind her. Book left, open stash behind/centre, test instrument right at the desk. The normal worn navy book reads THE THINKING CIRCUIT / Advanced Circuitry for Artificial Intelligence / Published 2064. Large deep battered navy-blue personal maker stash, approximately45×35×17cm, with worn metal corners, two brass front latches and a centred recessed handle. Closed on the same middle shelf in S015D/F; lifted with both hands and the normal18×24×1.5cm textbook on top in S015G. Open on the freestanding window desk from S015I: loose overlapping chips, varied advanced2074 circuit boards, ivory ceramic/smoked-glass module, small round optical module, two partly buried unfinished screened gadgets, solder/tools and very few short wires. No fitted foam, recesses or organised compartments. Her favourite handmade REV B handheld, about13cm tall, has a worn metal enclosure, dark upper screen, four small buttons below-left, a large bottom-right dial, tape label and exposed soldered side-board. The rear cover has a scruffy taped handwritten P7 / rev. B label and small vent slits. In the inward S015K view the screen faces her, and only the labelled back faces camera. All screens stay dark. Everything is unpowered in I/K; only one tiny red connector-status light responds during L, then it is off again in M. The box and handset stay home, distinct from the later acquired CORTEX ARRAY. No neural contacts, acquired module or neural chair before the market. Connecting travel remains quick and purposeful; inspection may pause her.
-
-5 COMPOSITION / LIGHT
-User-approved current movie drawing, established by S015D/S015K/S016 previews and current S021/S024/S055: fine varied organic contours, natural irregular hair strands, softly graduated warm skin and nuanced facial shading, detailed atmospheric worn materials and localized light. No heavy uniform outlines, flat uniform cel polygons or waxy3D finish. Exterior follows current S004/S005 steel/slate/charcoal, small warm windows, restrained cyan-white and tiny aviation reds. Preserve fixed room relationships and foreground May/August date position. S016 specifically uses the exact supplied boots/puddle art: dark paving with localized magenta/amber/indigo reflections; no new skyline or street layout visible.
-
-6 PERFORMANCE
-Recognition interrupts her hurry → deft familiar hands → quiet focused pleasure → one successful response → purposeful quick departure and street jog → attentive market discovery.
-
-7 CAMERA
-Locked May/August comparison; motivated shelf attention, readable angled cover, exact overhead case reveal/lift, intimate reaction, precise connector test, quick apartment pivot, pavement-height close tracking of brisk boot footfalls and shallow-puddle ripples, then eyeline market discovery.
-
-8 EDITING
-Shelf recognition → book cover → both-handed larger case retrieval with book on top → already-open loose stash on desk → lift REV B handheld → private recognition → single side-connector test → handset flat beside book/open box → hurried empty-handed departure. Case settling, book placement and lid opening occur across G/I; disconnecting and handset set-down occur across L/M. No continuous-action match is claimed across either ellipse.
-
-9 GENERATION
-Seven native1672×941 maker-stash images, selected I copied unchanged and six targeted built-in ImageGen continuity edits. Previous artwork/prompts retained; ten-category descriptions synchronized. Production keyframes and clips remain pending.
-
-10 REVIEW
-Check larger closed/open case dimensions and shelf origin, normal2064book scale, same handmade REV B screen/buttons/dial/side-board, loose advanced modules and few wires, dark screens throughout and tiny red L status only. No later CORTEX ARRAY transferred to this scene. All138 intervals, song, lyric anchors and personal notes unchanged.
-========================================================================
-
-04 · AFTERIMAGE, old friend and first demonstration [S019–S030]
-
-1 STORY
-She enters the hardware market, unexpectedly meets her old friend, hugs him and accepts his invitation to see something new. He fits the prototype, activates it, and her abstract preview leads to taking the module home.
-
-2 SHOT CHANGES
-Keep invitation S023A explicit. Tighten redundant exposition, allow the subjective preview and reaction to register. Correct entrance year to 2074. R52 S019 fresh current-style image replaces exact suppliedr50 pixels with same selected entrance concept and2074 signage.
-
-3 TIMING / MUSIC
-First Into view is the market arrival. Chorus supplies discovery and reunion; the instrumental provides enough time for fitting → activation → sensation → reaction → handover.
-
-3 RHYTHM
-Geography first, paired recognition close-ups, warm hug, then increasingly precise technical details. One graceful high departure shot ends the sequence.
-
-4 CONTINUITY
-Beanie friend is older, bearded and bespectacled, never the ex. Teal wrap dress/black mesh/ankle boots. Module has stacked boards, three chips and cooler; right-hand rigid case after handover.
-
-5 COMPOSITION / LIGHT
-S019 selected canopied specialist entrance redrawn in approved current movie style: worn steel posts, restrained AFTERIMAGE sign glow, sparse entrance workers, muted city backdrop. S019 arrival follows original cel drawing and supplied S004/S005 subdued outdoor palette. Dense hacker paradise, worn components, task lamps and cool screens. Preserve dark original palette. Preview is abstract swirls, not the full later landscape.
-
-6 PERFORMANCE
-Curiosity → pleased recognition → relaxed friendship → technical interest → absorbed surprise → purposeful eagerness. Each reaction changes rather than repeating amazement.
-
-7 CAMERA
-High market geography, reciprocal eyelines, layered bench views, macro power action, restrained face close-up and distant high departure.
-
-8 EDITING
-Every technical effect has a visible cause. Fit before activation; return to the real stall before handover. Allow an offscreen packing ellipse after the reaction.
-
-9 GENERATION
-Module, contacts and case references accompany relevant shots. No gloves, Neuralink labels, extra dialogue, or a floating fantasy diorama in the demonstration. External blue contacts sit flush on natural temple skin at the hairline, never on top of hair. Keep her intact hairline and beautiful full chestnut hair; tuck a few strands naturally behind the pad and allow soft strands over its upper edge. No shaved/bald patches, hairless scalp islands or enlarged forehead. Keep the glowing disc readable without clearing a large area. Contact face follows the local side-plane of the temple, with perspective-appropriate foreshortening rather than pointing toward the camera. S025 begins with left contact attached; she explores its rim while friend fits the right.
-
-10 REVIEW
-Check year sign, fitting/cables, right-hand case, original hair silhouette and friendly non-romantic greeting.
-
-========================================================================
-
-05 · Awkward reunion and final closure [S031–S044]
-
-1 STORY
-Returning from the market she finds her ex at the lift. They wait, enter, brush shoulders and exchange tentative looks. At his floor he exits; she stays. Her steady gaze and the closing doors are her answer.
-
-2 SHOT CHANGES
-Correct reverse-angle staging in S034/S040, restore consistent right-hand duffel in S031/S044, shorten the final lonely rear shot, and give held discomfort room between inserts.
-
-3 TIMING / MUSIC
-Verse 2 is literal encounter and wait. His nearly-called admission belongs to the mirror beat. You ask if I remember leads into the threshold; But I do not care closes the doors at 108.500.
-
-3 RHYTHM
-Arrival movement → uncomfortable stillness → threshold movement → tiny contact → silence → admission → response → exit → closure. Do not fill the wait with arbitrary gestures.
-
-4 CONTINUITY
-Door south, rear cabin north. She occupies west side, he east. Screen sides change only when camera reverses: inside-looking-out S034/S040 woman right; door-side frontal shots woman left. Both bags remain anatomical right hands.
-
-5 COMPOSITION / LIGHT
-Cool brushed steel cabin, warm landing practicals, subdued reflections with exactly one of each person. No invented crowd or mirrored duplicate ex.
-
-6 PERFORMANCE
-He is tentative and regretful. She is briefly affected but increasingly resolved. Neither performs anger or longing through exaggerated hands. Contact is accidental and brief.
-
-7 CAMERA
-Establish the wait from behind; indicator is a neutral orientation reset; show the entering turn before the door-side angle. Mirror and detail shots stay restrained.
-
-8 EDITING
-Cut on his exit to restore landing geography, hold her answer in the threshold, then doors close completely before his final rear view.
-
-9 GENERATION
-First/end frames recommended for entering and exiting shots. Do not mirror the whole image to solve a side issue. Shoulder-contact lyric cue restored from timing-reference.txt at 87.040–90.380; it remains an estimate needing listening review at final conform.
-
-10 REVIEW
-Check bag hands, shoulder proximity, threshold safety, reflected identities, closing direction, and no reappearance of the ex after S044.
-
-========================================================================
-
-06 · An evening of ordinary friendship [S044A–S054]
-
-1 STORY
-She bursts home with the processor case, puts it safely down, changes offscreen and hurries downstairs towards the arcade. She arrives first, absorbs herself in RAD RACER, then her friend comforts her and they play together.
-
-2 SHOT CHANGES
-Add S044B to explain case and outfit. Redistribute solo-race time into cabinet, coin, steering, concentration and tap. Keep the successful S053 reaction replacement instead of broken cabinet geometry. New S044C stair descent connects home to arcade; S045 retains the tighter view with eager jogging. S044B/S045 local trims preserve S046 onward. R46 adds0.800s S044A entrance, trims ex hold0.350s and case placement0.450s. S044B teal market clothes; stairs retain arcade clothes after an explicit wardrobe ellipse. R54 replaces ordinary S051 walk with selected02A knowing glance →03A playful guard →04B hurried follow, newS051B/C.0.750s borrowed from controls/reaction; all later anchors preserved.
-
-3 TIMING / MUSIC
-Defiant chorus carries departure into active distraction. Into view at 125.360 reveals the arriving friend. Match-end finishes before the instrumental at 141.200.
-
-3 RHYTHM
-0.80s entrance →0.95s grounded case set-down → wardrobe/travel ellipse →1.50s stairs → unchanged arcade approach. → solo race → friend → shared game. Shared-game transition now0.850s look →0.800s teasing guard →1.530s short dash →1.800s inputs →2.750s spontaneous reaction → unchanged2.700s result.
-
-4 CONTINUITY
-Plum geometric top, teal pleated skirt, pouch, socks and platform Mary Janes. Case remains home. Friend wears palm-print top and denim shorts. Cabinet controls sit under the same screen facing both players. S044B leaves the case on the bench in market clothes. Cut to S044C omits changing clothes and exiting the apartment; she is now in the approved plum top/teal pleated skirt arcade outfit, empty-handed. No on-camera costume morph or instantaneous continuous-action match across this ellipse. User-selected S044A carries the case in anatomical LEFT and uses RIGHT on the door. In the omitted entry-to-bench walk she transfers the case to RIGHT before S044B. No hand transfer needs to fit inside the0.800s entrance; S044B artwork and right-hand placement remain unchanged.
-
-5 COMPOSITION / LIGHT
-Dark worn arcade surfaces, limited screen reflections, teal skirt retains material highlights without making everything glossy. Racing graphics remain retro inside a future cockpit. R55 colour correction: S049/S050 are the arcade colour/exposure baseline: warm-brown readable skin, chestnut brown hair, subdued plum and indigo surfaces. Reduce excessive broad red/magenta spill; keep local neon, game screens and metal glints vivid. Correct chroma selectively, without another uniform darkening pass.
-
-6 PERFORMANCE
-She is already eager to meet her friend. Solo racing absorbs her while she waits; the shoulder tap gives a happy surprise in its timing, not an unexplained stranger reunion. Friendship brings ease; one spontaneous laugh rather than constant laughter. Reassurance restores her playful initiative: one knowing look, one tiny mock-fighting tease, then immediate eager movement with friend. A single game laugh still lands afterwards.
-
-7 CAMERA
-Architectural high entry, high cabinet reveal, intimate coin and steering, screen-side face, high route to the fighting cabinet. No repeated flat medium coverage. Selected transition: intimate65mm glance, same-axis40mm waist-up guard, elevated rear28mm short diagonal follow; cabinet front and lanes remain coherent.
-
-8 EDITING
-A small game-time ellipse permits GAME OVER after a compact montage. Shoulder tap motivates the turn. End on game result, no waving goodbye. Elide standing between seatedS050 and standingS051. Match shoulder/arm impulse intoS051B/C; cut arriving hands intoS052 first inputs with tiny game-start ellipse.
-
-9 GENERATION
-Gameplay screens and exact lettering may be composited if video generation warps them. Stage left hand on joystick/right on buttons. Remove slate labels from production keyframes.
-
-10 REVIEW
-Check outfit consistency, delicate hand proportions, case absent, game lettering orientation and casual friendship. Check native selected frames, dainty fists, purposeful travel and exact red-left/blue-right arrival; original S052/S053 artwork remains untouched. S051/B/C and S053 chroma corrected; S049/S050 unchanged as visual baseline. Native originals/backups preserved.
-
-========================================================================
-
-07 · Making it work [S054B–S060]
-
-1 STORY
-The familiar apartment exterior now shows her working alone. A short sequence of competent finishing steps leads to a stable READY result and a clear pleased reaction.
-
-2 SHOT CHANGES
-Retire S056 redundant connector. Use its time for the main bench and successful reaction. Correct inward-facing bench backgrounds in S055/S057/S060.
-
-3 TIMING / MUSIC
-Instrumental from141.200 supports purposeful hand rhythm; READY stabilises in2.20s, followed by2.00s delight and eager preparation at154.700. Evidence precedes reaction.
-
-3 RHYTHM
-Establish the room, locate the build, tighten, connect, show result, then let pride arrive. One distinct action per shot.
-
-4 CONTINUITY
-Main bench faces the city window; secondary diagnostic shelves lie inside. Sage playsuit, peach tank, bare feet. Module and cooler match the market; cables connect to external pads, not a glove.
-
-5 COMPOSITION / LIGHT
-Amber task light over deep indigo interior, restrained cool window/screen illumination. Inward camera views show shelves and room, not the same exterior window behind her.
-
-6 PERFORMANCE
-She is skilled and absorbed; tension is ordinary concentration. Stable test produces relief, pride and the decision to try it, not a random glamour expression.
-
-7 CAMERA
-Window establishing view, high workbench, low hardware, macro connector, over-shoulder result, close human response.
-
-8 EDITING
-Build actions have a clear order. Show evidence of success before the smile. Tool and screen inserts permit modest changes of viewpoint without pretending a continuous orbit.
-
-9 GENERATION
-Preserve exact hardware geometry across all keyframes. A screen plate can hold READY and diagnostics sharp. Chair can be visible now, after the acquisition ellipse. S004/S005 are the protected exterior architecture baseline: an older rustic cyberpunk apartment block, weathered indigo-charcoal metal horizontal sliding sashes, practical rectangular divisions, tracks/handles, aged concrete/render reveals and sill. Never modernize them into new curtain-wall glazing or polished cladding. Preserve camera, aperture location and the existing interior floor plan. Windows are operable horizontally, not permanently sealed. S054B occurs on a hot August night: the broad sash is already slid LEFT, overlapping glazing at picture-left; centre/right aperture is OPEN, clear of glass. City reflections occur only on remaining glazed panes, never across the open aperture. Keep the sash in this state for the entire clip; no opening action, hinged swing, new balcony or added character action.
-
-10 REVIEW
-Check bench direction, hands/tool contact, stable cables, no duplicated build action and visible successful result before excitement.
-
-========================================================================
-
-08 · Eager preparation, calm connection [S061–S066B]
-
-1 STORY
-Her tested build leads to eager preparation and supported immersion. After settling she closes her eyes with quiet bliss. One contact adjustment and one deliberate wrist press precede light across her closed eyelid. A single supported portrait remains still as architecture enters her perception; the physical chair never leaves the apartment.
-
-2 SHOT CHANGES
-S063 eyes/bliss corrected, S066 eye stays closed, S066B supported overlap corrected. All intervals before C retained.
-
-3 TIMING / MUSIC
-Recovered holds give S066166.050–168.050 and S066B168.050–168.950; the arrival wide starts168.950. The voice remains173.560.
-
-3 RHYTHM
-Closed eye 2.00s → supported first overlap .90s → C perception .85s → D room recedes .95s → E world/portrait release 1.10s → F clean arrival 1.71s. C–F replace the same4.61s, with .91s fully clean at the end. I still turn remains173.560; S068 onward unchanged. These are phases of one continuous composite, not four hard cutaways.
-
-4 CONTINUITY
-For S061–S061D the approved S061 camera is the local spatial anchor: workbench at picture-left, ordinary desk chair immediately beside it, city window behind and neural chair farther back/right. She travels diagonally towards camera and picture-right onto the clear foreground rug. The fall and recovery happen on that same open rug, away from shelving. Stay on this camera side of the movement axis; no mirroring, doorway reverse, moved furniture or extended chair base. The wardrobe destination is off-screen right in the fall views, not behind her or directly in her fall path. Sage short utility playsuit with rolled sleeves, collar, pockets and drawstring over a visible peach scoop-neck tank; bare feet, gold hoops. No external temple contacts or wrist device worn during the rush, fall or recovery. Charcoal short one-piece, bare feet, gold hoops and external blue temple contacts; right wrist control. The costume change and contact fitting are omitted across the cut from S062 to S062B, never a morph.
-
-5 COMPOSITION / LIGHT
-Same dark workshop and cool contact light. The near-chair angle may see city glazing beyond; workbench close-ups looking inward do not.
-
-6 PERFORMANCE
-Eagerness settles into supported closed-eye bliss. Keep both real eyes closed through perception; gentle breathing, quiet lips and tiny smile. S061C brief amused “oh boy” eye contact shares the stumble with the audience; S061D gaze returns to wardrobe and eager movement immediately resumes.
-
-7 CAMERA
-Existing rush/recovery views retained; chair settles, temple/control details stay precise, eye locked, then supported portrait/world plates form the architectural overlap. S061C low near-frontal close-up then S061D wider/higher normal-lens recovery on the same side of axis; retain full feet, knees, supporting palm and headroom through standing.
-
-8 EDITING
-One contact and press precede light across the CLOSED lid, then first supported arch overlap. Continue into C–F as one composite.
-
-9 GENERATION
-Prepare before-action first frames for rise/reach/press. Do not start with a fully completed movement then ask the model to perform it again. External blue contacts sit flush on natural temple skin at the hairline, never on top of hair. Keep her intact hairline and beautiful full chestnut hair; tuck a few strands naturally behind the pad and allow soft strands over its upper edge. No shaved/bald patches, hairless scalp islands or enlarged forehead. Keep the glowing disc readable without clearing a large area. Contact face follows the local side-plane of the temple, with perspective-appropriate foreshortening rather than pointing toward the camera. For fall shots use S061 as the strict local camera/room reference. Do not use rejected shelf-directed attempts. Generate start/end states before animation; the S061D representative middle pose does not prove the full recovery has been animated. S066B requires separate chair/world plates and editorial double exposure, not a one-pass room morph. Latest rule: real-chair eyes remain closed; matched separate plates for continuous mind-to-place composite.
-
-10 REVIEW
-Check full hairline, pad contact on skin, supported body and closed real eyes with slight bliss; no physical transport. R56 selected option01, no mirrored forward/right trajectory, slim legs and constant body proportions; complete 1.80s get-up before the wardrobe ellipse.
-
-========================================================================
-
-09 · A responsive world, one continuous route [S066C–S096]
-
-1 STORY
-The existing world arrival, leaf and circular-pool response lead into the approved grounded current turn. At03:44 the silver-dress theatre insert begins; from03:48 the final stage passage carries the declarations, two quiet direct-gaze lines and gentle instrumental views. The quiet final gaze leads into the existing world iris after its complete phrase.
-
-2 SHOT CHANGES
-Replace long static arrival with three extra phase IDs D/E/F. Reuse original clean wide for F; revise C/D/E perception composites and S067 incoming text only. Eight new measured-beat inserts S076A–H replace S077/S078; S078A is the full-orbit source starting frame; S079 is a new close vocal impact. Retain the earlier r41 arrival composite. R48 selected04 S078A is preserved. R49 replaces S080–S088 with nine individual current-crescendo views, retimes only204.120–227.300 and adds S088A ooooo close-up224.000–227.300. S089 stays archived; Earlier approved S080–S088 retained; latest R51 replaces S090–S096 with eight stage views, including new S095B. S088A extends to228.000, final repeat held to251.040.
-
-3 TIMING / MUSIC
-C168.950–169.800; D169.800–170.750; E170.750–171.850; F171.850–173.560. Original4.61s allocation preserved; overlays gone by172.650, giving.91s clear space before I still turn173.560. Pool build accents194.553,195.020,195.487,195.953,196.420,196.887,197.355,197.821; doubled roll198.287; faster roll200.153; drop202.018. Into view vocal reference202.730; S080 remains204.120. Latest user cut: world S080–S088204.120–224.000(19.880s); S088A sung ooooo224.000–227.300(3.300s). These are user-supplied vocalise direction and editorial cut; lexical lyric objects/master remain unchanged. Latest R51: ooooo228.000; No way back231.440; I’m not coming back234.360; Stars237.620; quiet Colour242.300; non-vocal244.800–248.880; quiet repeat248.880–251.040. User delivery descriptions trusted; no new listening measurement.
-
-3 RHYTHM
-Retain world-entry and measured pool-build rhythm through the grounded current turn and03:44 insert. Final stage:3.440s closed-eye vowel →2.920s conviction →3.260s moving declaration →4.680s low opening →2.500s intimate quiet line →2.040s high breathing space →2.040s side breath →2.160s intimate quiet repeat. Each lexical phrase stays in one shot.
-
-4 CONTINUITY
-Existing world/circular-pool geography remains unchanged through S088. Stage is expressive performance coverage in one fixed empty theatre, silver dress and mounted microphone. Explorer journey to the existing oval pool is omitted during this coverage; S096B resumes retained world-eye art without showing a new arrival or costume morph.
-
-5 COMPOSITION / LIGHT
-Deep indigo moonlit environment, selective blue foliage and amber architecture. Brighter luminous details are allowed, but keep skin and stone grounded. Stage is an empty magnificent theatre with real overhead beams and low haze.
-
-6 PERFORMANCE
-Closed real portrait remains in slight bliss. Virtual heroine is grounded and entranced, then a small familiar reflex on the spoken line returns to present curiosity. Pool response: tactile curiosity → recognition through reflected light → absorbed uplift, never pain or superhero gestures. Stage close-up gives intense sung conviction. S078A keeps its raised LEFT reach/lower RIGHT arm. During S079 the gesture opens into soft outstretched arms; S080 returns already upright without a repeated rise. S080–S088: welcome → felt response → contentment → open release. New stage sustains rounded ooooo with soft eyes and supported breath. Final passage: strong expressive earlier lines, then BOTH colour lines quiet, deep, slow and thoughtful, direct into-camera eye contact. Instrumental body motion is gentle breathing and attention, not wild dancing.
-
-7 CAMERA
-Continuous portrait-to-architecture feathered reveal into centred low rear wide; settle before same-arch S067 close portrait. Pool build contrasts waterline/subsurface macros, skin/jewellery detail, eye extreme close-up, low portrait and high geography. One constant-radius level360° orbit then an almost locked85mm vocal close-up. S078A: low1m level28mm camera, constant4m radius, exact clockwise360° in3.731s, framed left of centre. Dynamic diagonals come from gesture/current, not camera roll. Latest S080–S088 contrasts high diagonal, low medium, tangential hand, tight face, vertical overhead, floor-level feet, distant very low sky, high oblique and front completion. No additional full camera orbit; body rotation supplies continuity. S088A is a tight85mm slight push. Final stage adds low emotional portrait, short20-degree arc, low medium-wide revealing beams, nearly still direct-gaze close-up, high diagonal gentle descent, side-to-front breath and tighter frontal quiet return.
-
-8 EDITING
-Keep existing earlier phase blends, pool build, orbit,03:44 stage cut and grounded turn. Extend S088A to03:48. Final stage holds each sung line uninterrupted; two moving non-vocal views separate the quiet lines. At251.040 match the completed final gaze into original S096B iris.
-
-9 GENERATION
-Eight native16:9 individual ImageGen storyboard stills with ten-category shot briefs and saved prompts. Earlier material unchanged. Production first/end frames and animated/lip-synced clips remain a later stage. Use unchanged song only; user delivery description governs quiet lines and listening has not been performed.
-
-10 REVIEW
-Compare all eight stills to original face/hair and established silver theatre references. Confirm closed-eye ooooo, intense strong lines, thoughtful direct gaze for both quiet lines, native resolution, mounted mic, distinct angles and no audience. Verify all lyric-sheet ranges contained in single shots, unchanged master and fixed ascent anchor254.380 onward.
-
-========================================================================
-
-10 · Every colour comes alive and ascent [S096B–S102]
-
-1 STORY
-After the complete quiet final stage repeat, steady eye contact matches into the original world iris. Fingers release, eyes close for a breath then reopen upward, and the preserved decisive ascent follows.
-
-2 SHOT CHANGES
-Keep S096B and all later artwork unchanged. Return to S096B at251.040 with its full0.800s. Recover0.860s across S097/S097B/S098 only; S098B onward and end273.285 stay fixed.
-
-3 TIMING / MUSIC
-Final quiet repeat remains in stage S096248.880–251.040. Return to original world iris251.040; hand251.840, exhale252.540, upward gaze253.440. Original ascent preparation254.380 and all later anchors unchanged. Final held-note endpoint remains a user-approved lyric-sheet estimate.
-
-3 RHYTHM
-Original iris0.800s → relaxed fingers0.700s → closed-eye exhale0.900s → open eyes/upward gaze0.940s → retained ascent preparation,0.600s lift and2.400s climb. Whole song remains273.285s.
-
-4 CONTINUITY
-Same oval-pool court below throughout ascent. No descent after lift. Navy dress, slim legs, bare feet and anatomical-left anklet; arms stay relaxed low. No new location or threatening fall. Stage-to-world match cut is expressive coverage with an offscreen travel ellipse to the existing oval-pool court; no on-screen teleport or wardrobe morph.
-
-5 COMPOSITION / LIGHT
-Colour flows as translucent currents, not explosions. Preserve face detail through effects and retain the dark foundation beneath luminous colour.
-
-6 PERFORMANCE
-Fulfilment → relaxed trust → quiet amazement → serenity. She accepts the experience without superhero posing or childlike glee.
-
-7 CAMERA
-Intimate nearly locked details precede a real crane showing falling-away ground. High views keep a stable horizon; close-up pauses punctuate the scale.
-
-8 EDITING
-Match thoughtful stage gaze into original iris, then one coherent tension release before ascent. Preserve all original images and every timing fromS098B254.380 onward. No repetition of final lyric across a second stage shot.
-
-9 GENERATION
-S099B needs a low-start frame and elevated end frame. S102 is safer as separately coherent portrait/world layers if the video model duplicates or warps her. Render video only after storyboard/keyframe approval. Existing S096B onward artwork is retained byte-for-byte. Retimed relaxation briefs remain animation directions, not rendered video.
-
-10 REVIEW
-Verify quiet final repeat finishes before iris, original iris duration0.800s retained, no flash-short recovery shots, original art untouched, all anchors254.380 onward and full273.285s master intact.
-LATEST CURRENT MOVIE STYLE ROLLOUT — R52
-User approved fresh S015D/S015K/S016 previews and requested the new images replace S015C–S019. Ten active shots updated: S015C/D/F/G/I/K/L/M, S016 and S019. Three approved previews reused unchanged; seven fresh scene illustrations plus targeted desk/book corrections. Use current movie S021/S024/S055 and approved previews for fine drawing/shading; do not return to historical original-sheet or rejected r49 opening redraw style. User supplied S054B desk is the freestanding wooden desk with open knee space/rolling chair, not a fitted window workbench; book is normal18×24cm slim textbook, Published2064. S019 retains selected canopied market concept with worn posts/AFTERIMAGE sign/sparse workers, redrawn in approved current style and2074 signage. Native1672×941 files retained unchanged, every generated original/variant preserved. All135 intervals,19.500/50.020 anchors, audio/lyrics and125 other current shot records unchanged. Backups in revisions/current-movie-style-rollout-r52/before/. Read its REVIEW.txt; do not rerun older publishers.
-
-LATEST S016 USER SELECTION — R53
-Replace the distant street jog with the exact user-selected boots/puddle image, unchanged960×540. Stable storyboard ID remains S016; supplied S017 corner slate is a legacy image label, not a renumbering. Ground-level close tracking follows brisk natural footfalls, small splash and ripples; no casual stroll, slow-motion twirl or full-body/crowd shot. Same teal-wrap/black-mesh market costume, bare slim lower legs and black platform block-heel ankle boots; no bag or acquired case. Preserve46.900–50.020 (3.120s), original song and Into view/S019 at50.020. S015M outgoing cut text leads into this boot detail; all other images/timings preserved. All ten shot categories and exports synchronized; animation/clean production keyframes remain future work.
-
-LATEST APPROVED FULL SOURCE-MATCH PUBLICATION — R57 / 7 OCTOBER 2026
-User approved all 138 source-match comparison candidates on 7 October 2026. Publish the selected native artwork, preserve the edit and match each original exposure; remove baked shot-number badges. CRT is a separate browser-only preview, not part of the artwork. All 138 stable IDs, timings, lyrics, camera/performance direction, audio and story actions remain unchanged. Selected candidates copied byte-for-byte: 137 at1672×941, S034 at native1671×941. No resize, extra colour grade or regeneration. The approved batch supersedes historical instructions to retain older pixels/resolutions/labels for active shots only. Original boards, original artwork and archived shot records remain untouched; full pre-publication copy in revisions/full-source-match-r57/before/. Current native paths propagate to shot briefs, reference packs, CSV and handoff exports. Browser migration preserves personal notes/direction/custom artwork. Representative stills remain distinct from future production first/end frames and video clips. See revisions/full-source-match-r57/REVIEW.txt.
-
-LATEST S015B MATCHED APARTMENT CORRECTION — R58
-For the S015B-to-S015C matched cut, lock camera, crop, skyline, window mullions, sofa, cushions, wall prints, bookcase, amber lamp, plants, foreground console, date-display position and coffee table. Only the calendar and the window-side workshop change across these three months. May is empty of electronics desk, office chair, work lamps, diagnostics and parts storage; August adds the established S015C setup. No new furniture, neural chair or acquired market module in May. Built-in ImageGen remake using current S015C as the sole visual reference. Inspected full native frame: same skyline and framing, matching sofa size and fixed furniture positions, fine illustrated materials, deep navy shadows and localized amber lighting. MAY / 2074 is readable in the same foreground position; later workshop removed, no people or corner shot badge. Small generative texture differences remain; this is a visual matched composition, not a pixel-identical copy. Timing remains34.000–35.400; S015C and every other shot unchanged. See revisions/s015b-apartment-match-r58/REVIEW.txt.
-
-LATEST OPENING REVISION — R59
-Active order: S001 (0–3.8), S002 (3.8–6.1), new S002B (6.1–9.6), S004 (9.6–13.3), then unchanged S006 at 13.300. The earlier 9-second suggestion was explicitly withdrawn by the user. Preserve all later timing, the 19.500 vocal/drop, audio, lyrics, character artwork and personal overrides. S005 is retired, never deleted; its artwork, full packet and before snapshot remain. S003 stays archived. Four native1672×941 images use the original navy/amber/cyan drawn style; no resizing or extra grading. New S002B is a high near-vertical bird’s-eye, not an exact vertical map. See revisions/opening-city-detail-r59/REVIEW.txt and editorial-manifest.json.
-
-LATEST HOBBY CASE FOAM FIT — R60
-S015I and S015L: The empty main-board foam seat is one snug shallow rectangle matching the held compact board’s physical footprint, with tiny edge clearance and small fingertip notches. Continuous black foam fills the former oversized stepped surround. Board size and design stay unchanged; perspective makes a board held above/closer look slightly larger than its seat. Keep the same physical seat across S015I and S015L, with oblique foreshortening in S015L. Spare-chip and accessory compartments below it remain unchanged. Built-in ImageGen surgical edits visually inspected at native1672×941. S015I: snug seat edges visible immediately behind the held board; the large nested trough is replaced by continuous foam. S015L: one shallow board-shaped cutout with small end notches, correctly foreshortened in the case floor. Original board dimensions, hands/pose, fine drawing, skin tone, amber/navy exposure, case shell, book lettering/date, background and surrounding tools preserved closely. Tiny generative texture differences remain; no pixel-identical claim. No resize, crop, recompression or additional grade. Timing, audio, lyrics, opening-r59 order and all136 other active shot records unchanged. Previous images and full rollback data retained in revisions/hobby-case-foam-fit-r60/before/. See REVIEW.txt and prompts/.
-
-LATEST APPROVED PERSONAL MAKER STASH — R61
-User selected Version B: Large deep battered navy-blue personal maker stash, approximately45×35×17cm, with worn metal corners, two brass front latches and a centred recessed handle. Closed on the same middle shelf in S015D/F; lifted with both hands and the normal18×24×1.5cm textbook on top in S015G. Open on the freestanding window desk from S015I: loose overlapping chips, varied advanced2074 circuit boards, ivory ceramic/smoked-glass module, small round optical module, two partly buried unfinished screened gadgets, solder/tools and very few short wires. No fitted foam, recesses or organised compartments. Her favourite handmade REV B handheld, about13cm tall, has a worn metal enclosure, dark upper screen, four small buttons below-left, a large bottom-right dial, tape label and exposed soldered side-board. The rear cover has a scruffy taped handwritten P7 / rev. B label and small vent slits. In the inward S015K view the screen faces her, and only the labelled back faces camera. All screens stay dark. Everything is unpowered in I/K; only one tiny red connector-status light responds during L, then it is off again in M. The box and handset stay home, distinct from the later acquired CORTEX ARRAY. Shelf recognition → book cover → both-handed larger case retrieval with book on top → already-open loose stash on desk → lift REV B handheld → private recognition → single side-connector test → handset flat beside book/open box → hurried empty-handed departure. Case settling, book placement and lid opening occur across G/I; disconnecting and handset set-down occur across L/M. No continuous-action match is claimed across either ellipse. Seven artwork changes S015D/F/G/I/K/L/M, same composition/actions as far as new prop permits; B/C shared prop guidance only. Same room, wardrobe, slim anatomy, scene exposure, stable IDs, all138 intervals/lyrics/notes and273.285s audio. This supersedes the fitted-foam/compact-bare-board and small28×20cm case rules for this hobby scene only; later acquired neural module/case remains unchanged. Selected I copied unchanged; six satellite edits made with built-in ImageGen at native1672×941. Production keyframes/video pending. Full previous data and handoffs in revisions/hobby-maker-stash-r61/before/, original artwork retained; prompts/review recorded.
-
-FINAL R61B PERSONAL LABEL / VIEW DIRECTION
-S015K camera sees the worn rear service panel and scruffy P7 / rev. B bench label only; screen and controls face her, away from lens. No AI INTERFACE or PROTOTYPE wording. Main screens stay dark in all seven images; only the existing L tiny red connector-status response remains. All shot intervals/audio/lyrics/notes unchanged. Previous K artwork retained, label-only native edit and prompt recorded in r61 revision.
-
-LATEST S019 DRESS BACK CORRECTION — R62
-Rear three-quarter view shows the simple BACK construction of the dark-teal dress: straight upper back edge under the sheer mesh, slim shoulder straps, tailored back panel and a simple rear skirt hem. Front wrap overlap stays on the front of her body, out of this rear view; do not copy its pointed flap onto her back. Keep the existing short length, fit and silver side buckle. Built-in ImageGen clothing-only edit inspected beside the original S019 and approved costume turnaround. Upper back now has the simple straight teal edge beneath the unchanged sheer mesh; the misplaced pointed front flap is removed from the rear hem, with the existing wrap/waist detail continuing at the side. Same face, upturned gaze, expression, hair silhouette, hands, body pose, market entrance/sign/2074 lettering, skyline, stalls and amber/navy exposure retained closely. Minor generative texture differences remain; pixel-identical preservation is not claimed. Native1672×941 copied unchanged, no resizing, recompression or additional grade. All other shot art and intervals preserved. Only S019 artwork/costume guidance changed. All138 intervals, audio, lyrics, notes and137 other shot records preserved. Original asset and full before data retained in revisions/s019-dress-back-r62/before/. Built-in ImageGen, native1672×941 copied unchanged; no resizing or extra grade.
-
-LATEST EX ELEVATOR EXPRESSIONS — R63
-S031: mild caught-off-guard recognition, softened brows and slightly opened eyes/mouth. S034: still slightly surprised, quietly pleased but hiding it, relaxed raised brows/warmer sideways eyes/tiny closed-mouth upturn; no depressed scowl or ecstatic grin. Her facial acting, identities, hair, poses, clothes, hand/prop sides, camera and scene lighting retained closely. Only these two representative images and their facial-acting directions changed; all138 intervals/audio/lyrics/notes and136 other records preserved. Native ImageGen originals retained without resize; source S034 was1671×941, accept generator native size without masking mismatch. Earlier S019 dress and maker-stash corrections retained. Prior data/artwork and prompts/review in revisions/ex-elevator-expressions-r63/.
-
-LATEST EX ELEVATOR WARMTH — R64
-S036/S037 continue the approved S034 ex expression: warm attentive eyes, relaxed gently raised brows and a tiny closed-mouth upturn, quietly pleased and trying to conceal it; no depressed scowl, ecstatic grin or smugness. Preserve each existing head angle/eyeline and the heroine entirely. S037 retains one reflected woman and one reflected man, same mirror/foreground geometry. Only these two images and facial-performance directions change; all138 intervals/audio/lyrics/notes and136 other records preserved, including approved S019/S031/S034. Built-in ImageGen edits using original frame plus S034 as expression-only reference; native files retained unchanged without crop/resize/recompression/grade. Prior data/art and prompts/review retained in revisions/ex-elevator-warmth-r64/.
-
-LATEST S038 CORTEX CASE — R65
-The existing closed case window clearly reveals the acquired CORTEX ARRAY: compact stacked dark-green boards, fine gold traces/chiplets, three square processor packages with tiny printed blue symbols, silver standoffs, finned aluminium heat sink/compact fan and organized braided side connectors. A small metal CORTEX ARRAY identifier remains within the visible hardware assembly. Glass is clearer, with restrained reflections, and the compact device fits the existing case angle/outline. Hardware is OFF during transport: stationary fan, no illuminated screen/status LED; blue chip symbols are printed markings, not emitted light. Same anatomical RIGHT grip, slender fingers, mesh cuff and teal dress. Visual comparison: case window now clearly reveals the established CORTEX ARRAY with green layered boards, gold circuitry, three processor icons, finned cooler and stationary fan, standoffs and braided side connectors. Metal identifier reads CORTEX ARRAY. Preserved closely: anatomical right hand and grip, handle/case outline/latches, teal dress and mesh cuff, cropped lower case, elevator background and amber/navy exposure. Device remains off; printed blue markings do not light the scene. Native output1672×941; no resize/recompression. Only minor generative texture variation outside the window, no material pose or framing change. Suitable for local storyboard review. Only S038 window hardware visibility/detail and matching prop guidance changed. All138 intervals, audio, lyrics, notes and137 other shot records preserved. Original asset and full before data retained in revisions/s038-cortex-case-r65/before/. Built-in ImageGen, native1672×941 copied unchanged; no resizing or extra grade.
-
-LATEST S038 FAN-FACING CASE — R66
-The compact CORTEX ARRAY is re-seated coherently behind the existing closed case window: the broad circular cooling-fan face and finned cooler face outward through the glass, parallel to its plane, with only the window’s slight camera perspective. The complete circuit-board/cooler assembly shares this orientation; layered green/gold boards and silver standoffs recede into the case behind the fan, braided cables routed along the side. Do not force all processor faces or the nameplate into a contradictory display angle. Hardware remains securely mounted and OFF: stationary fan, no illuminated screen/status LEDs. Clear glass retains restrained reflections. Exterior case, anatomical RIGHT grip/slender fingers, mesh cuff, teal dress, elevator camera/crop and amber/navy exposure remain unchanged in intent. Visual check against r65: circular fan now faces outward through the glass, mounted within an upright finned cooler on the same flat board assembly. PCB, cooler and fan share a coherent orientation; side cable routing and silver standoffs remain legible without the previous tilted shelf effect. Case outline/window/handle, anatomical RIGHT grip, mesh cuff, teal folds, crop and elevator navy/amber exposure retained closely. Device is off and fan stationary; no artificial lighting. Native1672×941 image copied unchanged, no resize/recompression. Minor texture changes from generative editing remain. r65 rejected orientation retained for rollback; r66 local only, no GitHub push. Only S038 internal hardware orientation and matching prop guidance changed. GitHub publishes only when the user explicitly asks. All138 intervals, audio, lyrics, notes and137 other shot records preserved. Original asset and full before data retained in revisions/s038-fan-facing-r66/before/. Built-in ImageGen, native1672×941 copied unchanged; no resizing or extra grade.
-
-LATEST S038 FIVE-DIGIT HAND — R67
-Her anatomical RIGHT hand has exactly five digits: four slender continuous curled fingers over the near handle and one thumb wrapping the far/right side. Four clear knuckles only; no surplus finger, doubled nail, split fingertip or duplicated thumb. Preserve the tan skin, natural small hand proportions, wrist/mesh cuff and carrying grip. Previously approved fan-facing CORTEX ARRAY orientation, closed case, teal dress, elevator camera and lighting remain unchanged. 7 November 2026: visually checked the native generated S038. Four curled near-side fingers are clearly separate and continuous, plus a single thumb at the far/right side: five digits total. No extra knuckle/fingertip. Wrist/cuff, carrying pose, tan skin, fan-facing cooler/circuit case, nameplate, dress and elevator exposure retained closely. Slight hand contour and texture variation from the generative edit; pixel-identical preservation is not claimed. Native1672×941 retained without resize/recompression. Suitable for the user-requested full video rebuild and publication. Only S038 hand anatomy and matching guidance changed. User explicitly authorizes full video, caption option and Git/GitHub Pages publication. All138 intervals, audio, lyrics, notes and137 other shot records preserved. Original asset and full before data retained in revisions/s038-hand-anatomy-r67/before/. Built-in ImageGen, native1672×941 copied unchanged; no resizing or extra grade.
+NO WAY BACK    /    R68    /    DIRECTOR REVIEW
+
+R68 proposal · awaiting review · no generation
+
+Keep the 273.285-second recording, the 138 shot IDs and their edit times. Borrow motion across adjacent shots, never time-stretch the singing or slide the song.
+
+Walk by default. Allow a run only on departure with the Cortex and during the trip down to the arcade, including the racer hop and the short challenge dash. Dance steps are choreography.
+
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+
+The case stays in her right hand from the handoff to the bench. No cable, LED or fan motion while carried. Distinguish the old electronics friend, the former boyfriend with his own bag and the short-haired arcade friend.
+
+Only the silver-dress stage performer sings. Every overlapping caption appears in the prompt as text. Elsewhere the song is off camera, including both lines heard in the workshop. No subtitles, new dialogue track or generated replacement vocals.
+
+Muse Video 2 on OpenRouter accepts reference images. Its published list of locked first and last frame roles is empty. Supply pose studies as references, check actual exits and use a verified outgoing frame to guide the next shot where compatible.
+
+R68 is a review proposal. New studies show staging only. No replacement takes have been approved or submitted.
+
+00:00.000 – 00:13.300     The city descent     Retain
+S001   S002   S002B   S004
+The warm apartment appears before the planned window cut. In the first edit the change lands at frame 312, seven frames ahead of the S006 marker.
+Carry the cyan towers into the amber road, then the correct window. Let the exterior establish her place before we enter.
+Check   Do the landmark and window survive the change of scale?
+
+00:13.300 – 00:28.600     Sit once, then walk     Rebuild
+S006   S007   S007B   S007C   S011   S012
+She is already lowering herself by the end of the exterior, then upright again inside. The kitchen wide opens with her almost at the doorway.
+End the exterior before the sit. Show one descent into the sofa, a grip and one tear. Begin the walk earlier, using the end of the eye shot for anticipation. She walks at an ordinary pace.
+Check   Track her hips across the sit and her feet around the table. No repeated sit, sprint or jump to the doorway.
+
+00:28.600 – 00:36.800     Sink and time cut     Retain
+S013   S014   S015   S015B   S015C
+The tap, cloth and light form a readable chain. The brief black interval at the switch is intentional.
+Preserve hand ownership. Cut between the two matching views of the calendar and keep the May and August dates legible.
+Check   Count one tap closure and one switch press. Keep the same room and window.
+
+00:36.800 – 00:46.900     Back to the workbench     Refine
+S015D   S015F   S015G   S015I   S015K   S015L   S015M
+The workshop montage compresses the change from the book to the box. Her departure reads as another dash.
+Leave the book down before lifting the box. Show the inspection and contact light. She walks out empty-handed.
+Check   The old handheld stays at home. No Cortex case appears yet.
+
+00:46.900 – 00:50.020     A single crossing     Rebuild
+S016
+The boots approach, plant, then change bearing on the wet pavement. The exit reads as a retreat.
+Shoot side-on with a fixed lens. Both boots cross left to right, the trailing heel leaves, and the ripples continue on empty pavement.
+Check   Trace the centre of the hips through the stride. No pivot, stop, reverse playback or return step.
+
+00:50.020 – 01:03.100     Wave, approach, hug     Rebuild
+S019   S020   S021   S022   S023   S023A
+The vendor lowers his hand and glances away. At frame 1422 the two are already embracing. The approach is missing.
+Keep her left and him right. Use the open side of the stall. He lowers his hand, steps round, they meet each other’s eyes and close the gap together. They part before he shows the board.
+Check   Look for a shared frame with open space between them before contact. No counter crossing or sudden change of side.
+
+01:03.100 – 01:20.640     The demonstration     Refine
+S024   S025   S026   S027   S028   S029   S030
+The demonstration works, but the edit jumps from the connected test to the carry case. A lit or spinning board later reads as still plugged in.
+Keep one board. Show power on for the test only. Disconnect before the case closes, then hand it to her. She can run now.
+Check   Check the light goes dark, the fan stops, the pads come off and her right hand takes the handle.
+
+01:20.640 – 01:42.250     An awkward lift ride     Rebuild
+S031   S032   S033   S034   S035   S036   S037   S038   S039
+The shoulder insert becomes a lean. The exchange in the mirror barely reads, and the case looks powered.
+They are exes. Brush sleeves once. She holds her own weight. At “You say you nearly called” he mutters a few indistinct syllables. She registers it, gives a restrained answer and looks ahead.
+Check   Watch on mute. The exchange must read without romance, a sung line, a shoulder rest or an active fan.
+
+01:42.250 – 01:52.550     Only he steps out     Rebuild
+S040   S041   S042   S043   S044
+Both bodies turn towards the landing. Her later approach makes her appear to leave and return. The doors obscure a downcast face. The cut to him lands five frames early.
+Use the threshold stripe as a fixed boundary. He alone crosses. Hold her feet inside, keep her eyes open, let a small satisfied smile emerge. Close the doors once and cut to him outside.
+Check   Follow her boots, right-hand case and the door gap. No forward step, reopening, eye closure or regret.
+
+01:52.550 – 02:03.750     Race to the arcade     Refine
+S044A   S044B   S044C   S045   S046   S046B   S047   S047B   S048
+The short trip home, costume change and run work if the case and the transition to the racer remain clear.
+Place the unpowered case on the desk before the wardrobe cut. Keep the run down the stairs and into the arcade. She hops into the racer alone.
+Check   The case stays home. Confirm the purple top and teal skirt survive the entire evening.
+
+02:03.750 – 02:12.420     Find her friend     Rebuild
+S048B   S049   S050   S051   S051B
+The tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.
+Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.
+Check   The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.
+
+02:12.420 – 02:21.200     One Street Fighter II cabinet     Rebuild
+S051C   S052   S053   S054
+The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.
+Track three slim uprights packed flush in a row. A cyan space game sits left of Street Fighter II and a violet driving game sits right. The friends squeeze together at the middle machine, shoulders touching, elbows tucked. She plays red on the left and her friend plays blue on the right.
+Check   In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.
+
+02:21.200 – 02:34.700     Power at home     Retain
+S054B   S055   S057   S058   S059   S060
+The bench sequence clearly shows the successful test. Preserve that payoff by keeping the hardware dark in transit.
+Keep her sage outfit and bench layout. Seat the connector before power and let the ready screen trigger her smile.
+Check   Hold tool, fastener and cable positions across cuts. No restart between the display and her reaction.
+
+02:34.700 – 02:39.750     One trip and recovery     Rebuild
+S061   S061B   S061C   S061D
+The angle changes during the fall near frame 3752. The prone close-up cuts to an already crouching body at 3791, hiding the knee tuck.
+Start with one ordinary step. The trailing foot catches the existing caster. Keep desk left, chair rear right. Carry the same forward momentum through palms, bent elbows, rug, glance, knee tuck, push and rise.
+Check   Review the full action at quarter speed without cutting out the landing or the transfer of weight. No dive, bounce or reset.
+
+02:39.750 – 02:53.560     Switching worlds     Refine
+S062   S062B   S063   S064   S065   S066   S066B   S066C   S066D   S066E   S066F
+The chair transition is legible. The dissolve has a short burst of motion as the second figure appears.
+Keep the change of clothes as a deliberate time cut. Preserve one recumbent face dissolving into one standing figure.
+Check   One button press. Closed eyes until the transition. No duplicate standing person or headset in the courtyard.
+
+02:53.560 – 03:07.040     The garden answers     Retain
+S067   S068   S069   S070   S071   S072
+The leaf and the reveal of the pool give the new place a clear geography.
+Keep the reflexive turn private. The spoken lines play over the exploration. A touch lights the leaf before the pool appears.
+Check   One woman, one route and no lip performance outside the theatre.
+
+03:07.040 – 03:18.287     Stage and water     Refine
+S073   S074   S076   S076A   S076B   S076C   S076D   S076E   S076F   S076G   S076H
+The stage and pool alternate. The profile cuts away mid-line and the water inserts are only eleven or twelve frames long.
+Give the singer the entire line in text and audio even when the picture cuts away. Retain the full singing take beneath the inserts. One touch of water triggers one travelling wave.
+Check   Make the singer visible for the first syllable. No singing by the navy-dress explorer or reset of the hand.
+
+03:18.287 – 03:44.000     Dance without a face change     Rebuild
+S078A   S079   S080   S081   S082   S083   S084   S085   S086   S087   S088
+The full-body dance works. During the turn and the brighter views her features and saturation shift. At 03:41.250 we cut back to feet, then reuse a pool reaction.
+Keep the moving orbit and independent footwork. Guide every view with the approved face and profile, plus a matched exit pose. Replace the recycled inserts with a continuous turn ending in an upward breath.
+Check   Compare entry, quarter-turns, front return and exit to the locked face. Reject enlarged eyes, red hair, neon skin, pose freezes or a second leap.
+
+03:44.000 – 04:04.800     Every word on camera     Rebuild
+S088A   S090   S091   S092   S093   S094
+The S092 request already included the full line. A new picture starts exactly on the estimated first word. “I’m not” has no clear articulation before “coming back”. Matching the recorded sound alone missed this.
+Record both declarations as one uninterrupted performance with a breath before the first onset. Keep her mouth visible through “I’m”, “not”, both syllables of “coming” and the release of “back”. Keep the two quiet lines separate.
+Check   Check every word at native speed and frame by frame. Reject a missing onset even when the audio aligns. Keep eyes closed only for the specified sustained stage note or musical effort.
+
+04:04.800 – 04:11.040     Breath and quiet repeat     Rebuild
+S095   S095B   S096
+The previous edit extended S094 by one second and used two lit stills in the break. The second line needs its own fresh breath.
+Return to the scheduled wide and profile. Animate a weight shift, inhale and return to the lens. Sing the entire repeated line without cutting away early.
+Check   The profile is silent. Compare the last consonant and release with the master before cutting to the iris.
+
+04:11.040 – 04:33.285     Lift and stay in motion     Rebuild
+S096B   S097   S097B   S098   S098B   S099   S099B   S100   S100B   S101   S101B   S102
+From 04:11.040 the cut used illustrated layers. From the first toe lift at 04:15.880, the camera and ribbons move much more than her body.
+Build an uninterrupted physical ascent. Toes uncurl, feet separate, knees soften, pelvis shifts, ribs follow, arms counterbalance, gaze leads and curls trail. Continue the motion in the final double exposure.
+Check   Mask the lights and stabilise the background. Her changing silhouette, breathing, hair and gaze must still read through the last frame. No rigid cutout, treadmill or landing.
+
+S001 Ease forward and slightly lower over the nearer roofs; tiny traffic threads along the established roads.
+S002 Glide briefly along the existing road direction while miniature traffic moves steadily below.
+S002B Follow the amber route toward the tree-covered lower quarter. Tiny road traffic continues; roofs remain rigid and legible.
+S004 Approach the older block and pick out the warm bay. Reach the window on the scheduled cut.
+S006 Through the window she walks unhurriedly from the kitchen towards the left end of the sofa. End upright beside it before her knees bend.
+
+S007 From upright, knees bend once and hips meet the left seat. The cushions take her weight, feet flat.
+S007B Already seated, she folds forward, forearms lowering and breath narrowing. Her hand finds the cushion.
+S007C The fingers squeeze the cushion once on the vocal, compressing its surface. Keep the elbow tied to her seated position.
+S011 One tear on a lowered gaze. She blinks and looks towards the kitchen, then lifts her chin to initiate the rise.
+S012 Start as she pushes off the sofa. Follow two or three measured walking steps around the table to the rear-right opening. Cut on the reach to the tap if distance remains. Never run or start already at the sink.
+S013 Left hand wets the cloth. Right hand closes the tap. Keep the same cloth in her left hand.
+S014 She blots her cheek once, puts the cloth beside the basin and looks towards the switch.
+S015 Her right index finger presses once. Fade from local 0.20 to 0.80 seconds, then hold black for 0.30 seconds.
+
+S015B Reveal the empty room over 0.15 seconds. May 2074 remains visible. Lock the camera.
+S015C Cut on the identical desk and window. August 2074 replaces May and the workbench is now in use.
+S015D Walking past the shelf, she recognises an old spine. Her fingertips slide onto the book.
+S015F She draws the 2064 circuitry book forward, reads the cover, then lowers it onto the shelf before freeing her hands.
+S015G Both hands lift the deep navy box from the shelf and bring its weight to the bench.
+S015I Inside the same box she lifts one small REV B handheld. Keep the other components where they were.
+S015K She turns the handheld towards her eyes and softens in recognition. Lower it towards the desk.
+S015L With the device steady, seat the connector. One tiny red light answers. Set the device down.
+S015M She leaves the handheld on the bench, turns right and walks out with empty hands. Keep her stride even.
+S016 Locked ground-height side view. Enter frame left already walking. Heel rolls to toe, the other boot passes it, both leave right. End on rain rings alone. No plant-and-reverse, camera reversal or speed ramp.
+
+S019 Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.
+S020 Track her at walking pace along the same aisle to the open side of the stall. She spots him to her right.
+S021 She looks screen-right, recognises her old friend and smiles. Her lead foot starts towards him.
+S022 He looks left and waves once. At 00:58.000 cut wider within this shot. He lowers his hand and steps around the stall as she approaches. Hold their shared look and opening arms one stride apart.
+S023 Start with the same gap. Close it in view, touch shoulders, hug briefly, release and find each other’s eyes again. He remains on the right.
+S023A Still on the right, he turns his palm towards the bench. She follows his gaze to the board. No second greeting.
+S024 He indicates the chip and cooler on one compact Cortex Array. She leans in to inspect it.
+S025 One contact is already attached. He seats the other, she feels the first and both hands withdraw.
+S026 The vendor presses the connected test control once. Only now do the blue status lights respond.
+S027 Her eyes close as light currents build and soften. Keep her real pose and face beneath the colour.
+S028 She opens her eyes and smiles at him. He switches off, removes the contacts and disconnects the test lead. Let the fan stop before the handoff.
+S029 The unlit board is inside the clear rigid case. He supports the base until she closes her right hand round the handle. He lets go. Fixed blades and dark LEDs.
+S030 Case secure at her right thigh, she breaks into an excited run away from the stall. Let her slow before the lobby cut.
+
+S031 She arrives at a walk with case in right hand. Her ex turns, she recognises him, then stops left of him with space between them.
+S032 Rear view. Woman left, ex right, his own bag at his side. He starts to speak, stops. She watches the indicator.
+S033 The indicator changes above them. Establish both faces in the same positions and their eyes directed to the doors.
+S034 From inside the cabin the angle reverses. She enters screen-right, he enters screen-left. Both turn to face the landing. Keep each in their own lane.
+S035 Tight on fabric only. Sleeves brush for a moment as they settle, then separate a little. Her neck remains upright, chin up. No head on shoulder.
+S036 Front view from the doors, woman left and ex right. He steals a look. She notices and glances sideways once, both supporting their own weight.
+S037 At 01:35.750 he turns slightly and mutters a short, indistinct thought under his breath. Two or three small jaw movements, then stop. She meets his reflected look. Do not copy the song words or add audible speech.
+S038 Her right fingers tighten once on the handle. Lock the unpowered fan blades to the housing, dark LEDs, no cable, glow or rotational blur. Hold the same blade orientation through the insert.
+S039 She answers with a tiny movement of her lips and one courteous, decisive nod. She turns her gaze back towards the doors. No fond lean or invitation.
+S040 Rear cabin view, ex left and woman right. Doors open on amber light. He alone takes a step across the sill with his bag. Her boots and case stay well behind the stripe.
+S041 Landing view reverses sides. He finishes his step outside on the right and turns. She stays left inside the blue cabin. Show the sill, her planted feet and the gap.
+S042 Over his shoulder. She holds eye contact and lifts her chin with a small assured smile. Her right hand holds the case inside. The camera may move a little, she never steps.
+S043 Begin open. Close both panels once at a steady rate. She keeps her eyes open, quietly pleased with her decision. Her last visible eye looks ahead until the door covers it. Cut only on the closed seam at 01:51.300.
+S044 He stands alone on the landing facing closed doors. One shoulder drops a fraction. No return to the cabin.
+
+S044A She walks through the apartment door with the same unpowered case on her right. Cut across the handle.
+S044B Place it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.
+S044C Now in arcade clothes with hands free, she runs lightly down the stairs. Show each foot landing on a tread.
+S045 Continue the run towards the arcade sign, looking towards the racing cabinet.
+S046 She hops in through the open side and settles in the single driver seat, hands reaching forward. One entry only.
+S046B Her fingers push one quarter into the slot and withdraw. She stays in the seat.
+S047 Alone in the seat she turns the wheel into the bend. Her eyes follow the bend.
+S047B Over her shoulder, she corrects the wheel and the same car follows. Preserve the bend direction.
+S048 She concentrates, then loses the round. The friend approaches from behind on screen-right just outside the close-up.
+S048B The friend reaches from screen-right and taps the shoulder nearest her once. Keep the hand connected to its owner. The seated woman starts turning towards the tap.
+S049 Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.
+S050 Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.
+S051 She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.
+S051B Both women face each other and lift loose mock boxing guards, grinning “let’s fight” without audible dialogue. They look towards the slim Street Fighter II upright between the cyan and violet games. Lower hands as they turn.
+S051C Both dash towards the middle of a tight row of three slim cabinets. Her friend points with her left hand, then lowers it to the blue stick. From 02:13.480 show their paths converging at Street Fighter II. Their shoulders touch, heroine left and friend right, leaning in together as they reach for the same short deck.
+S052 Begin behind the pair. They stand so close that their combined shoulders overlap both sides of the narrow Street Fighter II cabinet. Elbows tucked in, both watch the same CRT. Show the red left and blue right controls on a single short panel, each using left hand for stick and right for buttons.
+S053 Reverse from the monitor. Heroine now screen right and friend screen left, still playing their original sides. Keep the same shoulder contact and forward lean. The heroine laughs at the unexpected move, her friend stays intent. Both look slightly down towards the same small screen. Keep cyan light on the heroine’s outer side, violet on her friend’s.
+S054 Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.
+
+S054B Outside the same flat, reveal the heroine already at her bench in her sage outfit. One moving hand leads into the insert.
+S055 The case is open at home. She steadies the same module and brings the tool to the last fastener.
+S057 She finishes one tightening turn and lifts the tool away. The cooler is still unpowered.
+S058 She seats the last connector and clears her hand. Only the completed connection wakes the status lights.
+S059 The tree and READY display settle. She leans forward to confirm success.
+S060 Her eyes brighten, she smiles and turns towards the wardrobe. Let her release the desk before the first walking step.
+
+S061 Single wide view, desk left, wardrobe right, existing caster beside the rug. She takes one ordinary step diagonally right. The trailing foot catches. No run or launch.
+S061B Continue in that wide without an internal cut. Her hips keep moving, knees flex, both palms meet the clear rug and elbows bend. Chest settles only after hands. Do not reset the stumble.
+S061C Begin with the same palms, elbow bend and leg positions. A sheepish half-smile, then press through her palms and begin pulling the left knee under her. Keep the contact points visible.
+S061D Pick up that knee in motion. Plant the right sole, transfer weight from both palms through the knee to the foot, stand once and walk right. No jump from prone to crouched.
+S062 At the wardrobe the right hand lifts one hanger. Cut on the raised garment for the wardrobe change.
+S062B Now changed, she walks to the chair and lowers onto the edge with a hand on the armrest. Feet stay grounded.
+S063 She reclines and closes both eyes once. A slight breath moves the neckline. Stay supported.
+S064 Her fingertips adjust the temple contact once, then leave frame. Eyes remain closed.
+S065 One left fingertip presses the right cuff once, then withdraws. The indicator steadies.
+S066 A cool reflection moves across the closed lid. Let her brow release on an exhale.
+S066B Begin a single slow transition. Preserve the supported face and let the arch register around the headrest.
+
+S066C Continue dissolving through the same eyes and hair. Blue foliage appears in the shadows.
+S066D Move out gently as the world gains weight and the chair recedes. Maintain face alignment.
+S066E One navy-clad figure becomes legible in the arch. The large closed face fades without becoming a second person.
+S066F Clear the face and chair in the first 0.8 seconds. One barefoot woman shifts weight on the dry near bank.
+S067 Her eyes turn first at the sound of her name, head follows. Nobody appears. She looks down to the leaf.
+S068 She crouches at the same spot. Left hand reaches and checks just above the luminous leaf.
+S069 Two fingertips touch lightly. A pinpoint of cyan appears beneath them.
+S070 Veins light progressively as the leaf unfurls. Her fingertips release and leave the plant in place.
+S071 Slide just past that leaf and reveal the pool, arch and clear stone route. She follows the route with her eyes.
+S072 The reflection travels through brown irises. Her lips part on a breath. Hold the gaze into the cut.
+S073 In silver, lean into the stand mic on the first word. Round the opening vowel, close for B and release the last consonant. Finish the breath in the same wide.
+S074 Back in navy, walk along the near rim. She looks down and bends towards the water, feet on stone. No lip performance.
+S076 Show the opening of the full line in profile. Keep the mic below the lips and continue the complete take under the water inserts.
+S076A Left index touches the surface once. The water dimples and a cyan point answers.
+S076B From below, the same disturbance expands as one ring. No second tap.
+S076C Follow the reflected line along her left wrist. One glint on the bracelet.
+S076D The light crosses her collarbone and pendant. Show a small breath only.
+S076E A ripple crosses the brown iris. She raises her focus without changing eye size.
+S076F That same fingertip lifts. The fine thread stretches, parts and falls into the pool.
+S076G Follow her gaze up as her shoulders begin rising from the crouch. No new touch.
+S076H High view. She finishes standing with knees loose, weight ready for the first step of the orbit.
+S078A Dance from frame one. Dip through the knees, sweep both arms low, take two lateral steps, pivot and rise into a high reach. Land into a flowing side step. Hair and hem lag the turn. Maintain the same facial proportions as she comes round.
+S079 Take a visible breath from the cut to 03:22.730. Sing the short phrase, round the last vowel and release it before the cut.
+S080 Catch the side step from the orbit, bend and unwind clockwise on the dry apron. Arms open as the pool responds.
+S081 Carry the twist through ribs and shoulders. She reaches through a loose strand of light, face warm and naturally shaded.
+S082 Her left wrist turns and fingers unfurl as the ribbon passes. Continue the torso rotation off frame.
+S083 Her eyes lead her head following the ribbon. Subtle breath, warm brown eyes, no hue switch or enlarged grin.
+S084 From overhead, cross-step on stone and turn clockwise. Arms sweep as one spiral expands through the pool.
+S085 At ground level show a rolling weight transfer on the balls of both feet. Left anklet remains on the left. Stay on stone.
+S086 Continue into one joyful dance turn and a light spring. Land with both knees flexing and carry momentum sideways under the expanding helix.
+S087 Pick up the landing in a high oblique wide. She opens from the bent knees into a travelling turn, one arm trailing. Hold the full body through the turn. No second jump or recycled feet.
+S088 Finish upright on the same spot in a new medium view. Hair comes round after her shoulders. She lifts her chin into the light, then breathes in. Match that chin to the stage.
+S088A In silver, shape one sustained rounded O, swaying at the mic. Keep supporting the note straight across the next angle.
+S090 Continue the same vowel with eyes closed and both hands on the mic. No extra attack. Open her eyes in preparation for the declaration.
+S091 Eyes open. Lean into the first declaration and articulate all three words. Keep her lips above the mic through the pause and the start of the next phrase.
+S092 Continue without resetting pose. Open for I, seal the lips for M, show the N onset and release of NOT, both syllables of COMING, then a firm B closure and open BACK. No interruption, cutaway or frozen belt.
+S093 Lift her chin and open the left arm on the stars line. Right hand stays on the mic. Maintain readable articulation and finish the final consonant before the next breath.
+S094 Bring both hands in. Look into the lens, sing the entire quiet line with small precise mouth movements. Let the last vowel and V release resolve.
+S095 In the wide, stop singing. Transfer weight to the other foot, soften the shoulders and breathe as the beams move. No frozen performer.
+S095B Side profile. She leans back towards the mic while inhaling. Let her curls follow and hold the lips at rest until the repeat.
+S096 Look into the lens and sing the complete quiet repeat, distinct from the first take. Keep her mouth visible through the last V and cut to the iris only on release.
+
+S096B Return to the world through her iris. A real upward eye movement leads the changing reflection.
+S097 Fingers uncurl in succession and the wrist follows. The bracelet slides a little towards the hand.
+S097B She closes her eyes on an exhale, lifts her chin and lets her shoulders fall. The ends of the curls keep moving.
+S098 She opens her eyes, tracks the current and inhales. Ribs rise before she lengthens through the spine.
+S098B Weight leaves the heels, knees soften and arms float away from her sides. The hem starts to lift after her hips.
+S099 Both heels peel off stone, toes flex then release, left anklet glints. Show daylight under BOTH feet before leaving the close-up.
+S099B From that exact clearance, ascend with one knee trailing and the other extending. Hips drift off axis, arms counterbalance, toes relax. Curls and hem lag, then lift. Never crop her head.
+S100 Ease the rise into a free aerial half-turn. One leg extends as the other knee bends. Chest opens and arms sweep at different heights. Keep the court far below.
+S100B Match the turn. Eyes lead a small head tilt, a strand crosses her cheek and her lips part on a real inhale. Preserve the original jaw.
+S101 Rear wide. She reaches out, rolls one shoulder and opens both arms, legs gently scissoring as the hips turn. She continues travelling over the islands with independent hair and cloth motion.
+S101B Her gaze turns with the current. Chin follows, hair flows across the far shoulder and she exhales. Keep her suspended while the light passes.
+S102 Composite two moving takes. In the portrait let her inhale, blink and settle her gaze. In the distant figure finish the turn with a slow knee extension, arm drift and moving curls. Stay aloft and alive through the audio tail.

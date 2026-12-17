@@ -1,13 +1,41 @@
-S067 — Close three-quarter world portrait beside the same near stone column and luminous leaves. She turns her head gently back without turning her whole body; quiet brown eyes and a thoughtful mouth show a familiar reflex. The moon and islands remain soft behind her, navy shoulder strap and gold hoop visible; no temple pads.
+S067    02:53.560 – 02:56.610    The garden answers
+
+The leaf and the reveal of the pool give the new place a clear geography.
+
+Her eyes turn first at the sound of her name, head follows. Nobody appears. She looks down to the leaf.
+
+Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
+
+Into S068 · She crouches at the same spot. Left hand reaches and checks just above the luminous leaf.
+
+CHECK    One woman, one route and no lip performance outside the theatre.
+
+AUDIO    Soundtrack only. No lip sync. 02:53.560–02:55.760 “I still turn when someone says my name.”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Her eyes turn first at the sound of her name, head follows. Nobody appears. She looks down to the leaf.
+Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 02:53.560–02:55.760 “I still turn when someone says my name.”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s067-source-match-r57.png — Reviewed clean16:9 expansion of approved Threshold panel; representative moment, not automatically production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original adult face and brown eyes.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original mid-back chestnut hair; no length extension.
-outputs/storyboard-ai-edit/assets/s067-world-barefoot.jpg — Original entrance location, navy dress and barefoot/left-anklet continuity.
-outputs/storyboard-ai-edit/assets/s066f-source-match-r57.png — Same entrance arch columns/moon/islands and grounded arrival reference.
+assets/s067-source-match-r57.png    Reviewed clean16:9 expansion of approved Threshold panel; representative moment, not automatically production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
+references/locked-characters/02-heroine-profile-hair.png    Original mid-back chestnut hair; no length extension.
+assets/s067-world-barefoot.jpg    Original entrance location, navy dress and barefoot/left-anklet continuity.
+assets/s066f-source-match-r57.png    Same entrance arch columns/moon/islands and grounded arrival reference.
 
-ARTWORK PROMPT
+OPENING
+Open S067 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Her eyes turn first at the sound of her name, head follows. Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
+
+EXIT
+Her eyes turn first at the sound of her name, head follows. Nobody appears. She looks down to the leaf. Preserve the same face, costume and scale through the last frame. Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S067.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +45,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Close three-quarter world portrait beside the same near stone column and luminous leaves. She turns her head gently back without turning her whole body; quiet brown eyes and a thoughtful mouth show a familiar reflex. The moon and islands remain soft behind her, navy shoulder strap and gold hoop visible; no temple pads.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean16:9 FIRST frame for S067. She is facing out into the established world, still and absorbed; mouth quiet because the line is voice-over. Short navy slip dress, bare feet on solid stone, one fine crystal anklet on anatomical LEFT ankle, gold hoops, subtle crystal necklace and bracelets. No external contacts, chair, bag, boots or trainers in the world. The same entrance arch and stone court across S066B–S068: near columns, blue foliage, moon and floating ruined islands beyond. She faces outward in S066C, makes a small backward head turn in S067, then lowers attention to the nearby leaf before S068 crouch. No new location, time jump, name caller, danger or protective barrier. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Retain reviewed representative composition and palette; no later action, labels or lyrics.
-
-ANIMATION BRIEF
-One continuous illustrated16:9 shot, 3.050 seconds of selected action. Start: She is facing out into the established world, still and absorbed; mouth quiet because the line is voice-over. Action: Her eyes move back first, then her head follows a few degrees; the reflex settles without anyone appearing. She lowers attention toward the luminous foliage beside her. End: Head and gaze begin returning down toward the nearby leaf, motivating the S068 crouch and reach. Performance: Entrancement briefly reveals a familiar remembered habit, then returns to present curiosity. No fear, longing stare at a new person or sadness reset. Gentle eye-led head turn, shoulders nearly still, soft brow and quiet lips; no speaking, startled recoil, broad grin or complete body spin. Camera: Close three-quarter portrait, 85mm suggestion; hold camera on the same side. Let a small eye-led backward head turn carry the emotion, then follow only her attention down toward the leaf. Short navy slip dress, bare feet on solid stone, one fine crystal anklet on anatomical LEFT ankle, gold hoops, subtle crystal necklace and bracelets. No external contacts, chair, bag, boots or trainers in the world. The same entrance arch and stone court across S066B–S068: near columns, blue foliage, moon and floating ruined islands beyond. She faces outward in S066C, makes a small backward head turn in S067, then lowers attention to the nearby leaf before S068 crouch. No new location, time jump, name caller, danger or protective barrier. No added speech, lip-sync, cuts or new story events. Use unchanged master audio.
-
-STATUS
-Built-in ImageGen representative frame reviewed and saved; production first/end keyframes and clips not generated.

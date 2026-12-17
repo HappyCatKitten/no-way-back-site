@@ -1,13 +1,41 @@
-S099 — Both bare feet leave the stone by a few centimetres. Toes relax naturally; a crystal anklet decorates her left ankle.
+S099    04:15.880 – 04:16.480    Lift and stay in motion
+
+From 04:11.040 the cut used illustrated layers. From the first toe lift at 04:15.880, the camera and ribbons move much more than her body.
+
+Both heels peel off stone, toes flex then release, left anklet glints. Show daylight under BOTH feet before leaving the close-up.
+
+Floor-level fixed view. Keep the contact shadows in frame.
+
+Into S099B · From that exact clearance, ascend with one knee trailing and the other extending. Hips drift off axis, arms counterbalance, toes relax. Curls and hem lag, then lift. Never crop her head.
+
+CHECK    Mask the lights and stabilise the background. Her changing silhouette, breathing, hair and gaze must still read through the last frame. No rigid cutout, treadmill or landing.
+
+AUDIO    Soundtrack only. No lip sync. Instrumental or breath
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+Both heels peel off stone, toes flex then release, left anklet glints. Show daylight under BOTH feet before leaving the close-up.
+Floor-level fixed view. Keep the contact shadows in frame.
+Continuous body motion independent of the camera and ribbons. No rigid layer.
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · Instrumental or breath
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s099-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/assets/s067-world-barefoot.jpg — Entrance architecture and navy exploration dress; barefoot/left anklet override.
-outputs/storyboard-ai-edit/assets/s090-world-angles.jpg — Great arch to oval-pool destination and night palette.
+assets/s099-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
+assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
 
-ARTWORK PROMPT
+OPENING
+Open S099 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Both heels peel off stone, toes flex then release, left anklet glints. Floor-level fixed view. Keep the contact shadows in frame.
+
+EXIT
+Both heels peel off stone, toes flex then release, left anklet glints. Show daylight under BOTH feet before leaving the close-up. Preserve the same face, costume and scale through the last frame. Floor-level fixed view. Keep the contact shadows in frame.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S099.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +45,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Both bare feet leave the stone by a few centimetres. Toes relax naturally; a crystal anklet decorates her left ankle.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S099. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: Both bare feet are still just touching solid stone; left crystal anklet visible. Performance at that instant must permit: Toes relax, no jump push-off or stepping into water. Short navy slip dress, bare feet, LEFT crystal anklet, necklace and bracelets; slim legs/curvier hips, relaxed low arms. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Colour flows as translucent currents, not explosions. Preserve face detail through effects and retain the dark foundation beneath luminous colour. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Same oval-pool court below throughout ascent. No descent after lift. Navy dress, slim legs, bare feet and anatomical-left anklet; arms stay relaxed low. No new location or threatening fall.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 0.600 seconds of selected action, 16:9. Start: Both bare feet are still just touching solid stone; left crystal anklet visible. Action: Heels and toes lift smoothly until both clear the surface. End: A small visible gap separates her feet from stone. Performance: No face; the first unmistakable release from gravity. Toes relax, no jump push-off or stepping into water. Camera: Ground-level detail, 85mm; almost fixed for the 0.60-second lift. Short navy slip dress, bare feet, LEFT crystal anklet, necklace and bracelets; slim legs/curvier hips, relaxed low arms. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

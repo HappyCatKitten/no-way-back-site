@@ -1,13 +1,40 @@
-S094 — FRONTAL intimate eye-height 85mm close-up. She looks DIRECTLY INTO THE CAMERA with soft steady original brown eyes, singing QUIETLY and deeply, slow and thoughtful. Calm brow, small slightly parted singing lips, relaxed jaw, vulnerable reflective expression, no exaggerated happiness, grin, yelling, widely open mouth, dramatic head throw or wide startled eyes. BOTH dainty hands settle together on mounted mic, mic a little below lips so original face is clearly readable. Dark warm skin in indigo shadows, sparse violet/cyan edge light, silver straps and fine crystal pendant. Soft amber theatre arch and blue beam blur behind, not a bright concert wash. The viewer should feel she is quietly looking into their eyes.
+S094    04:02.300 – 04:04.800    Every word on camera
+
+The S092 request already included the full line. A new picture starts exactly on the estimated first word. “I’m not” has no clear articulation before “coming back”. Matching the recorded sound alone missed this.
+
+Bring both hands in. Look into the lens, sing the entire quiet line with small precise mouth movements. Let the last vowel and V release resolve.
+
+Almost locked eye-height camera; ease forward 5 cm through the complete quiet line. No orbit, cutaway or lighting flash.
+
+Into S095 · In the wide, stop singing. Transfer weight to the other foot, soften the shoulders and breathe as the beams move. No frozen performer.
+
+CHECK    Check every word at native speed and frame by frame. Reject a missing onset even when the audio aligns. Keep eyes closed only for the specified sustained stage note or musical effort.
+
+AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 04:01.800 for 4 s. Begin at +0.500 s. Quiet first delivery to camera.
+
+PROMPT
+One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
++0.500–3.000 s   “And every colour comes alive”
+Begin at +0.500 s. Quiet first delivery to camera.
+Bring both hands in. Look into the lens, sing the entire quiet line with small precise mouth movements. Let the last vowel and V release resolve. Almost locked eye-height camera; ease forward 5 cm through the complete quiet line. No orbit, cutaway or lighting flash.
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s094-source-match-r57.png — New representative camera, costume and emotional state.
-outputs/storyboard-ai-edit/assets/s073-source-match-r57.png — Established empty theatre, silver outfit and mic/lighting
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original face
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Mandatory mid-back hair silhouette
-outputs/storyboard-ai-edit/assets/s091-character-r14.jpg — Established empty theatre, silver outfit and mic/lighting
+assets/s094-source-match-r57.png    New representative camera, costume and emotional state.
+assets/s073-source-match-r57.png    Established empty theatre, silver outfit and mic/lighting
+references/locked-characters/01-heroine-face.png    Mandatory original face
+references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
+assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
 
-ARTWORK PROMPT
+OPENING
+Open S094 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. Bring both hands in. Almost locked eye-height camera; ease forward 5 cm through the complete quiet line. No orbit, cutaway or lighting flash.
+
+EXIT
+Bring both hands in. Look into the lens, sing the entire quiet line with small precise mouth movements. Let the last vowel and V release resolve. Preserve the same face, costume and scale through the last frame. Almost locked eye-height camera; ease forward 5 cm through the complete quiet line. No orbit, cutaway or lighting flash.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S094.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +44,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): FRONTAL intimate eye-height 85mm close-up. She looks DIRECTLY INTO THE CAMERA with soft steady original brown eyes, singing QUIETLY and deeply, slow and thoughtful. Calm brow, small slightly parted singing lips, relaxed jaw, vulnerable reflective expression, no exaggerated happiness, grin, yelling, widely open mouth, dramatic head throw or wide startled eyes. BOTH dainty hands settle together on mounted mic, mic a little below lips so original face is clearly readable. Dark warm skin in indigo shadows, sparse violet/cyan edge light, silver straps and fine crystal pendant. Soft amber theatre arch and blue beam blur behind, not a bright concert wash. The viewer should feel she is quietly looking into their eyes.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean16:9 conformed first frame for S094. FRONTAL intimate eye-height 85mm close-up. She looks DIRECTLY INTO THE CAMERA with soft steady original brown eyes, singing QUIETLY and deeply, slow and thoughtful. Calm brow, small slightly parted singing lips, relaxed jaw, vulnerable reflective expression, no exaggerated happiness, grin, yelling, widely open mouth, dramatic head throw or wide startled eyes. BOTH dainty hands settle together on mounted mic, mic a little below lips so original face is clearly readable. Dark warm skin in indigo shadows, sparse violet/cyan edge light, silver straps and fine crystal pendant. Soft amber theatre arch and blue beam blur behind, not a bright concert wash. The viewer should feel she is quietly looking into their eyes. Original adult heroine with brown almond eyes, reference-matched face/brow/nose/jaw, swept chestnut fringe and grouped curls ending mid-back above waist. Slim tapered legs, curvier hips, dainty natural hands; no extra-long red ringlets or redesigned model face. Silver sequin fitted evening dress with slender straps and side slit, silver heels, gold hoops, fine crystal necklace and bracelets with restrained glints. Black microphone fixed horizontally in clip on upright black stand. Same empty fantasy theatre as S073/S079/S088A: dark circular stage, amber-lit worn arches, empty stepped seating, floating ruins and blue waterfalls through the arches. Singer and microphone remain at centre stage; camera changes viewpoint without moving architecture. Deep indigo/navy shadows, muted warm-brown skin, blue-white overhead spotlight beams, selective rose/violet/cyan rims, restrained amber/gold architecture and low haze. Hand-drawn ink/cel shading, no broad orange fill, bright grey shadows, audience or glossy 3D. Select the correct starting phoneme/posture using the unchanged master at04:02.300; no labels or lyric overlay.
-
-ANIMATION BRIEF
-One uninterrupted16:9 hand-drawn illustrated clip, selected duration2.5s with0.5s source handles each side. Original adult heroine with brown almond eyes, reference-matched face/brow/nose/jaw, swept chestnut fringe and grouped curls ending mid-back above waist. Slim tapered legs, curvier hips, dainty natural hands; no extra-long red ringlets or redesigned model face. Silver sequin fitted evening dress with slender straps and side slit, silver heels, gold hoops, fine crystal necklace and bracelets with restrained glints. Black microphone fixed horizontally in clip on upright black stand. Same empty fantasy theatre as S073/S079/S088A: dark circular stage, amber-lit worn arches, empty stepped seating, floating ruins and blue waterfalls through the arches. Singer and microphone remain at centre stage; camera changes viewpoint without moving architecture. Deep indigo/navy shadows, muted warm-brown skin, blue-white overhead spotlight beams, selective rose/violet/cyan rims, restrained amber/gold architecture and low haze. Hand-drawn ink/cel shading, no broad orange fill, bright grey shadows, audience or glossy 3D. First posture: FRONTAL intimate eye-height 85mm close-up. She looks DIRECTLY INTO THE CAMERA with soft steady original brown eyes, singing QUIETLY and deeply, slow and thoughtful. Calm brow, small slightly parted singing lips, relaxed jaw, vulnerable reflective expression, no exaggerated happiness, grin, yelling, widely open mouth, dramatic head throw or wide startled eyes. BOTH dainty hands settle together on mounted mic, mic a little below lips so original face is clearly readable. Dark warm skin in indigo shadows, sparse violet/cyan edge light, silver straps and fine crystal pendant. Soft amber theatre arch and blue beam blur behind, not a bright concert wash. The viewer should feel she is quietly looking into their eyes. Action: Sing the first And every colour comes alive intimately into the viewer’s eyes. End: Keep the gaze through its phrase/tail and release one small exhale; expression stays thoughtful. Camera: Almost locked eye-height camera; ease forward5cm through the complete quiet line. No orbit, cutaway or lighting flash. Acting: Quiet, deep, slow and thoughtful; sincere direct eye contact, calm brows and soft brown eyes. Both small hands settle at mic, jaw relaxed, small mouth articulation and subtle breathing. No loud belt, big grin or head throw. Use original song.mp3 at04:02.300–04:04.800 for singing lip sync; no generated replacement song or dialogue. Quiet soft slow thoughtful singing with steady direct eye contact; small accurate articulation, no belting or exaggerated joy. No internal edits, captions, audience, duplicated hands/microphones, costume morph or camera roll.
-
-STATUS
-Native individual storyboard artwork created using built-in ImageGen and visually reviewed. Animated clips, exact lip sync and conformed production first/end frames not rendered.

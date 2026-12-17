@@ -1,14 +1,44 @@
-S035 — A tight detail shows her black mesh-covered shoulder on the left lightly touching his charcoal collared jacket on the right. A teal dress strap identifies her new outfit; both hands and the case are outside the crop.
+S035    01:29.940 – 01:31.640    An awkward lift ride
+
+The shoulder insert becomes a lean. The exchange in the mirror barely reads, and the case looks powered.
+
+Tight on fabric only. Sleeves brush for a moment as they settle, then separate a little. Her neck remains upright, chin up. No head on shoulder.
+
+Tight shoulder detail, 85mm; locked camera makes the tiny movement legible.
+
+Into S036 · Front view from the doors, woman left and ex right. He steals a look. She notices and glances sideways once, both supporting their own weight.
+
+CHECK    Watch on mute. The exchange must read without romance, a sung line, a shoulder rest or an active fan.
+
+AUDIO    Soundtrack only. No lip sync. 01:27.040–01:30.380 “Your shoulder touches mine”
+01:30.530–01:33.650 “Neither of us moves”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Case in her right hand, entirely unpowered. Fan stationary.
+Tight on fabric only. Sleeves brush for a moment as they settle, then separate a little. Her neck remains upright, chin up. No head on shoulder.
+Tight shoulder detail, 85mm; locked camera makes the tiny movement legible.
+Former partners with separate personal space. She is self-assured and has moved on.
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 01:27.040–01:30.380 “Your shoulder touches mine”
+01:30.530–01:33.650 “Neither of us moves”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s035-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/references/locked-characters/04-couple-rear-and-boyfriend.png — Original ex identity and body proportions; not the beanie friend.
-outputs/storyboard-ai-edit/revisions/r18/elevator-wrap-dress-reference.png — Wardrobe only; retain original body proportions and slim legs.
-outputs/storyboard-ai-edit/assets/s024-source-match-r57.png — CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
+assets/s035-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+references/locked-characters/04-couple-rear-and-boyfriend.png    Original ex identity and body proportions; not the beanie friend.
+revisions/r18/elevator-wrap-dress-reference.png    Wardrobe only; retain original body proportions and slim legs.
+assets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
 
-ARTWORK PROMPT
+OPENING
+Open S035 in the approved design. Case in her right hand, entirely unpowered. Fan stationary. Tight on fabric only. Tight shoulder detail, 85mm; locked camera makes the tiny movement legible.
+
+EXIT
+Tight on fabric only. Sleeves brush for a moment as they settle, then separate a little. Her neck remains upright, chin up. No head on shoulder. Preserve the same face, costume and scale through the last frame. Tight shoulder detail, 85mm; locked camera makes the tiny movement legible.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S035.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -18,13 +48,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): A tight detail shows her black mesh-covered shoulder on the left lightly touching his charcoal collared jacket on the right. A teal dress strap identifies her new outfit; both hands and the case are outside the crop.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S035. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: Her mesh-covered shoulder is left of his charcoal jacket, almost touching. Performance at that instant must permit: No caress or deliberate lean; bodies stop rather than press together. Same teal wrap dress/mesh/ankle boots as market; rigid module case always anatomical RIGHT. Ex: original charcoal collared jacket/black tee, right-hand fabric duffel. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Cool brushed steel cabin, warm landing practicals, subdued reflections with exactly one of each person. No invented crowd or mirrored duplicate ex. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Door south, rear cabin north. She occupies west side, he east. Screen sides change only when camera reverses: inside-looking-out S034/S040 woman right; door-side frontal shots woman left. Both bags remain anatomical right hands.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 1.700 seconds of selected action, 16:9. Start: Her mesh-covered shoulder is left of his charcoal jacket, almost touching. Action: A final settling movement brushes their shoulders once; neither immediately pulls away. End: The small contact remains for a beat. Performance: Recognition of familiar proximity, not a romantic reconciliation. No caress or deliberate lean; bodies stop rather than press together. Camera: Tight shoulder detail, 85mm; locked camera makes the tiny movement legible. Same teal wrap dress/mesh/ankle boots as market; rigid module case always anatomical RIGHT. Ex: original charcoal collared jacket/black tee, right-hand fabric duffel. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

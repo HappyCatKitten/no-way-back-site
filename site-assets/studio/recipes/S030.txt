@@ -1,14 +1,42 @@
-S030 — Small within a high distant view, she leaves the market at a graceful light jog with her compact electronics case, awnings and stalls behind.
+S030    01:18.000 – 01:20.640    The demonstration
+
+The demonstration works, but the edit jumps from the connected test to the carry case. A lit or spinning board later reads as still plugged in.
+
+Case secure at her right thigh, she breaks into an excited run away from the stall. Let her slow before the lobby cut.
+
+High long architectural shot, 35mm; a short diagonal follow, city depth stays dominant.
+
+Into S031 · She arrives at a walk with case in right hand. Her ex turns, she recognises him, then stops left of him with space between them.
+
+CHECK    Check the light goes dark, the fan stops, the pads come off and her right hand takes the handle.
+
+AUDIO    Soundtrack only. No lip sync. Instrumental or breath
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Case in her right hand, entirely unpowered. Fan stationary.
+Case secure at her right thigh, she breaks into an excited run away from the stall. Let her slow before the lobby cut.
+High long architectural shot, 35mm; a short diagonal follow, city depth stays dominant.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · Instrumental or breath
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s030-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/revisions/market-wardrobe-r19/outfit-reference.png — Wardrobe only; retain original body proportions and slim legs.
-outputs/storyboard-ai-edit/assets/s024-source-match-r57.png — CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
-outputs/storyboard-ai-edit/assets/s022-source-match-r57.png — Old beanie friend identity, only if visible in this shot.
+assets/s030-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+revisions/market-wardrobe-r19/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+assets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
+assets/s022-source-match-r57.png    Old beanie friend identity, only if visible in this shot.
 
-ARTWORK PROMPT
+OPENING
+Open S030 in the approved design. Case in her right hand, entirely unpowered. Fan stationary. Case secure at her right thigh, she breaks into an excited run away from the stall. High long architectural shot, 35mm; a short diagonal follow, city depth stays dominant.
+
+EXIT
+Case secure at her right thigh, she breaks into an excited run away from the stall. Let her slow before the lobby cut. Preserve the same face, costume and scale through the last frame. High long architectural shot, 35mm; a short diagonal follow, city depth stays dominant.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S030.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -18,13 +46,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Small within a high distant view, she leaves the market at a graceful light jog with her compact electronics case, awnings and stalls behind.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S030. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: High distant view finds her leaving the market with the case at her right side. Performance at that instant must permit: Graceful compact steps with the case kept close; slim legs, natural hip movement, no exaggerated bounce. Teal asymmetric wrap dress, black mesh long sleeves, silver side buckle, black block-heel ankle boots. Case anatomical RIGHT after S029. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Dense hacker paradise, worn components, task lamps and cool screens. Preserve dark original palette. Preview is abstract swirls, not the full later landscape. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Beanie friend is older, bearded and bespectacled, never the ex. Teal wrap dress/black mesh/ankle boots. Module has stacked boards, three chips and cooler; right-hand rigid case after handover.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 2.640 seconds of selected action, 16:9. Start: High distant view finds her leaving the market with the case at her right side. Action: She makes a light purposeful jog along the diagonal path, clearing the busiest stalls. End: She continues towards her building, still carrying the case in her right hand. Performance: New energy after the discovery; not giddy celebration. Graceful compact steps with the case kept close; slim legs, natural hip movement, no exaggerated bounce. Camera: High long architectural shot, 35mm; a short diagonal follow, city depth stays dominant. Teal asymmetric wrap dress, black mesh long sleeves, silver side buckle, black block-heel ankle boots. Case anatomical RIGHT after S029. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

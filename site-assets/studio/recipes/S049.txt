@@ -1,13 +1,41 @@
-S049 — She turns from the racer seat with a surprised, pleased smile at her short-haired friend. The monitor now matches S048B exactly: orange/yellow pixel GAME OVER, SCORE 020700 / HI 020700 over the same red car, road, palms and sunset. Plum top/teal skirt, friend hand on seatback and established composition retained.
+S049    02:05.360 – 02:07.700    Find her friend
+
+The tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.
+
+Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.
+
+Follow her upward turn, widening enough to include the friend’s eyes.
+
+Into S050 · Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.
+
+CHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.
+
+AUDIO    Soundtrack only. No lip sync. 02:05.360–02:07.140 “Into view”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.
+Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.
+Follow her upward turn, widening enough to include the friend’s eyes.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 02:05.360–02:07.140 “Into view”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s049-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/revisions/r17/arcade-outfit-reference.png — Wardrobe only; retain original body proportions and slim legs.
-outputs/storyboard-ai-edit/assets/s050-source-match-r57.png — Female friend identity and palm-print outfit.
+assets/s049-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
 
-ARTWORK PROMPT
+OPENING
+Open S049 in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Continue the same turn up and right. Follow her upward turn, widening enough to include the friend’s eyes.
+
+EXIT
+Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles. Preserve the same face, costume and scale through the last frame. Follow her upward turn, widening enough to include the friend’s eyes.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S049.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +45,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): She turns from the racer seat with a surprised, pleased smile at her short-haired friend. The monitor now matches S048B exactly: orange/yellow pixel GAME OVER, SCORE 020700 / HI 020700 over the same red car, road, palms and sunset. Plum top/teal skirt, friend hand on seatback and established composition retained.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S049. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: She turns from the seat; the short-haired friend is beside the cockpit. Performance at that instant must permit: Brows lift then settle, smile warm but brief; friend stays casually outside the seat. Plum patterned short-sleeve rib top, teal pleated miniskirt, black belt/pouch, charcoal socks and platform Mary Janes. No case in arcade. Friend palm-print top/denim shorts. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Dark worn arcade surfaces, limited screen reflections, teal skirt retains material highlights without making everything glossy. Racing graphics remain retro inside a future cockpit. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Plum geometric top, teal pleated skirt, pouch, socks and platform Mary Janes. Case remains home. Friend wears palm-print top and denim shorts. Cabinet controls sit under the same screen facing both players. Freeze the same stopped GAME OVER display from S048B throughout the friend reveal; no different game or reset.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 2.340 seconds of selected action, 16:9. Start: She turns from the seat; the short-haired friend is beside the cockpit. Action: Recognition brings a quick surprised smile; friend answers it and rests a hand on the seatback. End: They face one another comfortably. Performance: Surprise becomes relief at seeing a friend. Brows lift then settle, smile warm but brief; friend stays casually outside the seat. Camera: Rear-side medium, 50mm; pan with her turn, then stop. Plum patterned short-sleeve rib top, teal pleated miniskirt, black belt/pouch, charcoal socks and platform Mary Janes. No case in arcade. Friend palm-print top/denim shorts. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.  Freeze the same stopped GAME OVER display from S048B throughout the friend reveal; no different game or reset.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

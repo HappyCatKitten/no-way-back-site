@@ -1,14 +1,42 @@
-S016 — Ground-level tight boot detail on rain-wet dark pavement: her near black platform block-heel ankle boot plants in a shallow puddle, throwing a small crown of droplets and concentric ripples. The trailing boot sits upper-right, softer in focus; only slim bare lower legs enter the frame. Magenta, amber and indigo reflections break across the water around the sharply rendered near boot. No torso, face, crowd or skyline is visible. User-selected boot composition retained in the approved native source-match remake; corner label removed. Active shot ID remains S016.
+S016    00:46.900 – 00:50.020    A single crossing
+
+The boots approach, plant, then change bearing on the wet pavement. The exit reads as a retreat.
+
+Locked ground-height side view. Enter frame left already walking. Heel rolls to toe, the other boot passes it, both leave right. End on rain rings alone. No plant-and-reverse, camera reversal or speed ramp.
+
+True lateral locked camera at puddle height. One continuous crossing.
+
+Into S019 · Continue right into the entrance. She slows, looks up at AFTERIMAGE, then down the aisle.
+
+CHECK    Trace the centre of the hips through the stride. No pivot, stop, reverse playback or return step.
+
+AUDIO    Soundtrack only. No lip sync. 00:45.000–00:48.360 “Slipping through the crack”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Match the approved clothing, props and room layout.
+Locked ground-height side view. Enter frame left already walking. Heel rolls to toe, the other boot passes it, both leave right. End on rain rings alone. No plant-and-reverse, camera reversal or speed ramp.
+True lateral locked camera at puddle height. One continuous crossing.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 00:45.000–00:48.360 “Slipping through the crack”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s016-source-match-r57.png — Exact selected S016 composition, black boots, puddle contact and reflected light. Printed S017 is an old slate; active ID remains S016. Exclude slate from future video pixels.
-outputs/storyboard-ai-edit/assets/s015d-source-match-r57.png — Approved current heroine/body/outfit, finer organic drawing and home light.
-outputs/storyboard-ai-edit/assets/s015k-source-match-r57.png — Approved current face/hair/slender hands and compact home hobby board design.
-outputs/storyboard-ai-edit/assets/s021-source-match-r57.png — Current movie face/hair/shading authority; no historical original-sheet redraw.
-outputs/storyboard-ai-edit/assets/s004-source-match-r57.png — General city context only; this tight selected insert establishes no new architecture and its supplied reflected-light palette takes precedence.
-outputs/storyboard-ai-edit/assets/s005-source-match-r57.png — General city context only; this tight selected insert establishes no new architecture and its supplied reflected-light palette takes precedence.
+assets/s016-source-match-r57.png    Exact selected S016 composition, black boots, puddle contact and reflected light. Printed S017 is an old slate; active ID remains S016. Exclude slate from future video pixels.
+assets/s015d-source-match-r57.png    Approved current heroine/body/outfit, finer organic drawing and home light.
+assets/s015k-source-match-r57.png    Approved current face/hair/slender hands and compact home hobby board design.
+assets/s021-source-match-r57.png    Current movie face/hair/shading authority; no historical original-sheet redraw.
+assets/s004-source-match-r57.png    General city context only; this tight selected insert establishes no new architecture and its supplied reflected-light palette takes precedence.
+assets/s005-source-match-r57.png    General city context only; this tight selected insert establishes no new architecture and its supplied reflected-light palette takes precedence.
 
-ARTWORK PROMPT
+OPENING
+Open S016 in the approved design. Match the approved clothing, props and room layout. Locked ground-height side view. True lateral locked camera at puddle height. One continuous crossing.
+
+EXIT
+Locked ground-height side view. Enter frame left already walking. Heel rolls to toe, the other boot passes it, both leave right. End on rain rings alone. No plant-and-reverse, camera reversal or speed ramp. Preserve the same face, costume and scale through the last frame. True lateral locked camera at puddle height. One continuous crossing.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S016.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -18,13 +46,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Ground-level tight boot detail on rain-wet dark pavement: her near black platform block-heel ankle boot plants in a shallow puddle, throwing a small crown of droplets and concentric ripples. The trailing boot sits upper-right, softer in focus; only slim bare lower legs enter the frame. Magenta, amber and indigo reflections break across the water around the sharply rendered near boot. No torso, face, crowd or skyline is visible. Exact user-selected image retained, including its legacy S017 corner label; active shot ID is S016.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create a clean production first frame for active S016 from the selected boot/puddle reference. Cut from her brisk apartment departure to the near boot already making contact with a shallow street puddle; the trailing boot is behind, upper-right. Ground-level tight boot detail on rain-wet dark pavement: her near black platform block-heel ankle boot plants in a shallow puddle, throwing a small crown of droplets and concentric ripples. The trailing boot sits upper-right, softer in focus; only slim bare lower legs enter the frame. Magenta, amber and indigo reflections break across the water around the sharply rendered near boot. No torso, face, crowd or skyline is visible. August2074 market outfit: teal asymmetric wrap mini dress over sheer black high-neck long-sleeve mesh, silver side buckle, gold hoops and matching black platform block-heel ankle boots. This crop shows only boots and slim bare lower legs; do not introduce socks, white trainers, jeans or a bag. No handbag or carried case; upper costume is off-frame, not a new outfit. Exact selected art governs this insert: deep charcoal/indigo wet paving, localized reflected magenta and amber, dark glossy black boots and bright small water highlights. Reflections supply colour without lifting the entire frame. Keep the source palette, exposure, composition and960×540 pixels unchanged. Preserve the near/trailing boot diagonal, small puddle, credible contact and slim legs. Omit the legacy S017 slate and all other text from production pixels.
-
-ANIMATION BRIEF
-One continuous illustrated ground-level close tracking clip. Selected edit3.120s, source coverage4.120s with0.5s handles either side. Start: Cut from her brisk apartment departure to the near boot already making contact with a shallow street puddle; the trailing boot is behind, upper-right. Action: She keeps moving briskly toward the market: weight rolls naturally through the planted boot, the rear foot advances, and the next quick footfall continues the stride. Small droplets fall back and ripples spread through coloured reflections. This is ordinary hurried travel, not a posed splash or a slow-motion walk. End: Forward travel continues at the cut; S019 reveals her face and upward attention checking at the newly noticed AFTERIMAGE entrance. Do not depict a gaze or stop inside this feet-only shot. Camera: Pavement-height close tracking, approximately 75 mm perspective and shallow depth of field focused on the near boot. Track smoothly at her brisk pace along the established travel axis, with a small forward drift; preserve the selected near-boot lower-left / trailing-boot upper-right diagonal. No orbit, tilt to her face, overhead view or change of location within the clip. Performance: Renewed curiosity now drives purposeful movement. Express her eagerness through quick committed footfalls and forward momentum; her face and hands are outside this crop, so no visible smile or gaze is claimed. S015M apartment departure → S016 wet-street footfall insert → S019 market discovery. The exterior cut elides the exit and intervening travel. Keep the same approach direction; the tight feet crop does not establish new buildings or crowd positions. AFTERIMAGE is first readable in S019 at50.020. Home hobby project stays on the wooden desk; acquired market module/case appears only after handover later. August2074 market outfit: teal asymmetric wrap mini dress over sheer black high-neck long-sleeve mesh, silver side buckle, gold hoops and matching black platform block-heel ankle boots. This crop shows only boots and slim bare lower legs; do not introduce socks, white trainers, jeans or a bag. No handbag or carried case; upper costume is off-frame, not a new outfit. Exact selected art governs this insert: deep charcoal/indigo wet paving, localized reflected magenta and amber, dark glossy black boots and bright small water highlights. Reflections supply colour without lifting the entire frame. Keep the source palette, exposure, composition and960×540 pixels unchanged. Preserve foot anatomy, heel/platform geometry, natural heel-to-toe gait and stable ground contact; modest water displacement, no duplicated feet, morphing boots, exaggerated stomp, skating or slow motion. No internal cuts, new architecture, text overlay, dialogue or replacement music. Exclude S017 slate from animated pixels.
-
-STATUS
-User-supplied image inserted exactly, no image generation or resizing performed. Actual production keyframes and animated clip pending.

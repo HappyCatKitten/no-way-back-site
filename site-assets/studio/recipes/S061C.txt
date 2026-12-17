@@ -1,13 +1,41 @@
-S061C — After the forward/right landing, she lies prone on the same clear foreground rug, feet trailing back-left towards the desk chair. Her forearms rest naturally and her head lifts slightly towards the lens. Brown eyes meet the audience, one brow lifts and her softly parted mouth gives a small amused, flustered “oh boy” expression. Mussed chestnut curls frame her face; the sage playsuit and peach tank are unchanged. It is a tiny shared acknowledgement, not spoken dialogue or another fall.
+S061C    02:36.800 – 02:37.950    One trip and recovery
+
+The angle changes during the fall near frame 3752. The prone close-up cuts to an already crouching body at 3791, hiding the knee tuck.
+
+Begin with the same palms, elbow bend and leg positions. A sheepish half-smile, then press through her palms and begin pulling the left knee under her. Keep the contact points visible.
+
+Tighter from the same side only after contact. Widen as the left knee tucks under.
+
+Into S061D · Pick up that knee in motion. Plant the right sole, transfer weight from both palms through the knee to the foot, stand once and walk right. No jump from prone to crouched.
+
+CHECK    Review the full action at quarter speed without cutting out the landing or the transfer of weight. No dive, bounce or reset.
+
+AUDIO    Soundtrack only. No lip sync. Instrumental or breath
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Match the approved clothing, props and room layout.
+Begin with the same palms, elbow bend and leg positions. A sheepish half-smile, then press through her palms and begin pulling the left knee under her. Keep the contact points visible.
+Tighter from the same side only after contact. Widen as the left knee tucks under.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · Instrumental or breath
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s061c-source-match-r57.png — Selected representative moment/camera; adjust to the explicitly specified earlier first instant, not a completed action.
-outputs/storyboard-ai-edit/assets/s061-source-match-r57.png — Strict local room and movement-axis anchor: bench left, neural chair back-right, movement toward foreground/right onto open rug. Do not copy earlier rejected wardrobe-facing room.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original adult heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original grouped chestnut hair, ending mid-back.
-outputs/storyboard-ai-edit/revisions/home-build-r20/outfit-reference.png — Sage outfit/peach tank only; preserve slim adult body.
+assets/s061c-source-match-r57.png    Selected representative moment/camera; adjust to the explicitly specified earlier first instant, not a completed action.
+assets/s061-source-match-r57.png    Strict local room and movement-axis anchor: bench left, neural chair back-right, movement toward foreground/right onto open rug. Do not copy earlier rejected wardrobe-facing room.
+references/locked-characters/01-heroine-face.png    Mandatory original adult heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original grouped chestnut hair, ending mid-back.
+revisions/home-build-r20/outfit-reference.png    Sage outfit/peach tank only; preserve slim adult body.
 
-ARTWORK PROMPT
+OPENING
+Open S061C in the approved design. Match the approved clothing, props and room layout. Begin with the same palms, elbow bend and leg positions. Tighter from the same side only after contact. Widen as the left knee tucks under.
+
+EXIT
+Begin with the same palms, elbow bend and leg positions. A sheepish half-smile, then press through her palms and begin pulling the left knee under her. Keep the contact points visible. Preserve the same face, costume and scale through the last frame. Tighter from the same side only after contact. Widen as the left knee tucks under.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S061C.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +45,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): After the forward/right landing, she lies prone on the same clear foreground rug, feet trailing back-left towards the desk chair. Her forearms rest naturally and her head lifts slightly towards the lens. Brown eyes meet the audience, one brow lifts and her softly parted mouth gives a small amused, flustered “oh boy” expression. Mussed chestnut curls frame her face; the sage playsuit and peach tank are unchanged. It is a tiny shared acknowledgement, not spoken dialogue or another fall.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean native 16:9 first frame for S061C. Exact entry: Landing has completed. She is prone on the rug, chest low, forearms resting, head near/right and feet receding back-left. Start just before her brief lens glance; do not repeat impact. Low near-frontal intimate close-up, slightly around her head on the same foreground side of the fall axis. 65 mm normal-to-short-portrait perspective suggestion. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Sage short utility playsuit with rolled sleeves, collar, pockets and drawstring over a visible peach scoop-neck tank; bare feet, gold hoops. No external temple contacts or wrist device worn during the rush, fall or recovery. Same forward/right fall axis: head and shoulders landed near camera/right, legs trailed back-left towards the ordinary desk chair. Workbench and caster chair stay picture-left, city window behind, neural recliner back-right. Camera may move back and slightly around the head on this same foreground side; never mirror the room or reverse the body path. Recovery stays on the open foreground rug, away from furniture. Wardrobe is off-screen right. Keep identical adult body scale and proportions through the rise: slim naturally tapered legs, curvier hips, slender hands and normal feet. A wider view changes framing, not physical size. Match the selected S061C option01: fine illustrated cel drawing, warm-brown readable skin, chestnut curls, indigo-charcoal room depth, local amber practical lamps and cool blue/violet city. Preserve scene exposure; no new global brightness/saturation pass. Clean artwork has no shot-number slate. No later action yet; no shot labels.
-
-ANIMATION BRIEF
-One continuous illustrated16:9 shot, 1.150s selected natural-speed action. Start: Landing has completed. She is prone on the rug, chest low, forearms resting, head near/right and feet receding back-left. Start just before her brief lens glance; do not repeat impact. Action: Lift her gaze to the lens for one tiny breath and an amused sheepish half-smile, then refocus towards the wardrobe off-screen right and plant her palms to get up. End: The audience glance is over. Her attention returns right, palms are ready beneath her shoulders and weight begins to leave her forearms; she has not yet stood. Performance: Brief flushed embarrassment becomes shared amusement; eagerness to try the build remains underneath and takes over immediately. Small asymmetrical brow lift, soft brown eyes into lens, gently parted mouth and restrained smile; one short exhale. Slender forearms stay grounded, curls remain beautifully mussed. No pout, prolonged comedy grin, fear, injury or spoken “oh boy”. Camera: Hold the low audience-facing close-up with shallow background focus; tiny head lift and lens glance carry the beat. No orbit or push past her. Towards the end her gaze leaves the lens for the wardrobe at screen-right and her palms prepare to press. Sage short utility playsuit with rolled sleeves, collar, pockets and drawstring over a visible peach scoop-neck tank; bare feet, gold hoops. No external temple contacts or wrist device worn during the rush, fall or recovery. Same forward/right fall axis: head and shoulders landed near camera/right, legs trailed back-left towards the ordinary desk chair. Workbench and caster chair stay picture-left, city window behind, neural recliner back-right. Camera may move back and slightly around the head on this same foreground side; never mirror the room or reverse the body path. Recovery stays on the open foreground rug, away from furniture. Wardrobe is off-screen right. Keep identical adult body scale and proportions through the rise: slim naturally tapered legs, curvier hips, slender hands and normal feet. A wider view changes framing, not physical size. Match the selected S061C option01: fine illustrated cel drawing, warm-brown readable skin, chestnut curls, indigo-charcoal room depth, local amber practical lamps and cool blue/violet city. Preserve scene exposure; no new global brightness/saturation pass. Clean artwork has no shot-number slate. Use unchanged master audio; no new dialogue, speech bubble, impact effect or cut inside the recovery.
-
-STATUS
-Representative storyboard artwork selected; production first/end keyframes and motion clips not generated.

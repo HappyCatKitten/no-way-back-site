@@ -1,14 +1,40 @@
-S073 — Alone in an empty fantasy theatre, she sings in silver sequins at a stand microphone beneath defined spotlights and low haze.
+S073    03:07.040 – 03:09.610    Stage and water
+
+The stage and pool alternate. The profile cuts away mid-line and the water inserts are only eleven or twelve frames long.
+
+In silver, lean into the stand mic on the first word. Round the opening vowel, close for B and release the last consonant. Finish the breath in the same wide.
+
+Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
+
+Into S074 · Back in navy, walk along the near rim. She looks down and bends towards the water, feet on stone. No lip performance.
+
+CHECK    Make the singer visible for the first syllable. No singing by the navy-dress explorer or reset of the hand.
+
+AUDIO    Use the unchanged original recording as guide. Retain the breath before the first onset. Silence any neighbouring lyric in the guide handles only. Preserve the full master in the edit. Guide 03:06.440 for 4 s. Begin singing at +0.600 s. Hold the release before returning to the pool.
+
+PROMPT
+One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+Sing every word in this order, in exact sync with the guide audio. No omitted or added syllables.
++0.600–2.640 s   “No way back”
+Begin singing at +0.600 s. Hold the release before returning to the pool.
+In silver, lean into the stand mic on the first word. Round the opening vowel, close for B and release the last consonant. Finish the breath in the same wide. Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s073-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/assets/s067-world-barefoot.jpg — Entrance architecture and navy exploration dress; barefoot/left anklet override.
-outputs/storyboard-ai-edit/assets/s090-world-angles.jpg — Great arch to oval-pool destination and night palette.
-outputs/storyboard-ai-edit/assets/s073-source-match-r57.png — Same empty fantasy theatre, silver outfit and stand microphone.
+assets/s073-source-match-r57.png    Same empty fantasy theatre, silver outfit and stand microphone.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+assets/s067-world-barefoot.jpg    Entrance architecture and navy exploration dress; barefoot/left anklet override.
+assets/s090-world-angles.jpg    Great arch to oval-pool destination and night palette.
 
-ARTWORK PROMPT
+OPENING
+Open S073 in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. In silver, lean into the stand mic on the first word. Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
+
+EXIT
+In silver, lean into the stand mic on the first word. Round the opening vowel, close for B and release the last consonant. Finish the breath in the same wide. Preserve the same face, costume and scale through the last frame. Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S073.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -18,13 +44,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Alone in an empty fantasy theatre, she sings in silver sequins at a stand microphone beneath defined spotlights and low haze.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S073. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: In the empty theatre, she stands at the microphone under distinct overhead beams, in silver sequins. Performance at that instant must permit: Hands stay near the stand, shoulders supported, eyes engaged; jewellery glints subtly. Explorer: short navy slip dress, bare feet, crystal anklet on anatomical LEFT, necklace and bracelets. Stage S073/S076/S079/S091: silver sequin dress, heels, stand mic, subtly glowing necklace/bracelets. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Deep indigo moonlit environment, selective blue foliage and amber architecture. Brighter luminous details are allowed, but keep skin and stone grounded. Stage is an empty magnificent theatre with real overhead beams and low haze. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Entrance arch → leaf → circular pool → illuminated carving → rightward path → great arch → oval pool. Navy short dress, bare feet, left anklet and subtle jewellery. No rails, protective barriers or standing on water.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 2.570 seconds of selected action, 16:9. Start: In the empty theatre, she stands at the microphone under distinct overhead beams, in silver sequins. Action: She sings the first final No way back with a grounded breath and steady posture. End: She finishes the phrase with contained strength. Performance: This is her confident inner performance, not a separate concert storyline. Hands stay near the stand, shoulders supported, eyes engaged; jewellery glints subtly. Camera: Low stage wide, 35mm; short sideways reveal past a foreground arch, settle on singer. Explorer: short navy slip dress, bare feet, crystal anklet on anatomical LEFT, necklace and bracelets. Stage S073/S076/S079/S091: silver sequin dress, heels, stand mic, subtly glowing necklace/bracelets. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. Animate singing to the supplied exact master-audio excerpt; microphone stays mounted.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

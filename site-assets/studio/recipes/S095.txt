@@ -1,13 +1,41 @@
-S095 — Elevated high diagonal wide over the same empty circular theatre stage. The original adult woman stands at the same centre microphone, silver dress and heels, one delicate hand lightly on the black stand below its mounted mic, other arm relaxed low. Mouth at rest and attention soft/upward during the instrumental pause. Blue-white beams cross low haze; amber arches and rings of the stage floor establish scale. Her slim proportions remain natural; no audience or second singer.
+S095    04:04.800 – 04:06.840    Breath and quiet repeat
+
+The previous edit extended S094 by one second and used two lit stills in the break. The second line needs its own fresh breath.
+
+In the wide, stop singing. Transfer weight to the other foot, soften the shoulders and breathe as the beams move. No frozen performer.
+
+Descend approximately 40 cm along the existing blue-white beam while looking toward centre stage; one gentle move in2.040s, no vocal lip motion.
+
+Into S095B · Side profile. She leans back towards the mic while inhaling. Let her curls follow and hold the lips at rest until the repeat.
+
+CHECK    The profile is silent. Compare the last consonant and release with the master before cutting to the iris.
+
+AUDIO    Soundtrack only. No lip sync. Instrumental or breath
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.
+In the wide, stop singing. Transfer weight to the other foot, soften the shoulders and breathe as the beams move. No frozen performer.
+Descend approximately 40 cm along the existing blue-white beam while looking toward centre stage; one gentle move in2.040s, no vocal lip motion.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · Instrumental or breath
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s095-source-match-r57.png — New representative camera, costume and emotional state.
-outputs/storyboard-ai-edit/assets/s073-source-match-r57.png — Established empty theatre, silver outfit and mic/lighting
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original face
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Mandatory mid-back hair silhouette
-outputs/storyboard-ai-edit/assets/s091-character-r14.jpg — Established empty theatre, silver outfit and mic/lighting
+assets/s095-source-match-r57.png    New representative camera, costume and emotional state.
+assets/s073-source-match-r57.png    Established empty theatre, silver outfit and mic/lighting
+references/locked-characters/01-heroine-face.png    Mandatory original face
+references/locked-characters/02-heroine-profile-hair.png    Mandatory mid-back hair silhouette
+assets/s091-character-r14.jpg    Established empty theatre, silver outfit and mic/lighting
 
-ARTWORK PROMPT
+OPENING
+Open S095 in the approved design. One adult vocalist in a silver sequin dress and gold hoops at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips. In the wide, stop singing. Descend approximately 40 cm along the existing blue-white beam while looking toward centre stage; one gentle move in2.040s, no vocal lip motion.
+
+EXIT
+In the wide, stop singing. Transfer weight to the other foot, soften the shoulders and breathe as the beams move. No frozen performer. Preserve the same face, costume and scale through the last frame. Descend approximately 40 cm along the existing blue-white beam while looking toward centre stage; one gentle move in2.040s, no vocal lip motion.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S095.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +45,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Elevated high diagonal wide over the same empty circular theatre stage. The original adult woman stands at the same centre microphone, silver dress and heels, one delicate hand lightly on the black stand below its mounted mic, other arm relaxed low. Mouth at rest and attention soft/upward during the instrumental pause. Blue-white beams cross low haze; amber arches and rings of the stage floor establish scale. Her slim proportions remain natural; no audience or second singer.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean16:9 conformed first frame for S095. Elevated high diagonal wide over the same empty circular theatre stage. The original adult woman stands at the same centre microphone, silver dress and heels, one delicate hand lightly on the black stand below its mounted mic, other arm relaxed low. Mouth at rest and attention soft/upward during the instrumental pause. Blue-white beams cross low haze; amber arches and rings of the stage floor establish scale. Her slim proportions remain natural; no audience or second singer. Original adult heroine with brown almond eyes, reference-matched face/brow/nose/jaw, swept chestnut fringe and grouped curls ending mid-back above waist. Slim tapered legs, curvier hips, dainty natural hands; no extra-long red ringlets or redesigned model face. Silver sequin fitted evening dress with slender straps and side slit, silver heels, gold hoops, fine crystal necklace and bracelets with restrained glints. Black microphone fixed horizontally in clip on upright black stand. Same empty fantasy theatre as S073/S079/S088A: dark circular stage, amber-lit worn arches, empty stepped seating, floating ruins and blue waterfalls through the arches. Singer and microphone remain at centre stage; camera changes viewpoint without moving architecture. Deep indigo/navy shadows, muted warm-brown skin, blue-white overhead spotlight beams, selective rose/violet/cyan rims, restrained amber/gold architecture and low haze. Hand-drawn ink/cel shading, no broad orange fill, bright grey shadows, audience or glossy 3D. Select the correct starting phoneme/posture using the unchanged master at04:04.800; no labels or lyric overlay.
-
-ANIMATION BRIEF
-One uninterrupted16:9 hand-drawn illustrated clip, selected duration2.04s with0.5s source handles each side. Original adult heroine with brown almond eyes, reference-matched face/brow/nose/jaw, swept chestnut fringe and grouped curls ending mid-back above waist. Slim tapered legs, curvier hips, dainty natural hands; no extra-long red ringlets or redesigned model face. Silver sequin fitted evening dress with slender straps and side slit, silver heels, gold hoops, fine crystal necklace and bracelets with restrained glints. Black microphone fixed horizontally in clip on upright black stand. Same empty fantasy theatre as S073/S079/S088A: dark circular stage, amber-lit worn arches, empty stepped seating, floating ruins and blue waterfalls through the arches. Singer and microphone remain at centre stage; camera changes viewpoint without moving architecture. Deep indigo/navy shadows, muted warm-brown skin, blue-white overhead spotlight beams, selective rose/violet/cyan rims, restrained amber/gold architecture and low haze. Hand-drawn ink/cel shading, no broad orange fill, bright grey shadows, audience or glossy 3D. First posture: Elevated high diagonal wide over the same empty circular theatre stage. The original adult woman stands at the same centre microphone, silver dress and heels, one delicate hand lightly on the black stand below its mounted mic, other arm relaxed low. Mouth at rest and attention soft/upward during the instrumental pause. Blue-white beams cross low haze; amber arches and rings of the stage floor establish scale. Her slim proportions remain natural; no audience or second singer. Action: Allow one subtle exhale while the camera reveals the empty space and beams. End: Return hands naturally to microphone and turn attention a few degrees toward the following profile viewpoint; no walk or location change. Camera: Descend approximately40cm along the existing blue-white beam while looking toward centre stage; one gentle move in2.040s, no vocal lip motion. Acting: Reflective instrumental pause; absorbed calm, no reset to ecstatic posing. One hand lightly holds the stand just below microphone, other arm low; feet grounded, mouth at rest and shoulders settle. Use original song.mp3 at04:04.800–04:06.840 for singing lip sync; no generated replacement song or dialogue. Mouth at rest/preparatory breath only; no invented singing. No internal edits, captions, audience, duplicated hands/microphones, costume morph or camera roll.
-
-STATUS
-Native individual storyboard artwork created using built-in ImageGen and visually reviewed. Animated clips, exact lip sync and conformed production first/end frames not rendered.

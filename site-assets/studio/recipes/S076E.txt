@@ -1,12 +1,40 @@
-S076E — Extreme close-up of one original brown eye: a broken amber arch and luminous pool ripple remain reflections within the human iris, with chestnut fringe falling into dark surrounding space.
+S076E    03:16.420 – 03:16.887    Stage and water
+
+The stage and pool alternate. The profile cuts away mid-line and the water inserts are only eleven or twelve frames long.
+
+A ripple crosses the brown iris. She raises her focus without changing eye size.
+
+Locked extreme eye detail; no zoom or artificial eye transformation.
+
+Into S076F · That same fingertip lifts. The fine thread stretches, parts and falls into the pool.
+
+CHECK    Make the singer visible for the first syllable. No singing by the navy-dress explorer or reset of the hand.
+
+AUDIO    Soundtrack only. No lip sync. 03:13.200–03:16.560 “I can feel it on my skin”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds.
+A ripple crosses the brown iris. She raises her focus without changing eye size.
+Locked extreme eye detail; no zoom or artificial eye transformation.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 03:13.200–03:16.560 “I can feel it on my skin”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s076e-source-match-r57.png — New individual960×540 storyboard composition; orbit image is the requested first camera position, others are representative action instants.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original adult face and brown eyes.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original mid-back swept chestnut hair.
-outputs/storyboard-ai-edit/assets/s080-world-angles.jpg — Existing stage or circular-pool geography and costume; do not copy baked shot labels.
+assets/s076e-source-match-r57.png    New individual960×540 storyboard composition; orbit image is the requested first camera position, others are representative action instants.
+references/locked-characters/01-heroine-face.png    Mandatory original adult face and brown eyes.
+references/locked-characters/02-heroine-profile-hair.png    Original mid-back swept chestnut hair.
+assets/s080-world-angles.jpg    Existing stage or circular-pool geography and costume; do not copy baked shot labels.
 
-ARTWORK PROMPT
+OPENING
+Open S076E in the approved design. Navy slip dress, bare feet, left anklet on the near stone bank. The silver dress and black stand microphone belong only to the empty theatre. Keep the same adult heroine in both worlds. A ripple crosses the brown iris. Locked extreme eye detail; no zoom or artificial eye transformation.
+
+EXIT
+A ripple crosses the brown iris. She raises her focus without changing eye size. Preserve the same face, costume and scale through the last frame. Locked extreme eye detail; no zoom or artificial eye transformation.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S076E.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -16,13 +44,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Extreme close-up of one original brown eye: a broken amber arch and luminous pool ripple remain reflections within the human iris, with chestnut fringe falling into dark surrounding space.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-One clean16:9 first frame for S076E. Original brown eye follows the light; pupil and iris remain human. Short midnight-navy satin slip dress, original gold hoops, crystal necklace and bracelets. Bare feet and anatomical-LEFT crystal anklet persist when visible, never an insert of feet. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Preserve the supplied composition and dark drawn look; no shot labels or lyrics.
-
-ANIMATION BRIEF
-One continuous illustrated source clip for S076E,16:9. Selected edit duration0.467s. First instant: Original brown eye follows the light; pupil and iris remain human. Action: A thin reflected ripple crosses the iris as her focus lifts slightly. Ending: Gaze is now directed upward toward the court. Camera: Locked extreme eye detail; no zoom or artificial eye transformation. Short midnight-navy satin slip dress, original gold hoops, crystal necklace and bracelets. Bare feet and anatomical-LEFT crystal anklet persist when visible, never an insert of feet. Same circular pool near-bank court: stone paving, existing amber-lit arch columns, dark indigo water, blue foliage and distant islands. One anatomical LEFT index contact, then lifted left hand; no new portal or location, harm, safety rail, wall or standing on water. Her body remains on solid stone. The oval pool is a later separate destination. Preserve original identity, normal slender hands and fixed space. Half-second fragments remain animated; generate longer useful coverage and select one clear tiny action. No internal cuts, freeze, captions, replacement song or added speech.
-
-STATUS
-Individual storyboard image generated with built-in imagegen and visually reviewed. Source video and lip-sync not generated.

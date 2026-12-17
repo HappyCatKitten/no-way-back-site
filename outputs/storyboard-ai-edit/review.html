@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>No Way Back · First cut review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#e8eaf4;background:#0a0c13;font:15px/1.5 system-ui,sans-serif;color-scheme:dark;--teal:#90dfd7;--fog:#acb3c9;--line:#292e40;--gold:#ffcc91}
+header,main,footer{max-width:1512px;margin:auto;padding:20px clamp(16px,4vw,60px)}
+header{display:flex;justify-content:space-between;align-items:center;gap:14px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+b{font-weight:620}a{color:var(--teal);text-underline-offset:4px}small,.tag{font:600 11px/1.55 ui-monospace,monospace;text-transform:uppercase;letter-spacing:1.55px;color:var(--teal)}
+button,select{background:#161b29;color:#e7e9f1;border:1px solid #32394d;padding:9px 13px;border-radius:6px;cursor:pointer;font:inherit;line-height:1.25;max-width:100%}
+button:hover,a:hover{color:white;border-color:var(--teal)}button:disabled{opacity:.42;cursor:default}button:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+nav,.nav,.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}nav{gap:16px;font-size:14px}
+h1,h2,h3,p{margin:0}h1{font-size:clamp(26px,3vw,44px);line-height:1.14;letter-spacing:-.04em;margin:8px 0 12px}h2{font-size:25px;line-height:1.2;letter-spacing:-.03em}p{color:#c6cce0;max-width:76ch}p+p{margin-top:9px}
+.intro{display:flex;align-items:center;justify-content:space-between;gap:16px;margin:6px 0 22px}.intro p{font-size:14px}
+#filters{margin-bottom:18px}#chapters{flex:1;min-width:220px}#num{color:var(--fog);font:13px monospace}
+.grid{display:grid;grid-template-columns:minmax(0,1.24fr) minmax(0,1fr);gap:clamp(20px,3vw,48px)}
+.frame{background:#10131e;overflow:hidden;border-radius:10px;position:relative;aspect-ratio:16/9}
+.frame img{width:100%;height:100%;display:block;object-fit:contain}
+#marker{position:absolute;left:12px;bottom:12px;background:#090a12dc;border:1px solid #ffffff24;color:#fff;padding:6px 10px;font:12px monospace;border-radius:4px}
+.muted{color:var(--fog);font-size:13px}.row{justify-content:space-between;margin:10px 0}.row time{font:14px monospace}
+#rail{display:flex;gap:6px;overflow-x:auto;padding:6px 2px 12px}
+#rail button{padding:0 0 4px;flex:0 0 106px;overflow:hidden;font:12px monospace}
+#rail img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:5px}
+button[aria-pressed=true]{border-color:var(--teal);color:var(--teal);background:#173336}
+#decision{color:var(--gold)}.eyebrow{display:flex;gap:15px;align-items:center;justify-content:space-between;margin-bottom:10px}
+article{min-width:0;overflow-wrap:anywhere}#wordmap{white-space:pre-line}.voice button{margin:3px;padding:5px 8px;font-size:13px}article section{padding:13px 0;border-bottom:1px solid var(--line)}
+section small{display:block;margin-bottom:5px}#action{color:white;font-size:17px}#find{color:#d7d9e3}
+.lyric{color:var(--gold);font-size:15px;white-space:pre-line}.voice{padding:14px;background:#171924;border-left:3px solid var(--gold);margin-top:10px}
+details{border-bottom:1px solid var(--line);padding:13px 0}
+summary{cursor:pointer;color:var(--teal);font-weight:550}details p,li{margin:8px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;background:#101522;padding:14px;border-radius:7px;font-size:13px}
+#samples{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}#samples button{padding:0;border-radius:4px;overflow:hidden;position:relative}
+#samples img{width:100%;display:block}#samples span{position:absolute;bottom:0;right:0;font:11px monospace;background:#0b0c11ce;color:white;padding:2px 6px}
+footer{color:var(--fog);font-size:13px}audio{width:100%;height:40px;margin-top:8px}
+[hidden]{display:none!important}.study{color:var(--gold)}.under{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+#summaryRows button{display:grid;grid-template-columns:100px 1fr auto;text-align:left;width:100%;background:transparent;gap:10px;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0}
+#summaryRows span{color:var(--fog);font:12px monospace}#summaryRows em{color:var(--gold);font-style:normal;font-size:13px}
+@media(max-width:870px){.grid{grid-template-columns:1fr}.intro{display:block}.intro>.nav{margin-top:16px}#chapters{flex-basis:100%}#summaryRows button{grid-template-columns:57px 1fr auto}.intro p{font-size:14px}header{padding-bottom:13px}main{padding-top:12px}.row time{font-size:12px}}
+</style></head>
+<body><header><div><b>NO WAY BACK</b>　<small>R68 / Director review</small></div><nav><a id="openBoard" href="index.html">Storyboard</a><a href="#overview">21 sequences</a><a href="#rules">Continuity</a><a id="bank" href="revisions/r68/plan.json" download>Shot plan ↓</a></nav></header>
+<main><div class="intro"><div><small style="color:var(--gold)">First cut · changes proposed</small><h1>Continuity review</h1><p>138 shots · 46 lyric cues · 04:33.285 &nbsp; / &nbsp; Original timing preserved. No new video has been rendered.</p></div><div class="nav"><button data-go="S022">Market</button><button data-go="S051C">Approach</button><button data-go="S052">Arcade</button><button data-go="S092">“I’m not”</button><button data-go="S099">Liftoff</button></div></div>
+<div class="nav" id="filters"><select id="chapters" aria-label="Sequence"></select><select id="pick" aria-label="Shot"></select><button id="back" aria-label="Previous shot">←</button><button id="forward" aria-label="Next shot">→</button><span id="num"></span></div>
+<div class="grid"><article>
+<div class="frame"><img id="image" alt=""><span id="marker"></span></div>
+<div class="row"><time id="range"></time><div class="nav"><button id="art">Board</button><button id="study" class="study">Proposed frame</button><button id="stem" aria-pressed="false">Solo vocal</button><button id="play">Play cue</button></div></div>
+<audio id="sound" preload="metadata" src="song.mp3" controls></audio>
+<div id="rail" aria-label="Shots in this sequence"></div>
+<div id="proof" hidden><div class="row"><small>First cut · frame samples</small><span class="muted">24 fps · frame numbers start at 0</span></div><div id="samples"></div><p class="muted">These are frames from the first edit. Select one to enlarge it above.</p></div>
+<div class="voice"><small id="role"></small><p class="lyric" id="line"></p><p id="guide"></p><div id="wordmap"></div></div>
+</article>
+<article><div class="eyebrow"><small id="sid"></small><small id="decision"></small></div><h2 id="chapter"></h2>
+<section><small>First cut</small><p id="find"></p></section>
+<section><small>Proposed action</small><p id="action"></p><p id="cam"></p></section>
+<section><small>Across the cut</small><p id="flow"></p><p class="muted" id="next"></p></section>
+<section><small>Check before approval</small><p id="test"></p></section>
+<details id="prompt"><summary>Read the full animation prompt</summary><pre id="words"></pre><button id="copy">Copy prompt</button> <span id="copied" role="status"></span></details>
+<details><summary>Reference frames</summary><p id="ref"></p><p class="muted">Use the approved portraits and the desired exit pose as visual references. Verify the actual last frame before using it to guide the next shot. Muse does not currently list exact frame locks on OpenRouter.</p></details>
+</article></div>
+<div class="under" id="overview"><small>First cut / edit decisions</small><h2>Sequence index</h2><div id="summaryRows"></div></div>
+<div id="rules" class="under"><h2>Continuity rules</h2><ol id="standards"></ol><p>Every frame of the first cut was decoded and checked for changes. Visual review used six frames per shot plus closer samples around difficult transitions. Caption times are estimates. Check the visible mouth against the recording, including consonants, breath and release.</p>
+<p>The three new keyframe studies show the intended staging. Preserve the approved faces and colours. Check hand placement before production.</p></div></main>
+<footer>R68 · Review only &nbsp; / &nbsp; Use ← and → to step between shots. &nbsp; <a href="https://openrouter.ai/meta/muse-video-2">Muse Video 2</a> · <a href="https://openrouter.ai/api/v1/videos/models">Model capabilities</a></footer>
+<script src="data.js?rev=r68"></script>
+<script>
+const $=id=>document.getElementById(id), d=window.STORYBOARD, rows=d.shots, rev=d.review
+const fmt=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+(t%60).toFixed(3).padStart(6,'0')
+const txt=(id,val)=>$(id).textContent=val
+const info=window.localEvidence||null, audio=$('sound')
+let index,stopAt=Infinity,solo=false
+const mix=audio.getAttribute('src')
+$('stem').onclick=()=>{
+ const wasPlaying=!audio.paused,time=audio.currentTime,until=stopAt
+ solo=!solo
+ audio.src=solo?(info?info.vocal:'../../site-assets/studio/vocals.mp3'):mix
+ $('stem').setAttribute('aria-pressed',solo)
+ audio.currentTime=time
+ if(wasPlaying){stopAt=until;audio.play().catch(()=>txt('play','Play cue'))}
+}
+async function listen(a,b){
+ audio.currentTime=a;stopAt=b
+ try{await audio.play()}catch{txt('play','Audio unavailable')}
+}
+const refPath=p=>info?info[p]:p
+function el(tag,content,host){const n=document.createElement(tag);n.textContent=content;host.append(n);return n}
+function show(path,label,mode){
+ $('image').src=path;$('image').alt=label;txt('marker',label)
+ for(const id of ['art','study'])$(id).setAttribute('aria-pressed',mode===id)
+}
+function preview(s){show(refPath(s.image),s.id+'  /  Approved board','art')}
+function go(id){if(rows.some(r=>r.id===id)){history.replaceState(null,'','#'+id);render(id)}}
+function render(id){
+ index=rows.findIndex(s=>s.id===id);if(index<0)index=0
+ const s=rows[index],r=s.review,g=rev.sequences.find(b=>b.ids.includes(s.id)),v=rev.guides.find(v=>v.ids.includes(s.id))
+ audio.pause();stopAt=Infinity
+ $('chapters').value=g.ids[0];$('pick').value=s.id
+ $('back').disabled=!index;$('forward').disabled=index===rows.length-1
+ $('openBoard').href='index.html#'+s.id
+ txt('num',(index+1)+' / '+rows.length);txt('chapter',g.title);txt('decision',r.decision);txt('sid',s.id+'  /  '+s.section.slice(0,2));txt('range',fmt(s.start)+' – '+fmt(s.end))
+ txt('find',g.observed);txt('action',s.description);txt('cam',s.movement);txt('flow',g.direction);txt('next',s.transition);txt('test',g.check)
+ txt('line',v?v.lines.map(l=>fmt(l.start)+' – '+fmt(l.end)+'   '+l.text).join('\n'):s.lyricContext);txt('role',v?'On camera  /  '+v.take:'Soundtrack only  /  no singing')
+ txt('guide',v?fmt(v.start)+' · '+v.duration+' s guide. '+v.direction:'')
+ const map=$('wordmap');map.replaceChildren()
+ if(v){
+  el('p','Provisional word timings · select a word to hear it in context. Play cue uses the source recording. The prepared guides have adjacent lines muted.',map).className='muted'
+  for(const l of v.lines){
+   const line=el('div','',map)
+   for(const w of l.words){
+    const btn=el('button',w.word+'  '+fmt(w.start),line)
+    btn.title='Estimate through '+fmt(w.end)+(w.flags.length?' · flagged for review':'')
+    btn.onclick=()=>listen(w.start-.22,w.end+.22)
+   }
+  }
+ }
+ txt('words',s.production['9_generation'].videoPrompt);txt('copied','')
+ txt('ref',s.production['9_generation'].referencePack.map(x=>x.path.split('/').pop()).join('  ·  '))
+ $('art').onclick=()=>preview(s);$('study').hidden=!r.study
+ $('study').onclick=()=>show(refPath(r.study),s.id+'  /  Proposed staging · unapproved','study')
+ if(r.study)$('study').click();else preview(s)
+ $('rail').replaceChildren()
+ for(const shot of rows.filter(a=>g.ids.includes(a.id))){
+  const btn=el('button',shot.id,$('rail')),im=new Image()
+  im.src=refPath(shot.image);im.alt='';btn.prepend(im);btn.onclick=()=>go(shot.id)
+  btn.setAttribute('aria-pressed',shot.id===s.id)
+ }
+ const active=$('rail').querySelector('[aria-pressed=true]')
+ $('rail').scrollLeft=active.offsetLeft-$('rail').offsetLeft-$('rail').clientWidth/2+55
+ if(info){
+  $('samples').replaceChildren();$('proof').hidden=false
+  for(const [frame,src] of info.samples[s.id]){
+   const btn=el('button','',$('samples')),im=new Image()
+   im.src=src;im.alt='';btn.append(im);el('span','F'+frame,btn)
+   btn.onclick=()=>show(src,s.id+'  /  First cut · F'+frame+' · '+fmt(frame/24),'sample')
+  }
+ }
+ $('play').onclick=async()=>{if(!audio.paused){audio.pause();return}await listen(v?v.start:s.start,v?v.start+v.duration:s.end)}
+}
+for(const [i,g] of rev.sequences.entries()){
+ const first=g.ids[0]
+ $('chapters').add(new Option(String(i+1).padStart(2,'0')+'   '+g.title,first))
+ const btn=el('button','',$('summaryRows'));el('span',fmt(g.start).slice(0,5),btn);el('b',g.title,btn);el('em',g.decision,btn)
+ btn.onclick=()=>{go(first);window.scrollTo(0,0)}
+}
+for(const s of rows)$('pick').add(new Option(s.id,s.id))
+for(const t of rev.notes)el('li',t,$('standards'))
+for(const btn of document.querySelectorAll('[data-go]'))btn.onclick=()=>go(btn.dataset.go)
+$('pick').onchange=e=>go(e.target.value);$('chapters').onchange=e=>go(e.target.value)
+$('back').onclick=()=>go(rows[index-1]?.id);$('forward').onclick=()=>go(rows[index+1]?.id)
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('words').textContent);txt('copied','Copied')}catch{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([$('words').textContent],{type:'text/plain'}));a.download=rows[index].id+'.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}}
+if(info){$('openBoard').hidden=true;$('bank').href=URL.createObjectURL(new Blob([JSON.stringify(info.plan,null,2)],{type:'application/json'}));$('bank').download='plan.json'}
+audio.onplay=()=>{txt('play','Pause');function tick(){if(audio.paused)return;if(audio.currentTime>=stopAt){audio.pause();stopAt=Infinity}else requestAnimationFrame(tick)}tick()}
+audio.onpause=()=>{if(audio.paused){txt('play','Play cue');stopAt=Infinity}}
+document.addEventListener('keydown',e=>{if(e.altKey||e.ctrlKey||e.metaKey||['SELECT','AUDIO'].includes(e.target.tagName))return;if(e.key==='ArrowRight')$('forward').click();if(e.key==='ArrowLeft')$('back').click()})
+render(location.hash.slice(1)||'S022')
+</script></body></html>

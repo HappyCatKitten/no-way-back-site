@@ -1,13 +1,41 @@
-S044A — User-selected high diagonal entrance frame: she crosses her tucked-away apartment threshold in the teal market dress. Her anatomical RIGHT hand holds the already-open door handle; her anatomical LEFT holds the rigid clear-lid processor box beside her thigh. Forward weight and the trailing boot give the hurried arrival, with the rest of the apartment concealed.
+S044A    01:52.550 – 01:53.350    Race to the arcade
+
+The short trip home, costume change and run work if the case and the transition to the racer remain clear.
+
+She walks through the apartment door with the same unpowered case on her right. Cut across the handle.
+
+High wide from inside. Reboard the hand positions to match S038 and S044B. Left hand on the door, right hand on the case.
+
+Into S044B · Place it flat on the workbench and release the right fingers. Leave it there. Cut over the change into the plum top and teal skirt.
+
+CHECK    The case stays home. Confirm the purple top and teal skirt survive the entire evening.
+
+AUDIO    Soundtrack only. No lip sync. 01:52.740–01:55.800 “You only wanted me halfway”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Case in her right hand, entirely unpowered. Fan stationary.
+She walks through the apartment door with the same unpowered case on her right. Cut across the handle.
+High wide from inside. Reboard the hand positions to match S038 and S044B. Left hand on the door, right hand on the case.
+Correct the old still. Handle on the right.
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 01:52.740–01:55.800 “You only wanted me halfway”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s044a-source-match-r57.png — Approved high-angle entrance composition and left-hand case.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Original adult face.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original mid-back hair.
-outputs/storyboard-ai-edit/revisions/r18/elevator-wrap-dress-reference.png — Market wardrobe only.
-outputs/storyboard-ai-edit/assets/s044b-source-match-r57.png — Same rigid processor case and dark home grade; no apartment floor-plan invention.
+assets/s044a-source-match-r57.png    Room and clothes only. Reboard with the case in her right hand before generation.
+references/locked-characters/01-heroine-face.png    Original adult face.
+references/locked-characters/02-heroine-profile-hair.png    Original mid-back hair.
+revisions/r18/elevator-wrap-dress-reference.png    Market wardrobe only.
+assets/s044b-source-match-r57.png    Same rigid processor case and dark home grade; no apartment floor-plan invention.
 
-ARTWORK PROMPT
+OPENING
+Open S044A in the approved design. Case in her right hand, entirely unpowered. Fan stationary. She walks through the apartment door with the same unpowered case on her right. High wide from inside. Reboard the hand positions to match S038 and S044B. Left hand on the door, right hand on the case.
+
+EXIT
+She walks through the apartment door with the same unpowered case on her right. Cut across the handle. Preserve the same face, costume and scale through the last frame. High wide from inside. Reboard the hand positions to match S038 and S044B. Left hand on the door, right hand on the case.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S044A.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +45,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): User-selected high diagonal entrance frame: she crosses her tucked-away apartment threshold in the teal market dress. Her anatomical RIGHT hand holds the already-open door handle; her anatomical LEFT holds the rigid clear-lid processor box beside her thigh. Forward weight and the trailing boot give the hurried arrival, with the rest of the apartment concealed.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Use the approved user-supplied entrance composition and identity. First instant: Door already open; she crosses the sill with LEFT-hand case and RIGHT fingertips still on the handle. Dark-teal short asymmetric wrap dress over sheer black high-neck long-sleeve mesh, silver side buckle, black block-heel ankle boots and gold hoops. Original adult identity, mid-back chestnut hair and slim legs. Rigid clear-lid processor case in anatomical LEFT hand until released onto the bench. No purse or head contacts. Small tucked-away entry alcove only: weathered indigo-charcoal inward-opening metal door, aged plaster and narrow corridor glimpse. Camera inside, door behind at picture-left, travel diagonal deeper towards picture-right. Do not expose or relocate sofa, windows, kitchen, bench or shelves in the entry shot. User-selected S044A carries the case in anatomical LEFT and uses RIGHT on the door. In the omitted entry-to-bench walk she transfers the case to RIGHT before S044B. No hand transfer needs to fit inside the0.800s entrance; S044B artwork and right-hand placement remain unchanged. No captions or new room layout.
-
-ANIMATION BRIEF
-One continuous0.800s selected threshold action plus handles. Start: Door already open; she crosses the sill with LEFT-hand case and RIGHT fingertips still on the handle. Action: She releases the handle with RIGHT, clears the threshold in one quick step and carries the case deeper inside in LEFT. End: She continues towards the offscreen bench with LEFT-hand case; the travel cut omits the later transfer to RIGHT. Camera: High35mm interior three-quarter: brief small lateral follow as she strides from threshold towards picture-right. Foreground jamb supplies parallax; no full door-opening or room reveal. Acting: Forward hinge and grounded fast threshold step. LEFT hand grips the case at her left thigh; RIGHT hand releases the existing door handle as she advances. Hair follows momentum. No hand transfer or full door-opening performance inside this short shot. Keep approved face, hair, dress, case size, door geometry and dark illustrated grade. No extra cuts, speech, costume morph, hand swap or replacement soundtrack.
-
-STATUS
-Exact user-selected still exported960×540 without generative alteration; future video and first/end keyframes pending.

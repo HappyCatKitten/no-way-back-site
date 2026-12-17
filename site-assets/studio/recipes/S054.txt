@@ -1,13 +1,42 @@
-S054 — The Street Fighter II match finishes on the CRT: Ryu's victory pose, Ken down, controls and hands at the bottom. No goodbye wave or departure scene. Keep only the existing hands at the lower edge; no leather sleeve or newly exposed outfit in this tight crop.
+S054    02:18.500 – 02:21.200    One Street Fighter II cabinet
+
+The women stop in separate lanes by neighbouring machines. The cut jumps to a single panel and glowing silhouettes. The first study spread them too far apart at an oversized, isolated machine.
+
+Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.
+
+Match the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.
+
+Into S054B · Outside the same flat, reveal the heroine already at her bench in her sage outfit. One moving hand leads into the insert.
+
+CHECK    In the rear view their combined shoulders extend beyond the centre cabinet. Both neighbouring machines touch its sides. Check matching light, shoulder contact, buttons, skirt length and round. Reverse screen sides only on the shot from the CRT. The new studies obscure the blue stick. Use S052 to verify both control sets.
+
+AUDIO    Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Plum tee and metallic teal skirt. Friend in black palm top and denim shorts.
+Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides.
+Match the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.
+One continuous row of three slim uprights, touching at the sides. Left cyan space game, centre Street Fighter II, right violet driving game. The centre cabinet is narrower than both women together. Preserve the same compact proportions, lighting and single shared deck.
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 02:15.820–02:21.200 “And I move with you”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s054-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/revisions/r17/arcade-outfit-reference.png — Wardrobe only; retain original body proportions and slim legs.
-outputs/storyboard-ai-edit/assets/s050-source-match-r57.png — Female friend identity and palm-print outfit.
+assets/s054-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+revisions/r17/arcade-outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+assets/s050-source-match-r57.png    Original appearance and game reference only. Use R68 spacing and the three-machine row.
+revisions/r68/arcade.png    Proposed staging only. Check hands and match approved colours before use.
 
-ARTWORK PROMPT
+OPENING
+Open S054 in the approved design. Plum tee and metallic teal skirt. Friend in black palm top and denim shorts. Return behind their touching shoulders to the same round and narrow deck. Match the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.
+
+EXIT
+Return behind their touching shoulders to the same round and narrow deck. Her red side wins. Both stop tapping, then turn their heads and exchange a delighted look without separating. The adjacent machines stay flush against both sides. Preserve the same face, costume and scale through the last frame. Match the same tight rear two-shot with all three machines visible. Stay close enough to read the head turn.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S054.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -17,13 +46,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): The Street Fighter II match finishes on the CRT: Ryu's victory pose, Ken down, controls and hands at the bottom. No goodbye wave or departure scene. Keep only the existing hands at the lower edge; no leather sleeve or newly exposed outfit in this tight crop.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S054. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: CRT shows the final exchange, with hands just at the lower edge. Performance at that instant must permit: Hands relax on their own stations without extra celebratory gestures. Plum patterned short-sleeve rib top, teal pleated miniskirt, black belt/pouch, charcoal socks and platform Mary Janes. No case in arcade. Friend palm-print top/denim shorts. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Dark worn arcade surfaces, limited screen reflections, teal skirt retains material highlights without making everything glossy. Racing graphics remain retro inside a future cockpit. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Plum geometric top, teal pleated skirt, pouch, socks and platform Mary Janes. Case remains home. Friend wears palm-print top and denim shorts. Cabinet controls sit under the same screen facing both players.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 2.700 seconds of selected action, 16:9. Start: CRT shows the final exchange, with hands just at the lower edge. Action: Ryu's victory pose settles as the players' hands stop active inputs. End: The match is clearly finished. Performance: A small completed pleasure; no farewell performance needed. Hands relax on their own stations without extra celebratory gestures. Camera: Oblique CRT close-up, 65mm; slight approach then hold the result. Plum patterned short-sleeve rib top, teal pleated miniskirt, black belt/pouch, charcoal socks and platform Mary Janes. No case in arcade. Friend palm-print top/denim shorts. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

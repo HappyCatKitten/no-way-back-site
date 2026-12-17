@@ -1,14 +1,42 @@
-S061 — She launches away from the workbench towards the wardrobe at screen-right: knees slightly flexed, torso leaning forward, one hand releasing the desk and the free arm beginning an eager reach. One bare foot pushes off into the hurried first step; her excited smile persists. Same sage outfit, READY module and room composition.
+S061    02:34.700 – 02:35.500    One trip and recovery
+
+The angle changes during the fall near frame 3752. The prone close-up cuts to an already crouching body at 3791, hiding the knee tuck.
+
+Single wide view, desk left, wardrobe right, existing caster beside the rug. She takes one ordinary step diagonally right. The trailing foot catches. No run or launch.
+
+Wide from the desk side. Hold this axis until both hands are on the rug.
+
+Into S061B · Continue in that wide without an internal cut. Her hips keep moving, knees flex, both palms meet the clear rug and elbows bend. Chest settles only after hands. Do not reset the stumble.
+
+CHECK    Review the full action at quarter speed without cutting out the landing or the transfer of weight. No dive, bounce or reset.
+
+AUDIO    Soundtrack only. No lip sync. Instrumental or breath
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Match the approved clothing, props and room layout.
+Single wide view, desk left, wardrobe right, existing caster beside the rug. She takes one ordinary step diagonally right. The trailing foot catches. No run or launch.
+Wide from the desk side. Hold this axis until both hands are on the rug.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · Instrumental or breath
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s061-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/revisions/home-build-r20/outfit-reference.png — Wardrobe only; retain original body proportions and slim legs.
-outputs/storyboard-ai-edit/assets/s024-source-match-r57.png — CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
-outputs/storyboard-ai-edit/assets/s015c-window-bench.jpg — Apartment architectural anchor; main bench parallel to city window, secondary desk inside.
+assets/s061-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+revisions/home-build-r20/outfit-reference.png    Wardrobe only; retain original body proportions and slim legs.
+assets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
+assets/s015c-window-bench.jpg    Apartment architectural anchor; main bench parallel to city window, secondary desk inside.
 
-ARTWORK PROMPT
+OPENING
+Open S061 in the approved design. Match the approved clothing, props and room layout. Single wide view, desk left, wardrobe right, existing caster beside the rug. Wide from the desk side. Hold this axis until both hands are on the rug.
+
+EXIT
+Single wide view, desk left, wardrobe right, existing caster beside the rug. She takes one ordinary step diagonally right. The trailing foot catches. No run or launch. Preserve the same face, costume and scale through the last frame. Wide from the desk side. Hold this axis until both hands are on the rug.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S061.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -18,13 +46,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): She launches away from the workbench towards the wardrobe at screen-right: knees slightly flexed, torso leaning forward, one hand releasing the desk and the free arm beginning an eager reach. One bare foot pushes off into the hurried first step; her excited smile persists. Same sage outfit, READY module and room composition.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S061. Representative still governs camera/light/room; identity and wardrobe references govern those roles only. Exact FIRST instant: She is already leaning forward at the desk, knees flexed, one hand bracing the edge and smile eager. Begin on the movement, not a fresh reaction. Forward weight and soft knees, natural push-off, free arm balancing and gaze towards the off-screen wardrobe; hair moves with the step. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Sage short utility playsuit with rolled sleeves, collar, pockets and drawstring over a visible peach scoop-neck tank; bare feet, gold hoops. No external temple contacts or wrist device worn during the rush, fall or recovery. For S061–S061D the approved S061 camera is the local spatial anchor: workbench at picture-left, ordinary desk chair immediately beside it, city window behind and neural chair farther back/right. She travels diagonally towards camera and picture-right onto the clear foreground rug. The fall and recovery happen on that same open rug, away from shelving. Stay on this camera side of the movement axis; no mirroring, doorway reverse, moved furniture or extended chair base. The wardrobe destination is off-screen right in the fall views, not behind her or directly in her fall path. Same dark workshop and cool contact light. The near-chair angle may see city glazing beyond; workbench close-ups looking inward do not. Do not depict later clip events yet. Remove baked shot labels and lyric overlays.
-
-ANIMATION BRIEF
-One continuous illustrated 16:9 shot, 0.800 seconds of selected natural-speed action. Start: She is already leaning forward at the desk, knees flexed, one hand bracing the edge and smile eager. Begin on the movement, not a fresh reaction. Action: She releases the desk and pushes into the first brisk diagonal step towards camera/right, passing the existing desk-chair base. End: Her lead foot moves onto the foreground rug while the trailing foot approaches the nearby caster; she is still upright enough for the next loss of balance. Performance: Unrestrained eagerness, confident and impatient to change; no anticipation of an accident. Forward weight and soft knees, natural push-off, free arm balancing and gaze towards the off-screen wardrobe; hair moves with the step. Camera: Low three-quarter side medium-wide, 50mm suggestion; respond briefly to the desk-braced rise and diagonal forward/right first step, then hold the established axis. No slow motion. Sage short utility playsuit with rolled sleeves, collar, pockets and drawstring over a visible peach scoop-neck tank; bare feet, gold hoops. No external temple contacts or wrist device worn during the rush, fall or recovery. For S061–S061D the approved S061 camera is the local spatial anchor: workbench at picture-left, ordinary desk chair immediately beside it, city window behind and neural chair farther back/right. She travels diagonally towards camera and picture-right onto the clear foreground rug. The fall and recovery happen on that same open rug, away from shelving. Stay on this camera side of the movement axis; no mirroring, doorway reverse, moved furniture or extended chair base. The wardrobe destination is off-screen right in the fall views, not behind her or directly in her fall path. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. No new cuts, new props, replacement music, dialogue or added impact effect. No comic marks or exaggerated slapstick; keep physical contact believable.
-
-STATUS
-Representative storyboard artwork selected; production first/end keyframes and motion clips not generated.

@@ -1,14 +1,44 @@
-S039 — Her face is held on the left as she meets his familiar look; his profile is softly blurred at the right edge. The mesh collar and teal neckline continue the outfit, while her right hand and case remain below the crop.
+S039    01:39.550 – 01:42.250    An awkward lift ride
+
+The shoulder insert becomes a lean. The exchange in the mirror barely reads, and the case looks powered.
+
+She answers with a tiny movement of her lips and one courteous, decisive nod. She turns her gaze back towards the doors. No fond lean or invitation.
+
+Tight portrait, 85mm; hold near-eye focus with his profile soft.
+
+Into S040 · Rear cabin view, ex left and woman right. Doors open on amber light. He alone takes a step across the sill with his bag. Her boots and case stay well behind the stripe.
+
+CHECK    Watch on mute. The exchange must read without romance, a sung line, a shoulder rest or an active fan.
+
+AUDIO    Soundtrack only. No lip sync. 01:39.620–01:41.820 “I know that look of yours”
+01:41.880–01:45.000 “We both know how this ended”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Case in her right hand, entirely unpowered. Fan stationary.
+She answers with a tiny movement of her lips and one courteous, decisive nod. She turns her gaze back towards the doors. No fond lean or invitation.
+Tight portrait, 85mm; hold near-eye focus with his profile soft.
+Former partners with separate personal space. She is self-assured and has moved on.
+Only an indistinct conversational mouth movement. No audible dialogue, no miming the lyric.
+Off-camera song cue only · 01:39.620–01:41.820 “I know that look of yours”
+01:41.880–01:45.000 “We both know how this ended”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s039-source-match-r57.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/references/locked-characters/04-couple-rear-and-boyfriend.png — Original ex identity and body proportions; not the beanie friend.
-outputs/storyboard-ai-edit/revisions/r18/elevator-wrap-dress-reference.png — Wardrobe only; retain original body proportions and slim legs.
-outputs/storyboard-ai-edit/assets/s024-source-match-r57.png — CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
+assets/s039-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+references/locked-characters/04-couple-rear-and-boyfriend.png    Original ex identity and body proportions; not the beanie friend.
+revisions/r18/elevator-wrap-dress-reference.png    Wardrobe only; retain original body proportions and slim legs.
+assets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
 
-ARTWORK PROMPT
+OPENING
+Open S039 in the approved design. Case in her right hand, entirely unpowered. Fan stationary. She answers with a tiny movement of her lips and one courteous, decisive nod. Tight portrait, 85mm; hold near-eye focus with his profile soft.
+
+EXIT
+She answers with a tiny movement of her lips and one courteous, decisive nod. She turns her gaze back towards the doors. No fond lean or invitation. Preserve the same face, costume and scale through the last frame. Tight portrait, 85mm; hold near-eye focus with his profile soft.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S039.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -18,13 +48,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Her face is held on the left as she meets his familiar look; his profile is softly blurred at the right edge. The mesh collar and teal neckline continue the outfit, while her right hand and case remain below the crop.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S039. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: Her face is left, his blurred profile at the right edge; she already meets his look. Performance at that instant must permit: A small exhale and released jaw, eyes steady; no disdainful smirk or sudden grin. Same teal wrap dress/mesh/ankle boots as market; rigid module case always anatomical RIGHT. Ex: original charcoal collared jacket/black tee, right-hand fabric duffel. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Cool brushed steel cabin, warm landing practicals, subdued reflections with exactly one of each person. No invented crowd or mirrored duplicate ex. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Door south, rear cabin north. She occupies west side, he east. Screen sides change only when camera reverses: inside-looking-out S034/S040 woman right; door-side frontal shots woman left. Both bags remain anatomical right hands.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 2.700 seconds of selected action, 16:9. Start: Her face is left, his blurred profile at the right edge; she already meets his look. Action: Her expression softens with recognition, then settles into a small firm decision; gaze begins returning to the doors. End: She is composed and facing the journey ahead. Performance: She remembers what happened and will not reopen it. A small exhale and released jaw, eyes steady; no disdainful smirk or sudden grin. Camera: Tight portrait, 85mm; hold near-eye focus with his profile soft. Same teal wrap dress/mesh/ankle boots as market; rigid module case always anatomical RIGHT. Ex: original charcoal collared jacket/black tee, right-hand fabric duffel. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.
-
-STATUS
-Brief complete; production keyframes and video not generated in this editorial pass.

@@ -1,9 +1,37 @@
-S007C — Brief delicate hand insert gripping cushion by her knee, original outfit partially visible. A hard, decisive cut at exactly00:19.50. The small bodily action reads strongly in close framing; do not illustrate keys.
+S007C    00:19.500 – 00:21.900    Sit once, then walk
+
+She is already lowering herself by the end of the exterior, then upright again inside. The kitchen wide opens with her almost at the doorway.
+
+The fingers squeeze the cushion once on the vocal, compressing its surface. Keep the elbow tied to her seated position.
+
+Low tight detail with believable hand/foot scale. Lock off; let contact, weight and fabric movement carry the image.
+
+Into S011 · One tear on a lowered gaze. She blinks and looks towards the kitchen, then lifts her chin to initiate the rise.
+
+CHECK    Track her hips across the sit and her feet around the table. No repeated sit, sprint or jump to the doorway.
+
+AUDIO    Soundtrack only. No lip sync. 00:20.060–00:22.800 “You left your keys on the table”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Match the approved clothing, props and room layout.
+The fingers squeeze the cushion once on the vocal, compressing its surface. Keep the elbow tied to her seated position.
+Low tight detail with believable hand/foot scale. Lock off; let contact, weight and fabric movement carry the image.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 00:20.060–00:22.800 “You left your keys on the table”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s007c-source-match-r57.png — Exact approved representative panel and composition; it may depict a later instant than the first frame.
+assets/s007c-source-match-r57.png    Exact approved representative panel and composition; it may depict a later instant than the first frame.
 
-ARTWORK PROMPT
+OPENING
+Open S007C in the approved design. Match the approved clothing, props and room layout. The fingers squeeze the cushion once on the vocal, compressing its surface. Low tight detail with believable hand/foot scale. Lock off; let contact, weight and fabric movement carry the image.
+
+EXIT
+The fingers squeeze the cushion once on the vocal, compressing its surface. Keep the elbow tied to her seated position. Preserve the same face, costume and scale through the last frame. Low tight detail with believable hand/foot scale. Lock off; let contact, weight and fabric movement carry the image.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S007C.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -13,13 +41,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): Brief delicate hand insert gripping cushion by her knee, original outfit partially visible. A hard, decisive cut at exactly00:19.50. The small bodily action reads strongly in close framing; do not illustrate keys.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-One clean960×54016:9 first frame for S007C. Retain referenced composition, original adult identity, mid-back hair, slim legs, wardrobe and dark grade. First instant: Her fingers rest against the dark cushion seam, jeans visible beside them. May 2074: cropped white scoop-neck tank, high-waisted light-wash jeans, slim dark belt, gold hoops, bare feet. No leather jacket. Original adult face and mid-back chestnut hair, slim legs and slender hands. One fixed apartment: charcoal sofa under palm/city print, orange cushion at her left seat and pale cushions at the empty end, coffee table before it, bookcase/lamp/plant fixed, rear-right kitchen route. City glazing remains weathered rectangular horizontal sliding sashes. Never move furniture or mirror the room to accommodate a camera. No captions/slates; physical book/date/sign stays.
-
-ANIMATION BRIEF
-One continuous illustrated source clip for S007C; 2.400s selected action,16:9, plus handles. Start: Her fingers rest against the dark cushion seam, jeans visible beside them. Action: At the 19.500 beat/vocal entrance she tightens that grip once; fabric compresses under normal-sized fingers. End: Grip holds briefly; cut directly to the eye as one tear releases, without an intermediate face reaction. Acting: Small bodily action carries the feeling: pressure shows held tension, a push transfers weight into the next action. Camera: Low tight detail with believable hand/foot scale. Lock off; let contact, weight and fabric movement carry the image. May 2074: cropped white scoop-neck tank, high-waisted light-wash jeans, slim dark belt, gold hoops, bare feet. No leather jacket. Original adult face and mid-back chestnut hair, slim legs and slender hands. One fixed apartment: charcoal sofa under palm/city print, orange cushion at her left seat and pale cushions at the empty end, coffee table before it, bookcase/lamp/plant fixed, rear-right kitchen route. City glazing remains weathered rectangular horizontal sliding sashes. Never move furniture or mirror the room to accommodate a camera. Fast connecting travel, attentive inspection can pause. Keep prop states, scale and identity stable. No internal extra cuts, speech, lip-sync or replacement soundtrack.
-
-STATUS
-Individual960×540 representative artwork reviewed; animation-stage first/end frames and video not generated.

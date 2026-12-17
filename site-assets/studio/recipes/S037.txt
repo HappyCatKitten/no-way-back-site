@@ -1,23 +1,41 @@
-S037 — Over her near shoulder, the cabin mirror shows one front-facing woman on the left and her ex on the right. His reflected gaze turns toward her as he admits he nearly called. The near shoulder has the same black mesh sleeve and teal strap. His reflected gaze retains its bearing toward her, with soft slightly raised brows, warmer eyes and the same barely emerging closed-mouth smile as approved S034. Her upright posture and attentive eyes stay as authored. Preserve existing blocking and any already-authored slight shoulder relaxation; no added gestures or broad smile.
+S037    01:35.750 – 01:38.450    An awkward lift ride
+
+The shoulder insert becomes a lean. The exchange in the mirror barely reads, and the case looks powered.
+
+At 01:35.750 he turns slightly and mutters a short, indistinct thought under his breath. Two or three small jaw movements, then stop. She meets his reflected look. Do not copy the song words or add audible speech.
+
+Keep both reflected faces in focus. No duplicate mouths or competing face reflections.
+
+Into S038 · Her right fingers tighten once on the handle. Lock the unpowered fan blades to the housing, dark LEDs, no cable, glow or rotational blur. Hold the same blade orientation through the insert.
+
+CHECK    Watch on mute. The exchange must read without romance, a sung line, a shoulder rest or an active fan.
+
+AUDIO    Soundtrack only. No lip sync. 01:35.750–01:38.070 “You say you nearly called”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Case in her right hand, entirely unpowered. Fan stationary.
+At 01:35.750 he turns slightly and mutters a short, indistinct thought under his breath. Two or three small jaw movements, then stop. She meets his reflected look. Do not copy the song words or add audible speech.
+Keep both reflected faces in focus. No duplicate mouths or competing face reflections.
+Former partners with separate personal space. She is self-assured and has moved on.
+Only an indistinct conversational mouth movement. No audible dialogue, no miming the lyric.
+Off-camera song cue only · 01:35.750–01:38.070 “You say you nearly called”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s037-ex-warmth-r64.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/references/locked-characters/04-couple-rear-and-boyfriend.png — Original ex identity and body proportions; not the beanie friend.
-outputs/storyboard-ai-edit/revisions/r18/elevator-wrap-dress-reference.png — Wardrobe only; retain original body proportions and slim legs.
-outputs/storyboard-ai-edit/assets/s024-source-match-r57.png — CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
-outputs/storyboard-ai-edit/assets/s034-ex-expression-r63.png — Approved ex expression only: quietly pleased and hiding a small smile; current shot governs identity, head angle, blocking, heroine and scene.
+assets/s037-ex-warmth-r64.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+references/locked-characters/04-couple-rear-and-boyfriend.png    Original ex identity and body proportions; not the beanie friend.
+revisions/r18/elevator-wrap-dress-reference.png    Wardrobe only; retain original body proportions and slim legs.
+assets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
+assets/s034-ex-expression-r63.png    Approved ex expression only: quietly pleased and hiding a small smile; current shot governs identity, head angle, blocking, heroine and scene.
 
-ARTWORK PROMPT
+OPENING
+Open S037 in the approved design. Case in her right hand, entirely unpowered. Fan stationary. At 01:35.750 he turns slightly and mutters a short, indistinct thought under his breath. Keep both reflected faces in focus. No duplicate mouths or competing face reflections.
+
+EXIT
+At 01:35.750 he turns slightly and mutters a short, indistinct thought under his breath. Two or three small jaw movements, then stop. She meets his reflected look. Do not copy the song words or add audible speech. Preserve the same face, costume and scale through the last frame. Keep both reflected faces in focus. No duplicate mouths or competing face reflections.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve. Image1 is the EDIT TARGET existing film still. Image2 (approved S034) is ONLY a reference for the man's understated quietly pleased facial expression; do not copy its framing, pose or background. Change only the man's eyebrows, eyelids and mouth expression in image1 to carry the same happiness he is keeping mostly to himself: softened slightly raised brows, warm attentive eyes along his EXISTING eyeline, and the smallest restrained closed-mouth smile, a subtle corner upturn. He is pleased to be near her but composed and tentative, not ecstatic, not smug, not depressed, not scowling; no toothy grin. Keep exact identity, facial proportions, nose/jaw and head angle from image1. Preserve all his hair/clothes/body/pose, and preserve the woman ENTIRELY including her exact face, expression, gaze, hair, costume, hands and body. Every other element, camera/crop, steel reflections, amber/indigo exposure, background and fine illustrated film style must stay closely matched to image1. No added dialogue, text, slate, relighting or recolour. This is a surgical facial-acting correction, not a remake. Native1672x941 landscape output. S037: edit ONLY the man's face on the RIGHT inside the existing MIRROR reflection. He looks toward her reflection with the same restrained warm small smile, continuing the approved S034 pleasure while tentatively admitting he nearly called. Keep the woman's reflected face and her soft foreground near shoulder/hair exactly as in image1. Keep exactly ONE reflected man and ONE reflected woman; do not alter the mirror geometry, framing, eyelines or body positions. His reflection must keep the same head bearing and features.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S037. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: Her near shoulder is soft; the mirror contains one woman and one man in the established positions. Performance at that instant must permit: His reflected gaze retains its bearing toward her, with soft slightly raised brows, warmer eyes and the same barely emerging closed-mouth smile as approved S034. Her upright posture and attentive eyes stay as authored. Preserve existing blocking and any already-authored slight shoulder relaxation; no added gestures or broad smile. Same teal wrap dress/mesh/ankle boots as market; rigid module case always anatomical RIGHT. Ex: original charcoal collared jacket/black tee, right-hand fabric duffel. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Cool brushed steel cabin, warm landing practicals, subdued reflections with exactly one of each person. No invented crowd or mirrored duplicate ex. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Door south, rear cabin north. She occupies west side, he east. Screen sides change only when camera reverses: inside-looking-out S034/S040 woman right; door-side frontal shots woman left. Both bags remain anatomical right hands. Facial direction: His reflected gaze retains its bearing toward her, with soft slightly raised brows, warmer eyes and the same barely emerging closed-mouth smile as approved S034. Her upright posture and attentive eyes stay as authored. Preserve existing blocking and any already-authored slight shoulder relaxation; no added gestures or broad smile.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 2.700 seconds of selected action, 16:9. Start: Her near shoulder is soft; the mirror contains one woman and one man in the established positions. Action: He looks towards her reflection, mouth making at most a small tentative movement; she meets that reflected look. End: He has offered the possibility of having called; she has heard it. Performance: His tentative admission is warm and privately hopeful: pleased to see her, trying to keep that pleasure understated. Her response remains recognition without encouragement. His reflected gaze retains its bearing toward her, with soft slightly raised brows, warmer eyes and the same barely emerging closed-mouth smile as approved S034. Her upright posture and attentive eyes stay as authored. Preserve existing blocking and any already-authored slight shoulder relaxation; no added gestures or broad smile. Camera: Mirror two-shot, 85mm; rack from near shoulder to reflected eyes once. Same teal wrap dress/mesh/ankle boots as market; rigid module case always anatomical RIGHT. Ex: original charcoal collared jacket/black tee, right-hand fabric duffel. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.  Facial direction: His reflected gaze retains its bearing toward her, with soft slightly raised brows, warmer eyes and the same barely emerging closed-mouth smile as approved S034. Her upright posture and attentive eyes stay as authored. Preserve existing blocking and any already-authored slight shoulder relaxation; no added gestures or broad smile.
-
-STATUS
-Native ex-expression corrected representative reviewed; same blocking/props/timing. First/end production frames and clips pending.

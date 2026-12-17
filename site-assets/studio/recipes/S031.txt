@@ -1,22 +1,40 @@
-S031 — She approaches her ex at the closed lift on the return from the market, carrying the rigid module case in her right hand. He turns in quiet recognition and holds his black duffel in his right hand. Her smile fades into a guarded neutral mouth. His brow furrow eases, eyebrows rise slightly, eyes open a little and lips part a fraction as recognition catches his breath; head/gaze stay directed toward her. Restrained surprise, no shock, scowl or broad smile. No invented audible dialogue.
+S031    01:20.640 – 01:23.440    An awkward lift ride
+
+The shoulder insert becomes a lean. The exchange in the mirror barely reads, and the case looks powered.
+
+She arrives at a walk with case in right hand. Her ex turns, she recognises him, then stops left of him with space between them.
+
+High oblique wide, 35mm; track past one foreground column and settle at recognition.
+
+Into S032 · Rear view. Woman left, ex right, his own bag at his side. He starts to speak, stops. She watches the indicator.
+
+CHECK    Watch on mute. The exchange must read without romance, a sung line, a shoulder rest or an active fan.
+
+AUDIO    Soundtrack only. No lip sync. 01:20.640–01:22.980 “You ask how long it’s been”
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Case in her right hand, entirely unpowered. Fan stationary.
+She arrives at a walk with case in right hand. Her ex turns, she recognises him, then stops left of him with space between them.
+High oblique wide, 35mm; track past one foreground column and settle at recognition.
+Former partners with separate personal space. She is self-assured and has moved on.
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · 01:20.640–01:22.980 “You ask how long it’s been”
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s031-ex-expression-r63.png — Representative composition and scene rendering; not automatically a production first frame.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original hair length and silhouette; ends mid-back, not waist.
-outputs/storyboard-ai-edit/references/locked-characters/04-couple-rear-and-boyfriend.png — Original ex identity and body proportions; not the beanie friend.
-outputs/storyboard-ai-edit/revisions/r18/elevator-wrap-dress-reference.png — Wardrobe only; retain original body proportions and slim legs.
-outputs/storyboard-ai-edit/assets/s024-source-match-r57.png — CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
+assets/s031-ex-expression-r63.png    Representative composition and scene rendering; not automatically a production first frame.
+references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
+references/locked-characters/04-couple-rear-and-boyfriend.png    Original ex identity and body proportions; not the beanie friend.
+revisions/r18/elevator-wrap-dress-reference.png    Wardrobe only; retain original body proportions and slim legs.
+assets/s024-source-match-r57.png    CORTEX ARRAY module design: compact stacked boards, three chips, cooler.
 
-ARTWORK PROMPT
+OPENING
+Open S031 in the approved design. Case in her right hand, entirely unpowered. Fan stationary. She arrives at a walk with case in right hand. High oblique wide, 35mm; track past one foreground column and settle at recognition.
+
+EXIT
+She arrives at a walk with case in right hand. Her ex turns, she recognises him, then stops left of him with space between them. Preserve the same face, costume and scale through the last frame. High oblique wide, 35mm; track past one foreground column and settle at recognition.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve. Surgical expression-only edit of this existing illustrated film frame. Change ONLY the adult man's eyebrows, eyelids and mouth expression, retaining his exact identity, facial proportions, nose/jaw, head angle, eyeline direction and tan skin tone. Preserve his black hair strand shapes, clothes, body, pose and bag. Preserve the WOMAN ENTIRELY: exact face, expression, hair, pose, body proportions, hands, dress, mesh and case. Every other scene element, elevator/lobby geography, camera/crop, amber/blue light, exposure and fine film illustration rendering must remain closely matched to the source. No new objects, dialogue, text or slate. No relighting, palette changes or added gloss. This is the same frame with a small readable change to his facial acting. S031: he has just unexpectedly recognized his ex approaching, and is a little surprised to see her. Ease his current angry/suspicious brow furrow; raise the eyebrows subtly, open the eyes slightly with attentive recognition, and let his mouth part just a fraction as his breath catches. Surprise is restrained and believable at this wide-shot scale. He is caught off guard, not scared, shocked, angry, sad or grinning. Keep the original gaze toward her and head position exactly. Retain native landscape1672x941.
-
-
-FIRST FRAME
-Create one clean 16:9 first frame for S031. Use the representative still for composition, camera height, environment and rendering; use the supplied identity/outfit references for those roles only. Exact first instant: She approaches the closed lift from screen-left, carrying the module case in her right hand; her ex waits to the right. Performance at that instant must permit: Her smile fades into a guarded neutral mouth. His brow furrow eases, eyebrows rise slightly, eyes open a little and lips part a fraction as recognition catches his breath; head/gaze stay directed toward her. Restrained surprise, no shock, scowl or broad smile. No invented audible dialogue. Same teal wrap dress/mesh/ankle boots as market; rigid module case always anatomical RIGHT. Ex: original charcoal collared jacket/black tee, right-hand fabric duffel. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Cool brushed steel cabin, warm landing practicals, subdued reflections with exactly one of each person. No invented crowd or mirrored duplicate ex. Do not depict later events from the clip yet. Remove baked shot labels and lyric overlays. Keep physical geography and props consistent: Door south, rear cabin north. She occupies west side, he east. Screen sides change only when camera reverses: inside-looking-out S034/S040 woman right; door-side frontal shots woman left. Both bags remain anatomical right hands. Facial direction: Her smile fades into a guarded neutral mouth. His brow furrow eases, eyebrows rise slightly, eyes open a little and lips part a fraction as recognition catches his breath; head/gaze stay directed toward her. Restrained surprise, no shock, scowl or broad smile. No invented audible dialogue.
-
-ANIMATION BRIEF
-One continuous illustrated shot, 2.800 seconds of selected action, 16:9. Start: She approaches the closed lift from screen-left, carrying the module case in her right hand; her ex waits to the right. Action: He notices her and turns his head; she slows when recognition lands, then takes the waiting position beside him. End: They face the doors with a small awkward gap. Performance: Her new energy is interrupted by recognition; he is caught a little off guard by unexpectedly seeing her, tentative and attentive rather than accusatory. Her smile fades into a guarded neutral mouth. His brow furrow eases, eyebrows rise slightly, eyes open a little and lips part a fraction as recognition catches his breath; head/gaze stay directed toward her. Restrained surprise, no shock, scowl or broad smile. No invented audible dialogue. Camera: High oblique wide, 35mm; track past one foreground column and settle at recognition. Same teal wrap dress/mesh/ankle boots as market; rigid module case always anatomical RIGHT. Ex: original charcoal collared jacket/black tee, right-hand fabric duffel. Keep identity, hands, costume, prop geometry and background stable; no extra cuts or new story events. No added speech, lip-sync or soundtrack; edit against the unchanged master.  Facial direction: Her smile fades into a guarded neutral mouth. His brow furrow eases, eyebrows rise slightly, eyes open a little and lips part a fraction as recognition catches his breath; head/gaze stay directed toward her. Restrained surprise, no shock, scowl or broad smile. No invented audible dialogue.
-
-STATUS
-Native ex-expression corrected representative reviewed; same blocking/props/timing. First/end production frames and clips pending.

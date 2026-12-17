@@ -1,15 +1,43 @@
-S061D — A wider, slightly higher three-quarter view shows her whole body midway through getting up on the same foreground rug. Her anatomical-left knee is tucked under her hips and left palm supports the rug; her anatomical-right sole plants ahead while her right hand braces that thigh. Torso lifts, slim legs flex naturally and her gaze turns eagerly towards the wardrobe off-screen right. A small amused smile carries over from the audience glance. Desk and caster chair remain left, city window behind and neural recliner back-right; the wider frame leaves room above her to finish standing.
+S061D    02:37.950 – 02:39.750    One trip and recovery
+
+The angle changes during the fall near frame 3752. The prone close-up cuts to an already crouching body at 3791, hiding the knee tuck.
+
+Pick up that knee in motion. Plant the right sole, transfer weight from both palms through the knee to the foot, stand once and walk right. No jump from prone to crouched.
+
+Widen on that knee movement to show the planted right sole, weight transfer and rise.
+
+Into S062 · At the wardrobe the right hand lifts one hanger. Cut on the raised garment for the wardrobe change.
+
+CHECK    Review the full action at quarter speed without cutting out the landing or the transfer of weight. No dive, bounce or reset.
+
+AUDIO    Soundtrack only. No lip sync. Instrumental or breath
+
+PROMPT
+Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
+Match the approved clothing, props and room layout.
+Pick up that knee in motion. Plant the right sole, transfer weight from both palms through the knee to the foot, stand once and walk right. No jump from prone to crouched.
+Widen on that knee movement to show the planted right sole, weight transfer and rise.
+
+No on-camera singing. Keep mouth movements natural.
+Off-camera song cue only · Instrumental or breath
+Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-outputs/storyboard-ai-edit/assets/s061d-source-match-r57.png — Selected representative moment/camera; adjust to the explicitly specified earlier first instant, not a completed action.
-outputs/storyboard-ai-edit/assets/s061-source-match-r57.png — Strict local room and movement-axis anchor: bench left, neural chair back-right, movement toward foreground/right onto open rug. Do not copy earlier rejected wardrobe-facing room.
-outputs/storyboard-ai-edit/references/locked-characters/01-heroine-face.png — Mandatory original adult heroine identity.
-outputs/storyboard-ai-edit/references/locked-characters/02-heroine-profile-hair.png — Original grouped chestnut hair, ending mid-back.
-outputs/storyboard-ai-edit/revisions/home-build-r20/outfit-reference.png — Sage outfit/peach tank only; preserve slim adult body.
-outputs/storyboard-ai-edit/assets/s061c-floor-r39.png — Exact landed orientation and palm/rug contact at recovery entry; begin low before planted-foot middle pose.
-outputs/storyboard-ai-edit/assets/s061c-source-match-r57.png — User-selected preceding face/body/lighting authority; no pose mirroring.
+assets/s061d-source-match-r57.png    Selected representative moment/camera; adjust to the explicitly specified earlier first instant, not a completed action.
+assets/s061-source-match-r57.png    Strict local room and movement-axis anchor: bench left, neural chair back-right, movement toward foreground/right onto open rug. Do not copy earlier rejected wardrobe-facing room.
+references/locked-characters/01-heroine-face.png    Mandatory original adult heroine identity.
+references/locked-characters/02-heroine-profile-hair.png    Original grouped chestnut hair, ending mid-back.
+revisions/home-build-r20/outfit-reference.png    Sage outfit/peach tank only; preserve slim adult body.
+assets/s061c-floor-r39.png    Exact landed orientation and palm/rug contact at recovery entry; begin low before planted-foot middle pose.
+assets/s061c-source-match-r57.png    User-selected preceding face/body/lighting authority; no pose mirroring.
 
-ARTWORK PROMPT
+OPENING
+Open S061D in the approved design. Match the approved clothing, props and room layout. Pick up that knee in motion. Widen on that knee movement to show the planted right sole, weight transfer and rise.
+
+EXIT
+Pick up that knee in motion. Plant the right sole, transfer weight from both palms through the knee to the foot, stand once and walk right. No jump from prone to crouched. Preserve the same face, costume and scale through the last frame. Widen on that knee movement to show the planted right sole, weight transfer and rise.
+
+ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.
 Asset: native 1672×941 full-frame storyboard image S061D.
 Input 1 is the exact EDIT TARGET and the ONLY reference. Replicate it extremely conservatively at 1672×941, without crop, zoom, letterbox, camera shift or resampling a smaller generated image.
@@ -19,13 +47,3 @@ No detail enhancement/beautification or HDR. No extra skin gloss, copper hair hi
 Preserve exact normalized subject scale, positions, pose, expression, mouth/eyes/gaze, face identity, body proportions/slim legs, hair silhouette/length/grouped curls, hands, clothes/jewellery, held props and hand, architecture/furniture/window geometry and opening state, light positions, material textures, perspective, background landmarks, depth of field and effects. Do not restage, redesign, mirror or change any story beat. Where no person appears, do not add one.
 Existing scene context (retain exactly, no new action): A wider, slightly higher three-quarter view shows her whole body midway through getting up on the same foreground rug. Her anatomical-left knee is tucked under her hips and left palm supports the rug; her anatomical-right sole plants ahead while her right hand braces that thigh. Torso lifts, slim legs flex naturally and her gaze turns eagerly towards the wardrobe off-screen right. A small amused smile carries over from the audience glance. Desk and caster chair remain left, city window behind and neural recliner back-right; the wider frame leaves room above her to finish standing.
 Literal copying of the source matters more than artistic interpretation. Original image alone is the exposure and skin colour authority, never the previous brighter remake.
-
-
-FIRST FRAME
-Create one clean native 16:9 first frame for S061D. Exact entry: Match S061C palm pressure: she is still low on the same rug, left knee beginning to tuck underneath, right foot about to plant; the lens glance has ended and attention is off-screen right. Wider three-quarter recovery view from about one metre high, same foreground side of the movement axis. 50–55 mm normal perspective suggestion; avoid near-thigh enlargement. Original adult heroine: brown almond eyes, original face/brow/jaw from locked crops, chestnut swept fringe and grouped loose curls ending mid-back above the waistband; no extra-long cascading hair or tiny red ringlets. Gold hoops. Slim naturally tapered legs with curvier hips/bum; preserve adult anatomy and slender hands. Outfit references govern clothes, not body redesign. Original drawn style, deep indigo/charcoal shadows, restrained amber and selective coloured rims. Sage short utility playsuit with rolled sleeves, collar, pockets and drawstring over a visible peach scoop-neck tank; bare feet, gold hoops. No external temple contacts or wrist device worn during the rush, fall or recovery. Same forward/right fall axis: head and shoulders landed near camera/right, legs trailed back-left towards the ordinary desk chair. Workbench and caster chair stay picture-left, city window behind, neural recliner back-right. Camera may move back and slightly around the head on this same foreground side; never mirror the room or reverse the body path. Recovery stays on the open foreground rug, away from furniture. Wardrobe is off-screen right. Keep identical adult body scale and proportions through the rise: slim naturally tapered legs, curvier hips, slender hands and normal feet. A wider view changes framing, not physical size. Match the selected S061C option01: fine illustrated cel drawing, warm-brown readable skin, chestnut curls, indigo-charcoal room depth, local amber practical lamps and cool blue/violet city. Preserve scene exposure; no new global brightness/saturation pass. Clean artwork has no shot-number slate. No later action yet; no shot labels.
-
-ANIMATION BRIEF
-One continuous illustrated16:9 shot, 1.800s selected natural-speed action. Start: Match S061C palm pressure: she is still low on the same rug, left knee beginning to tuck underneath, right foot about to plant; the lens glance has ended and attention is off-screen right. Action: Press up, tuck left knee under hips, plant right sole, transfer weight from left palm/knee to right foot and rise briskly to full standing. Release her left hand from the rug and begin one purposeful step right. End: Fully upright and balanced, normal adult scale unchanged, hands free and first quick wardrobe-directed step beginning. Only then omit the remaining walk. Performance: An amused flicker becomes impatient enthusiasm again; the stumble has barely delayed her. Real support through left palm/knee and right planted sole, with natural knee/hip flexion and slender limbs. Torso comes upright without a sudden size change, hair settles naturally, shoulders regain energetic forward intent and eyes stay on the wardrobe. No oversized near thigh, stiff kneeling pose or renewed fall. Camera: Start farther back than the S061C close-up, with the entire recovery body, planted foot, supporting palm and headroom visible. Hold the normal lens and fixed room geometry; use only a small upward tilt or pedestal as she reaches full standing. No perspective zoom, orbit, body scaling or furniture movement. Sage short utility playsuit with rolled sleeves, collar, pockets and drawstring over a visible peach scoop-neck tank; bare feet, gold hoops. No external temple contacts or wrist device worn during the rush, fall or recovery. Same forward/right fall axis: head and shoulders landed near camera/right, legs trailed back-left towards the ordinary desk chair. Workbench and caster chair stay picture-left, city window behind, neural recliner back-right. Camera may move back and slightly around the head on this same foreground side; never mirror the room or reverse the body path. Recovery stays on the open foreground rug, away from furniture. Wardrobe is off-screen right. Keep identical adult body scale and proportions through the rise: slim naturally tapered legs, curvier hips, slender hands and normal feet. A wider view changes framing, not physical size. Match the selected S061C option01: fine illustrated cel drawing, warm-brown readable skin, chestnut curls, indigo-charcoal room depth, local amber practical lamps and cool blue/violet city. Preserve scene exposure; no new global brightness/saturation pass. Clean artwork has no shot-number slate. Use unchanged master audio; no new dialogue, speech bubble, impact effect or cut inside the recovery.
-
-STATUS
-Representative storyboard artwork selected; production first/end keyframes and motion clips not generated.
