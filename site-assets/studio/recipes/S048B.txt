@@ -8,7 +8,7 @@ Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains 
 
 Into S049 · Continue the same turn up and right. Reveal the friend’s face in the same frame, looking down and left. They catch each other’s eyes before the heroine smiles.
 
-CHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.
+CHECK    The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away. Compare both profiles to the cast sheets. Keep softly rounded noses and full jawlines.
 
 AUDIO    Soundtrack only. No lip sync. 02:00.230–02:04.110 “You should have said it then”
 
@@ -20,7 +20,7 @@ Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains 
 
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:00.230–02:04.110 “You should have said it then”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Keep a softly rounded nose tip and natural chin as on the portraits, even in profile. Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
 assets/s048b-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
@@ -28,6 +28,7 @@ references/locked-characters/01-heroine-face.png    Mandatory original heroine i
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
 ../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
+../../site-assets/studio/arcade-friend-character-sheet-v2.png    Adult face and proportions only. Match the rounded nose, jaw, hair and eyes.
 
 OPENING
 Open S048B in the approved design. Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. The friend reaches from screen-right and taps the shoulder nearest her once. Rear oblique shoulder close-up, 85mm; focus stays on contact, lettering remains background context.

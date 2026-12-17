@@ -46,6 +46,12 @@ for(const id of ['S051','S051B','S051C','S052','S053','S054']){
  const shot=p.shots.find(s=>s.id===id)
  assert(shot.prompt.includes('one standard cabinet width'))
  assert(shot.references.includes('revisions/r68/approach.png'))
+ assert.equal(shot.inputImages[0],'revisions/r68/approach.png')
+ assert(!shot.inputImages.includes(d.shots.find(x=>x.id==='S051C').image))
+ if(id==='S051C'||id==='S052'){
+  assert.equal(shot.inputImages[1],'revisions/r68/arcade.png')
+  assert(shot.camera.includes('both marquees absolutely fixed'))
+ }
 }
 for(const q of p.shots.filter(s=>s.start>=168.95)){
  const stage=!!q.guide||['S095','S095B'].includes(q.id)

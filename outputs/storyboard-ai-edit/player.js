@@ -61,7 +61,7 @@ function render(i){if(i===index)return;index=i;const s=data.shots[i];$('frame').
  $('issue').textContent=r.observed;
  $('openReview').href='review.html#'+s.id;
  $('studyCard').hidden=!r.study;
- if(r.study)$('studyImg').src=r.study+'?rev=r68c';
+ if(r.study)$('studyImg').src=r.study+'?rev=r68d';
  $('editAction').value=s.description;$('editMovement').value=s.movement;$('editAngle').value=s.angle;$('editNotes').value=s.notes||'';$('imageInput').value='';$('previous').disabled=i===0;$('next').disabled=i===data.shots.length-1;const overrides=Object.keys(s.userOverrides||{}).filter(x=>x!=='notes');$('overrideNotice').hidden=!overrides.length;$('overrideNotice').textContent='Preserved local overrides: '+overrides.join(', ')+'. The ten-category authored brief remains available below; exported packets include both for reconciliation before generation.';document.querySelectorAll('[data-shot]').forEach(el=>el.classList.toggle('active',el.dataset.shot===s.id));document.querySelectorAll('.segment').forEach(el=>el.classList.toggle('active',el.dataset.scene===s.section));const thumb=$('strip').querySelector('[data-shot="'+s.id+'"]');if(thumb)$('strip').scrollLeft=thumb.offsetLeft-$('strip').offsetLeft-$('strip').clientWidth/2+57;}
 // Timeline-driven opacity keeps transitions deterministic when paused, sought or looped.
 function updateFade(t){

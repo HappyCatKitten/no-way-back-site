@@ -46,7 +46,7 @@ const match=sheet=>'Use the '+(sheet===silver?'silver popstar':'barefoot blue-dr
 const stageFace=face.replace('gold hoops','stage jewellery')
 const casting=sheet=>studio.cast.find(c=>castPath(c.path.split('/').at(-1))===sheet)
 for(const f of [blue,silver,arcade])assert.equal(createHash('sha256').update(fs.readFileSync(f)).digest('hex'),casting(f).sha256)
-const layout='Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.'
+const layout='Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. The approach frame is the size reference. Every view uses the same compact proportions, including the control insert. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.'
 const stall='The taller man stays on the work side of the bench, right of frame. She approaches the open end from the aisle at left. Preserve his glasses, beanie, dark hoodie, greying beard, amber task light, scope and parts drawers.'
 const world='Navy slip dress, gold hoops, bare feet, crystal anklet on the left ankle. Use the same adult heroine throughout.'
 const stage='One adult vocalist in a silver sequin dress and crystal earrings at a fixed black stand microphone. Empty theatre with amber arches. Mic below her visible lips.'
@@ -79,7 +79,7 @@ for(const [i,s] of shots.entries()){
  const study=studies[key]?'revisions/r68/'+studies[key]+'.png':null
  const pack=[...new Map(p['9_generation'].referencePack.map(r=>[r.path,r])).values()]
  if(key==='044A')pack[0].role='Room and clothes only. Reboard with the case in her right hand before generation.'
- if(study)pack.push({path:study,role:({'022':'End of wave behind his bench.','023':'Entry at the open corner before contact.','051C':'Use for actual cabinet scale, path and skirt length.','052':'Keep the same cabinet scale at shoulder height. Cut to the approved controls.'})[key]+' Proposed study.'})
+ if(study)pack.push({path:study,role:({'022':'End of wave behind his bench.','023':'Entry at the open corner before contact.','051C':'Approved master for cabinet width, room, path and skirt length.','052':'Same camera and background as the approach. Hold the arrival before cutting to the controls.'})[key]+(key==='051C'?'':' Proposed study.')})
  const addRef=(path,role)=>{if(!pack.some(r=>r.path===path))pack.push({path,role})}
  if(sheet){
   if(sheet===arcade){
@@ -95,7 +95,22 @@ for(const [i,s] of shots.entries()){
  if(['051','051B','053','054'].includes(key))addRef('revisions/r68/approach.png','Keep one standard cabinet width. Follow this reference for the two adjacent machines.')
  if(v)for(const path of v.refs)if(!pack.some(r=>r.path===path))pack.push({path,role:'Same vocal take and identity.'})
  for(const ref of pack)assert(fs.existsSync(ref.path),ref.path)
- const inputs=v?v.refs:sheet?[...new Set([...(study?[study]:[]),s.image,sheet,...(performer?identity:[])])]:[]
+ const master='revisions/r68/approach.png',arrival='revisions/r68/arcade.png'
+ const arcadePair=key==='051C'||key==='052'
+ const game=['051','051B','051C','052','053','054'].includes(key)
+ const inputs=arcadePair?[master,arrival,sheet,...(key==='052'?[s.image]:[])]:game?[master,s.image,sheet]:v?v.refs:sheet?[...new Set([...(study?[study]:[]),s.image,sheet,...(performer?identity:[])])]:[]
+ if(['048B','049','050','051','051B','051C','052','053'].includes(key)){
+  for(const path of [...identity,'../../site-assets/studio/arcade-friend-character-sheet-v2.png']){
+   if(!pack.some(r=>r.path===path))pack.push({path,role:'Adult face and proportions only. Match the rounded nose, jaw, hair and eyes.'})
+   if(!inputs.includes(path))inputs.push(path)
+  }
+ }
+ if(game){
+  // The legacy composition stays in the archive and comparison row only.
+  const old=pack.findIndex(r=>r.path===get('051C').image)
+  if(old>=0)pack.splice(old,1)
+  pack.sort((a,b)=>Number(b.path===master)-Number(a.path===master))
+ }
  const display={sheet,sequence:group.title,decision:group.decision,observed:group.observed,check:group.check,study,guide:v?.take||null,frameIn:Math.round(s.start*24),frameOut:Math.round(s.end*24)-1}
  const exit=action.split(/(?<=\.)\s+/).at(-1)
  if(s.motion!=='none')s.motion=action
@@ -106,19 +121,19 @@ for(const [i,s] of shots.entries()){
  if(key==='016')s.angle='Ground-level lateral detail'
  if(key==='092')s.angle='Same low angle as S091, easing out only after the first words'
  if(key==='022')s.angle='Through the gap at his workbench'
- if(key==='051C')s.angle='Diagonal rear follow to the right of the aisle'
- if(key==='052')s.angle='Oblique shoulder view into the original control insert'
+ if(key==='051C')s.angle='Locked diagonal wide from the approved approach'
+ if(key==='052')s.angle='Same locked wide, then the original control insert'
  if(key==='053')s.angle='Original tight two-shot from the game'
  if(key==='054')s.angle='Same oblique CRT detail as the end of S052'
  for(const ref of pack){
-  if(ref.path===get('051C').image)ref.role='Aisle perspective only. Use the revised S051C for the width of the cabinet and skirt hem.'
+  if(ref.path===master)ref.role='Approved size reference. Keep this width throughout the arcade sequence.'
   if(ref.path===get('052').image)ref.role='Control positions and game state only. Use the revised S051C for physical scale.'
  }
  p['1_story']={scene:group.title,shotPurpose:group.direction,narrativeAdvance:action}
  p['2_changes']={decision:group.decision,firstCut:group.observed,preserve:'Original shot ID, edit window and source image. R68 directions take precedence over the original pose.'}
  p['3_timing']={start:s.start,end:s.end,editDuration:s.duration,music:song,note:'Caption estimates. Check onsets against the master before animation.',sourceGuide:v?.take||'Story action'}
  p['4_continuity']={previous:prev?.id||'Start',next:next?.id||'End',geography:group.direction,costumeProps:persistence,identity:sheet===silver?stageFace:face,performanceArc:action}
- p['5_still']={representativeImage:s.image,composition:s.angle,perspective:s.lens,keyframeRule:rules[5],proposedStudy:study,artworkDimensions:p['5_still'].artworkDimensions}
+ p['5_still']={representativeImage:arcadePair?study:s.image,composition:s.angle,perspective:s.lens,keyframeRule:rules[5],proposedStudy:study,artworkDimensions:p['5_still'].artworkDimensions}
  p['6_performance']={emotionalProgression:group.direction,bodyGazeBreathHands:action,entry:first,exit}
  p['7_motion']={camera,oneActionArc:action,endingState:exit}
  p['8_editing']={incomingState:first,outgoingCut:out,acceptance:group.check}

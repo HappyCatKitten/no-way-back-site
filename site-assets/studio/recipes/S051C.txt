@@ -1,42 +1,44 @@
 S051C    02:12.420 – 02:13.950    From the racer to Street Fighter II
 
-At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.
+At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. The earlier arrival drawing enlarged the cabinet. Use the approved approach as the fixed background for the entire arrival.
 
-Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
+Both faces are already turned towards the screen, backs to camera. Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. The heroine reaches red on the left and her friend takes blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
 
-Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective. Keep the width of the orange cabinet equal to its immediate neighbour as both grow in the frame. Keep the path on the left open.
+Locked wide shot from the approved approach. Only the players move towards the machines. Hold the original lens and crop through the start of S052. Keep both marquees absolutely fixed.
 
-Into S052 · Begin close behind their touching shoulders looking diagonally right. They fill the width of one standard Street Fighter II upright. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
+Into S052 · Continue the same wide view with their shoulders touching in front of one standard Street Fighter II upright. Their heads stay level with the bottom of the marquee, feet grounded just in front of the base. Maintain their adult proportions and height. Their backs obscure the controls. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
 
-CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
+CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Overlay the approach and arrival drawings at full size. The lit marquee borders, empty space game and floor lines must coincide. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 AUDIO    Soundtrack only. No lip sync. 02:10.770–02:14.870 “You reach across the room”
 
 PROMPT
 Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No captions, text overlays or new voices.
 Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
-Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
-Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective. Keep the width of the orange cabinet equal to its immediate neighbour as both grow in the frame. Keep the path on the left open.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
+Both faces are already turned towards the screen, backs to camera. Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. The heroine reaches red on the left and her friend takes blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
+Locked wide shot from the approved approach. Only the players move towards the machines. Hold the original lens and crop through the start of S052. Keep both marquees absolutely fixed.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. The approach frame is the size reference. Every view uses the same compact proportions, including the control insert. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:10.770–02:14.870 “You reach across the room”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Keep a softly rounded nose tip and natural chin as on the portraits, even in profile. Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
-assets/s051c-source-match-r57.png    Aisle perspective only. Use the revised S051C for the width of the cabinet and skirt hem.
+revisions/r68/approach.png    Approved size reference. Keep this width throughout the arcade sequence.
 assets/s050-source-match-r57.png    Previous reassurance, current heroine/friend faces and arcade wardrobe/light.
 assets/s053-source-match-r57.png    Current face/hair/outfit/arcade drawing reference and future game reaction.
 assets/s052-source-match-r57.png    Control positions and game state only. Use the revised S051C for physical scale.
 assets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.
-revisions/r68/approach.png    Use for actual cabinet scale, path and skirt length. Proposed study.
 ../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
 revisions/r68/arcade.png    Adjacent pose. Match spacing, shoulder contact and lighting. Keep original S052 controls.
+references/locked-characters/01-heroine-face.png    Adult face and proportions only. Match the rounded nose, jaw, hair and eyes.
+references/locked-characters/02-heroine-profile-hair.png    Adult face and proportions only. Match the rounded nose, jaw, hair and eyes.
+../../site-assets/studio/arcade-friend-character-sheet-v2.png    Adult face and proportions only. Match the rounded nose, jaw, hair and eyes.
 
 OPENING
-Open S051C in the approved design. Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Her friend sets off half a step ahead. Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective. Keep the width of the orange cabinet equal to its immediate neighbour as both grow in the frame. Keep the path on the left open.
+Open S051C in the approved design. Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Both faces are already turned towards the screen, backs to camera. Locked wide shot from the approved approach. Only the players move towards the machines. Hold the original lens and crop through the start of S052. Keep both marquees absolutely fixed.
 
 EXIT
-Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride. Preserve the same face, costume and scale through the last frame. Elevated rear three-quarter follow, 28 mm. Retain the diagonal perspective. Keep the width of the orange cabinet equal to its immediate neighbour as both grow in the frame. Keep the path on the left open.
+Both faces are already turned towards the screen, backs to camera. Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. The heroine reaches red on the left and her friend takes blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride. Preserve the same face, costume and scale through the last frame. Locked wide shot from the approved approach. Only the players move towards the machines. Hold the original lens and crop through the start of S052. Keep both marquees absolutely fixed.
 
 ORIGINAL ART RECORD
 Use case: identity-preserve / precise-object-edit.

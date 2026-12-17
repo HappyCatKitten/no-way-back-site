@@ -6,7 +6,7 @@ Keep the 273.285-second recording, the 138 shot IDs and their edit times. Borrow
 
 Walk by default. Allow a run only on departure with the Cortex and during the trip down to the arcade, including the racer hop and the short challenge dash. Dance steps are choreography.
 
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Keep a softly rounded nose tip and natural chin as on the portraits, even in profile. Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 The case stays in her right hand from the handoff to the bench. No cable, LED or fan motion while carried. Distinguish the old electronics friend, the former boyfriend with his own bag and the short-haired arcade friend.
 
@@ -82,13 +82,13 @@ Check   The case stays home. Check the plum tee and dark teal pleats against S04
 S048B   S049   S050   S051   S051B
 The tap lands, but the racer angle withholds the friend’s face. Their gaze drifts away before the challenge.
 Establish the friend on the right, tap once, follow the turn into a held two-shot. They lock eyes, smile and both lift playful guards before looking towards the game.
-Check   The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away.
+Check   The seated woman looks up and right. Her standing friend looks down and left. The look must meet before either turns away. Compare both profiles to the cast sheets. Keep softly rounded noses and full jawlines.
 
 02:12.420 – 02:21.200     From the racer to Street Fighter II     Rebuild
 S051C   S052   S053   S054
-At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.
-Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. The orange upright takes one space in the bank and matches the width of the adjoining purple space game. Follow the friends diagonally into one shoulder-to-shoulder view before the original controls, reaction and result inserts. Use the same teal pleats, belt and pouch throughout.
-Check   Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
+At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. The earlier arrival drawing enlarged the cabinet. Use the approved approach as the fixed background for the entire arrival.
+Keep the S051B and S051C geography. Racer behind left, violet directory across the aisle, Street Fighter II ahead right. The orange upright takes one space in the bank and matches the width of the adjoining purple space game. Match their height against the marquee and the tile grid. Maintain head scale and adult proportions while walking into depth. Keep the camera still while the friends move diagonally into the frame depth and stop shoulder to shoulder. Cut directly from this wide view to the controls. Use the same teal pleats, belt and pouch throughout.
+Check   Compare the stairs, racer and approach. Keep the hem down through each stride. Overlay the approach and arrival drawings at full size. The lit marquee borders, empty space game and floor lines must coincide. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 02:21.200 – 02:34.700     Power at home     Retain
 S054B   S055   S057   S058   S059   S060
@@ -213,8 +213,8 @@ S049 Continue the same turn up and right. Reveal the friend’s face in the same
 S050 Hold both faces. They share a relieved grin and a little nod, eyes still on each other. The heroine releases the wheel and starts to rise.
 S051 She finishes standing beside her friend. Keep heroine left and pixie-haired friend right. A playful raised brow prompts the challenge.
 S051B Keep their shared grin and eye contact. Both briefly raise playful guards, then drop them as they turn to the orange-edged Street Fighter II cabinet already visible ahead to the right.
-S051C Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. Track the heroine to red on the left and her friend to blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
-S052 Begin close behind their touching shoulders looking diagonally right. They fill the width of one standard Street Fighter II upright. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
+S051C Both faces are already turned towards the screen, backs to camera. Her friend sets off half a step ahead. They take two quick strides diagonally to the right, closing the gap. The heroine reaches red on the left and her friend takes blue beside her. Both slow together and lean into the same short deck. Keep the two machines separate. The purple machine beside theirs stays unoccupied. Keep the game screen in its demo until both arrive. Keep the full pleated hem down through the stride.
+S052 Continue the same wide view with their shoulders touching in front of one standard Street Fighter II upright. Their heads stay level with the bottom of the marquee, feet grounded just in front of the base. Maintain their adult proportions and height. Their backs obscure the controls. Both heads turn towards the same small CRT. Keep their arms close to their sides. Match on their hands to the original S052 insert. Each left hand operates a stick and each right hand the buttons beside it. One screen and one round.
 S053 Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.
 S054 Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.
 

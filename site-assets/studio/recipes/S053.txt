@@ -1,6 +1,6 @@
 S053    02:15.750 – 02:18.500    From the racer to Street Fighter II
 
-At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. A straight row of machines also loses the angled aisle, and the skirt changes length.
+At frame 3214 she is still by a different screen. The next frame shows four hands at one deck. The earlier arrival drawing enlarged the cabinet. Use the approved approach as the fixed background for the entire arrival.
 
 Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.
 
@@ -8,7 +8,7 @@ Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain
 
 Into S054 · Return to the same CRT angle and deck as S052. The heroine wins on red. Fingers stop together. Keep the result on the screen. No new location or reset of the round.
 
-CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Compare the two adjacent front faces at the same depth. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
+CHECK    Compare the stairs, racer and approach. Keep the hem down through each stride. Overlay the approach and arrival drawings at full size. The lit marquee borders, empty space game and floor lines must coincide. One standard upright each. Their shoulders overlap the edges of the orange machine as they arrive. Keep one coin door, red left, blue right and the same round.
 
 AUDIO    Soundtrack only. No lip sync. 02:15.820–02:21.200 “And I move with you”
 
@@ -17,19 +17,20 @@ Fluid hand-drawn 2D motion. Match the reference linework and indigo shadows. No 
 Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers.
 Use the existing tight reaction after the control insert. The heroine laughs while her friend concentrates. Their shoulders still touch and they look just below the lens at the same game. Keep cabinet edges and hands outside the crop.
 Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.
-Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. Match their proportions throughout. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
+Preserve the diagonal aisle. Red-lit racer behind left, purple directory beyond, narrow orange-trimmed Street Fighter II ahead right between neighbouring cabinets. The orange cabinet and the adjacent purple space game each occupy one standard cabinet width. The approach frame is the size reference. Every view uses the same compact proportions, including the control insert. Keep one compact CRT, one coin door and one shared deck with red and blue controls, each with a stick and two rows of three buttons, on the orange machine.
 No on-camera singing. Keep mouth movements natural.
 Off-camera song cue only · 02:15.820–02:21.200 “And I move with you”
-Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
+Keep a softly rounded nose tip and natural chin as on the portraits, even in profile. Use the original brown almond eyes, brow, jaw, skin value, gold hoops and mid-back chestnut curls. Put the bright colour in the environment. Compare the original profile and front portrait at every return to camera.
 
 REFERENCES
+revisions/r68/approach.png    Approved size reference. Keep this width throughout the arcade sequence.
 assets/s053-source-match-r57.png    Representative composition and scene rendering; not automatically a production first frame.
 references/locked-characters/01-heroine-face.png    Mandatory original heroine identity.
 references/locked-characters/02-heroine-profile-hair.png    Original hair length and silhouette; ends mid-back, not waist.
 assets/s050-source-match-r57.png    Female friend identity and palm-print outfit.
 assets/s049-source-match-r57.png    Approved arcade chroma, skin/hair colour and exposure authority; not a pose/framing replacement.
 ../../site-assets/studio/05-elevator-teal-skirt-turnaround-v1.png    Approved hem, pleats, belt and pouch.
-revisions/r68/approach.png    Keep one standard cabinet width. Follow this reference for the two adjacent machines.
+../../site-assets/studio/arcade-friend-character-sheet-v2.png    Adult face and proportions only. Match the rounded nose, jaw, hair and eyes.
 
 OPENING
 Open S053 in the approved design. Match the approved arcade outfit turnaround. Plum geometric tee, black belt and pouch, dark metallic teal pleats ending at relaxed fingertip height on the upper thigh. Maintain coverage through the stride without extending the skirt towards the knees. Dark socks and platform Mary Janes. Friend in black palm top, denim shorts and white sneakers. Use the existing tight reaction after the control insert. Tight frontal reaction pair, 65mm; camera nearly fixed. Cabinet and hands remain outside frame.

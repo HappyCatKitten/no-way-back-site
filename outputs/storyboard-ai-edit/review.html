@@ -65,7 +65,7 @@ dialog{background:#0a0c13;color:white;border:1px solid var(--line);max-width:98v
 <div id="rules" class="under"><h2>Continuity rules</h2><ol id="standards"></ol><p>Every frame of the first cut was decoded and checked for changes. Visual review used six frames per shot plus closer samples around difficult transitions. Caption times are estimates. Check the visible mouth against the recording, including consonants, breath and release.</p>
 <p>The four new keyframe studies show the intended staging. Preserve the approved faces and colours. Check hand placement before production.</p></div></main>
 <footer>R68 · Review only &nbsp; / &nbsp; Use ← and → to step between shots. &nbsp; <a href="https://openrouter.ai/meta/muse-video-2">Muse Video 2</a> · <a href="https://openrouter.ai/api/v1/videos/models">Model capabilities</a></footer>
-<script src="data.js?rev=r68c"></script>
+<script src="data.js?rev=r68d"></script>
 <script>
 const $=id=>document.getElementById(id), d=window.STORYBOARD, rows=d.shots, rev=d.review
 const fmt=t=>String(Math.floor(t/60)).padStart(2,'0')+':'+(t%60).toFixed(3).padStart(6,'0')
@@ -85,7 +85,7 @@ async function listen(a,b){
  audio.currentTime=a;stopAt=b
  try{await audio.play()}catch{txt('play','Audio unavailable')}
 }
-const refPath=p=>info?info[p]:p+(p.startsWith('revisions/r68/')?'?rev=r68c':'')
+const refPath=p=>info?info[p]:p+(p.startsWith('revisions/r68/')?'?rev=r68d':'')
 for(const name of ['Market','Arcade']){
  const b=el('button','',$('comparisons')),im=new Image()
  im.alt=name+' · existing storyboard and proposed sequence'
@@ -98,7 +98,7 @@ function show(path,label,mode){
  $('image').src=path;$('image').alt=label;txt('marker',label)
  for(const id of ['art','study'])$(id).setAttribute('aria-pressed',mode===id)
 }
-function preview(s){show(refPath(s.image),s.id+'  /  Approved board','art')}
+function preview(s){show(refPath(s.image),s.id+(s.id==='S051C'?'  /  Earlier board · superseded':'  /  Original board'),'art')}
 function go(id){if(rows.some(r=>r.id===id)){history.replaceState(null,'','#'+id);render(id)}}
 function render(id){
  index=rows.findIndex(s=>s.id===id);if(index<0)index=0
@@ -133,7 +133,7 @@ function render(id){
  }
  txt('ref',s.production['9_generation'].referencePack.map(x=>x.path.split('/').pop()).join('  ·  '))
  $('art').onclick=()=>preview(s);$('study').hidden=!r.study
- $('study').onclick=()=>show(refPath(r.study),s.id+'  /  Proposed staging · unapproved','study')
+ $('study').onclick=()=>show(refPath(r.study),s.id+(s.id==='S051C'?'  /  Cabinet size reference':'  /  Proposed staging · unapproved'),'study')
  if(r.study)$('study').click();else preview(s)
  $('rail').replaceChildren()
  for(const shot of rows.filter(a=>g.ids.includes(a.id))){
